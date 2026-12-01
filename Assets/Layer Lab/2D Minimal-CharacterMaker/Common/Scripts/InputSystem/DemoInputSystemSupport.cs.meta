@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 2c0adf9eea1949c7aec291a7ce43f6a0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 363620
+  packageName: 2D Minimal - Character Maker
+  packageVersion: 1.1.0
+  assetPath: Assets/Layer Lab/2D Minimal-CharacterMaker/Common/Scripts/InputSystem/DemoInputSystemSupport.cs
+  uploadId: 1060354

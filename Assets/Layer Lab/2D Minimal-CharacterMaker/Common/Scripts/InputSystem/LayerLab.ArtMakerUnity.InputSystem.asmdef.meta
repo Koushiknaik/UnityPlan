@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 410d0df7f4ac442f8ef3c33538d7e570
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 363620
+  packageName: 2D Minimal - Character Maker
+  packageVersion: 1.1.0
+  assetPath: Assets/Layer Lab/2D Minimal-CharacterMaker/Common/Scripts/InputSystem/LayerLab.ArtMakerUnity.InputSystem.asmdef
+  uploadId: 1060354

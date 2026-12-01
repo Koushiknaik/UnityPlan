@@ -1,0 +1,242 @@
+fileFormatVersion: 2
+guid: f25c6e37b4fdd544fab31fa0b8ae6742
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7232387674524004696
+    second: Glowing Gold Inventory Slot Tile_0
+  - first:
+      213: 5966952023880013684
+    second: Glowing Gold Inventory Slot Tile_1
+  - first:
+      213: -7521541489954387132
+    second: Glowing Gold Inventory Slot Tile_2
+  - first:
+      213: -3957022234102473860
+    second: Glowing Gold Inventory Slot Tile_3
+  - first:
+      213: 5372150177186669142
+    second: Glowing Gold Inventory Slot Tile_4
+  - first:
+      213: -3584662546084832665
+    second: Glowing Gold Inventory Slot Tile_5
+  - first:
+      213: 5095456490132149324
+    second: Glowing Gold Inventory Slot Tile_6
+  - first:
+      213: -583332016592507249
+    second: Glowing Gold Inventory Slot Tile_7
+  - first:
+      213: -5668746847764490624
+    second: Glowing Gold Inventory Slot Tile_8
+  - first:
+      213: 7019715138074989666
+    second: Glowing Gold Inventory Slot Tile_9
+  - first:
+      213: 8643863617777050578
+    second: Glowing Gold Inventory Slot Tile_10
+  - first:
+      213: 8366613216321435714
+    second: Glowing Gold Inventory Slot Tile_11
+  - first:
+      213: -843731670355328915
+    second: Glowing Gold Inventory Slot Tile_12
+  - first:
+      213: 4175812798256043370
+    second: Glowing Gold Inventory Slot Tile_13
+  - first:
+      213: -2910206465601699469
+    second: Glowing Gold Inventory Slot Tile_14
+  - first:
+      213: -3812457412098756073
+    second: Glowing Gold Inventory Slot Tile_15
+  - first:
+      213: 6577535146280901798
+    second: Glowing Gold Inventory Slot Tile_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glowing Gold Inventory Slot Tile_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 35
+        width: 1011
+        height: 968
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4419ce4ea2b6b640800000000000000
+      internalID: 5095456490132149324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Gold Inventory Slot Tile_15
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 167
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7127c86de2e671bc0800000000000000
+      internalID: -3812457412098756073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 060b1de75c4233a459e8b225c8a91d0d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glowing Gold Inventory Slot Tile_0: 7232387674524004696
+      Glowing Gold Inventory Slot Tile_1: 5966952023880013684
+      Glowing Gold Inventory Slot Tile_10: 8643863617777050578
+      Glowing Gold Inventory Slot Tile_11: 8366613216321435714
+      Glowing Gold Inventory Slot Tile_12: -843731670355328915
+      Glowing Gold Inventory Slot Tile_13: 4175812798256043370
+      Glowing Gold Inventory Slot Tile_14: -2910206465601699469
+      Glowing Gold Inventory Slot Tile_15: -3812457412098756073
+      Glowing Gold Inventory Slot Tile_16: 6577535146280901798
+      Glowing Gold Inventory Slot Tile_2: -7521541489954387132
+      Glowing Gold Inventory Slot Tile_3: -3957022234102473860
+      Glowing Gold Inventory Slot Tile_4: 5372150177186669142
+      Glowing Gold Inventory Slot Tile_5: -3584662546084832665
+      Glowing Gold Inventory Slot Tile_6: 5095456490132149324
+      Glowing Gold Inventory Slot Tile_7: -583332016592507249
+      Glowing Gold Inventory Slot Tile_8: -5668746847764490624
+      Glowing Gold Inventory Slot Tile_9: 7019715138074989666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

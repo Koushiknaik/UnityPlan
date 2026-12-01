@@ -1,0 +1,27 @@
+{
+    "name": "LayerLab.ArtMakerUnity.InputSystem",
+    "rootNamespace": "LayerLab.ArtMakerUnity.InputSystemSupport",
+    "references": [
+        "LayerLab.ArtMakerUnity",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "LAYERLAB_HAS_INPUT_SYSTEM",
+        "ENABLE_INPUT_SYSTEM"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "LAYERLAB_HAS_INPUT_SYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}
