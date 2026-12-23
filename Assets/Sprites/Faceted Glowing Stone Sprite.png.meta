@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: ab76e59aa7a03ed4eb3d2ff489d2de36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5405281778478181816
+    second: Faceted Glowing Stone Sprite_0
+  - first:
+      213: -1623586713276923453
+    second: Faceted Glowing Stone Sprite_1
+  - first:
+      213: -8844495966941293148
+    second: Faceted Glowing Stone Sprite_2
+  - first:
+      213: 6299447638597025880
+    second: Faceted Glowing Stone Sprite_3
+  - first:
+      213: 5614794488021365055
+    second: Faceted Glowing Stone Sprite_4
+  - first:
+      213: -4014927940134210365
+    second: Faceted Glowing Stone Sprite_5
+  - first:
+      213: -6650482106801099889
+    second: Faceted Glowing Stone Sprite_6
+  - first:
+      213: 9063331631866153399
+    second: Faceted Glowing Stone Sprite_7
+  - first:
+      213: -1403348497168580932
+    second: Faceted Glowing Stone Sprite_8
+  - first:
+      213: 7118320508721083474
+    second: Faceted Glowing Stone Sprite_9
+  - first:
+      213: 249855446826244523
+    second: Faceted Glowing Stone Sprite_10
+  - first:
+      213: 2980648656940888621
+    second: Faceted Glowing Stone Sprite_11
+  - first:
+      213: -3260705689630709916
+    second: Faceted Glowing Stone Sprite_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 854
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd651d932b630b40800000000000000
+      internalID: 5405281778478181816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 852
+        width: 41
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1c5158c7cd779e0800000000000000
+      internalID: -1623586713276923453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 831
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5d61937c9024580800000000000000
+      internalID: -8844495966941293148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 838
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850cfbb50422c6750800000000000000
+      internalID: 6299447638597025880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 836
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31b551a6d1cbed40800000000000000
+      internalID: 5614794488021365055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 821
+        width: 59
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c472897f4c1848c0800000000000000
+      internalID: -4014927940134210365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 821
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b670772cdb4b3a0800000000000000
+      internalID: -6650482106801099889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 817
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b981fe791c67cd70800000000000000
+      internalID: 9063331631866153399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 811
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe30322afd468ce0800000000000000
+      internalID: -1403348497168580932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1727
+        height: 817
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254b2b7c9ca59c260800000000000000
+      internalID: 7118320508721083474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 19
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba95641843aa77300800000000000000
+      internalID: 249855446826244523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 23
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22f43d49246d5920800000000000000
+      internalID: 2980648656940888621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Faceted Glowing Stone Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46767748375afb2d0800000000000000
+      internalID: -3260705689630709916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Faceted Glowing Stone Sprite_0: 5405281778478181816
+      Faceted Glowing Stone Sprite_1: -1623586713276923453
+      Faceted Glowing Stone Sprite_10: 249855446826244523
+      Faceted Glowing Stone Sprite_11: 2980648656940888621
+      Faceted Glowing Stone Sprite_12: -3260705689630709916
+      Faceted Glowing Stone Sprite_2: -8844495966941293148
+      Faceted Glowing Stone Sprite_3: 6299447638597025880
+      Faceted Glowing Stone Sprite_4: 5614794488021365055
+      Faceted Glowing Stone Sprite_5: -4014927940134210365
+      Faceted Glowing Stone Sprite_6: -6650482106801099889
+      Faceted Glowing Stone Sprite_7: 9063331631866153399
+      Faceted Glowing Stone Sprite_8: -1403348497168580932
+      Faceted Glowing Stone Sprite_9: 7118320508721083474
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

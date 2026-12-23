@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 6797808e9d04f2346a7a3d01bc485ea6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1214088854309712722
+    second: Hg-iso_custom_death_southwest-v1_0
+  - first:
+      213: 7723948509051928272
+    second: Hg-iso_custom_death_southwest-v1_1
+  - first:
+      213: 8885714337110613608
+    second: Hg-iso_custom_death_southwest-v1_2
+  - first:
+      213: 5709097227526027758
+    second: Hg-iso_custom_death_southwest-v1_3
+  - first:
+      213: 961667054334479190
+    second: Hg-iso_custom_death_southwest-v1_4
+  - first:
+      213: 6852668809677759032
+    second: Hg-iso_custom_death_southwest-v1_5
+  - first:
+      213: -7523783766445088625
+    second: Hg-iso_custom_death_southwest-v1_6
+  - first:
+      213: 8221331619012963841
+    second: Hg-iso_custom_death_southwest-v1_7
+  - first:
+      213: -1099100856558539574
+    second: Hg-iso_custom_death_southwest-v1_8
+  - first:
+      213: 5748677641305444802
+    second: Hg-iso_custom_death_southwest-v1_9
+  - first:
+      213: -2587281740848086924
+    second: Hg-iso_custom_death_southwest-v1_10
+  - first:
+      213: 6374403619824049588
+    second: Hg-iso_custom_death_southwest-v1_11
+  - first:
+      213: -8663784591776570781
+    second: Hg-iso_custom_death_southwest-v1_12
+  - first:
+      213: 6023843996826056399
+    second: Hg-iso_custom_death_southwest-v1_13
+  - first:
+      213: -4787488948167913222
+    second: Hg-iso_custom_death_southwest-v1_14
+  - first:
+      213: 4067301037495178478
+    second: Hg-iso_custom_death_southwest-v1_15
+  - first:
+      213: -6786758826863172016
+    second: Hg-iso_custom_death_southwest-v1_16
+  - first:
+      213: 1955742909049329523
+    second: Hg-iso_custom_death_southwest-v1_17
+  - first:
+      213: 7113231561125629171
+    second: Hg-iso_custom_death_southwest-v1_18
+  - first:
+      213: -4787449486868332624
+    second: Hg-iso_custom_death_southwest-v1_19
+  - first:
+      213: 5169619014036030707
+    second: Hg-iso_custom_death_southwest-v1_20
+  - first:
+      213: -5177490592297715679
+    second: Hg-iso_custom_death_southwest-v1_21
+  - first:
+      213: -6704242820305929200
+    second: Hg-iso_custom_death_southwest-v1_22
+  - first:
+      213: 5147961269053126916
+    second: Hg-iso_custom_death_southwest-v1_23
+  - first:
+      213: -1503703927079291880
+    second: Hg-iso_custom_death_southwest-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1055
+        width: 131
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaccb199e90b62fe0800000000000000
+      internalID: -1214088854309712722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_1
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1056
+        width: 132
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0deb279ee3af03b60800000000000000
+      internalID: 7723948509051928272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1053
+        width: 143
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ed21f6c16605b70800000000000000
+      internalID: 8885714337110613608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_3
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1060
+        width: 144
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee93bda2ea9ca3f40800000000000000
+      internalID: 5709097227526027758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1060
+        width: 166
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b8dcd3717885d00800000000000000
+      internalID: 961667054334479190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 804
+        width: 171
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832ed34b9f1991f50800000000000000
+      internalID: 6852668809677759032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_6
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 804
+        width: 172
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80a032f686269790800000000000000
+      internalID: -7523783766445088625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_7
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 804
+        width: 173
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e64fb8c89081270800000000000000
+      internalID: 8221331619012963841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_8
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 807
+        width: 171
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc208028953fb0f0800000000000000
+      internalID: -1099100856558539574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 805
+        width: 143
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1dd326bd767cf40800000000000000
+      internalID: 5748677641305444802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_10
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 550
+        width: 145
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47045e6f6f0281cd0800000000000000
+      internalID: -2587281740848086924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_11
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 550
+        width: 145
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd9396b15e667850800000000000000
+      internalID: 6374403619824049588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_12
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 550
+        width: 144
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362a7a401dd04c780800000000000000
+      internalID: -8663784591776570781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_13
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 550
+        width: 144
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6bf2d033ef89350800000000000000
+      internalID: 6023843996826056399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 550
+        width: 154
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0d756ba2c6f8db0800000000000000
+      internalID: -4787488948167913222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_15
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 286
+        width: 187
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee45a7e7eb4f17830800000000000000
+      internalID: 4067301037495178478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_16
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 261
+        width: 209
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056e2940ec690d1a0800000000000000
+      internalID: -6786758826863172016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_17
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 263
+        width: 211
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377dfd550d1342b10800000000000000
+      internalID: 1955742909049329523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_18
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 261
+        width: 214
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc8df5da6647b260800000000000000
+      internalID: 7113231561125629171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 260
+        width: 225
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf36138e009f8db0800000000000000
+      internalID: -4787449486868332624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_20
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 4
+        width: 223
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f409bb7a1d2eb740800000000000000
+      internalID: 5169619014036030707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_21
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 4
+        width: 222
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128fa22ecbbd528b0800000000000000
+      internalID: -5177490592297715679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_22
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 4
+        width: 222
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cb3bfecaeb5f2a0800000000000000
+      internalID: -6704242820305929200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_23
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 4
+        width: 223
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4097167cf7b317740800000000000000
+      internalID: 5147961269053126916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hg-iso_custom_death_southwest-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 4
+        width: 223
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814341bce35c12be0800000000000000
+      internalID: -1503703927079291880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hg-iso_custom_death_southwest-v1_0: -1214088854309712722
+      Hg-iso_custom_death_southwest-v1_1: 7723948509051928272
+      Hg-iso_custom_death_southwest-v1_10: -2587281740848086924
+      Hg-iso_custom_death_southwest-v1_11: 6374403619824049588
+      Hg-iso_custom_death_southwest-v1_12: -8663784591776570781
+      Hg-iso_custom_death_southwest-v1_13: 6023843996826056399
+      Hg-iso_custom_death_southwest-v1_14: -4787488948167913222
+      Hg-iso_custom_death_southwest-v1_15: 4067301037495178478
+      Hg-iso_custom_death_southwest-v1_16: -6786758826863172016
+      Hg-iso_custom_death_southwest-v1_17: 1955742909049329523
+      Hg-iso_custom_death_southwest-v1_18: 7113231561125629171
+      Hg-iso_custom_death_southwest-v1_19: -4787449486868332624
+      Hg-iso_custom_death_southwest-v1_2: 8885714337110613608
+      Hg-iso_custom_death_southwest-v1_20: 5169619014036030707
+      Hg-iso_custom_death_southwest-v1_21: -5177490592297715679
+      Hg-iso_custom_death_southwest-v1_22: -6704242820305929200
+      Hg-iso_custom_death_southwest-v1_23: 5147961269053126916
+      Hg-iso_custom_death_southwest-v1_24: -1503703927079291880
+      Hg-iso_custom_death_southwest-v1_3: 5709097227526027758
+      Hg-iso_custom_death_southwest-v1_4: 961667054334479190
+      Hg-iso_custom_death_southwest-v1_5: 6852668809677759032
+      Hg-iso_custom_death_southwest-v1_6: -7523783766445088625
+      Hg-iso_custom_death_southwest-v1_7: 8221331619012963841
+      Hg-iso_custom_death_southwest-v1_8: -1099100856558539574
+      Hg-iso_custom_death_southwest-v1_9: 5748677641305444802
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

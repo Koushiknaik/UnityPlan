@@ -1,0 +1,706 @@
+fileFormatVersion: 2
+guid: e14bde77703b9cc41b547edbd77bda32
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5535066360710991811
+    second: Five Glowing Ornate Frames_0
+  - first:
+      213: -5356413647935861590
+    second: Five Glowing Ornate Frames_1
+  - first:
+      213: -5352305030540753886
+    second: Five Glowing Ornate Frames_2
+  - first:
+      213: 5412222607644050349
+    second: Five Glowing Ornate Frames_3
+  - first:
+      213: 1952181998240907644
+    second: Five Glowing Ornate Frames_4
+  - first:
+      213: -4546666385561828963
+    second: Five Glowing Ornate Frames_5
+  - first:
+      213: -3518653315440871818
+    second: Five Glowing Ornate Frames_6
+  - first:
+      213: -6138707552865443284
+    second: Five Glowing Ornate Frames_7
+  - first:
+      213: -2369266784520498928
+    second: Five Glowing Ornate Frames_8
+  - first:
+      213: 5012625861620781606
+    second: Five Glowing Ornate Frames_9
+  - first:
+      213: -8990974830607655237
+    second: Five Glowing Ornate Frames_10
+  - first:
+      213: -9038508763837986581
+    second: Five Glowing Ornate Frames_11
+  - first:
+      213: 659614219122112137
+    second: Five Glowing Ornate Frames_12
+  - first:
+      213: 6083868242022806710
+    second: Five Glowing Ornate Frames_13
+  - first:
+      213: -1574359650703418958
+    second: Five Glowing Ornate Frames_14
+  - first:
+      213: -76394117020415661
+    second: Five Glowing Ornate Frames_15
+  - first:
+      213: -5527513300879785157
+    second: Five Glowing Ornate Frames_16
+  - first:
+      213: -4555106610392928576
+    second: Five Glowing Ornate Frames_17
+  - first:
+      213: -7146480803303934149
+    second: Five Glowing Ornate Frames_18
+  - first:
+      213: -8177005316999314467
+    second: Five Glowing Ornate Frames_19
+  - first:
+      213: 2459925969932357260
+    second: Five Glowing Ornate Frames_20
+  - first:
+      213: -7354465230324929908
+    second: Five Glowing Ornate Frames_21
+  - first:
+      213: -628485483405057677
+    second: Five Glowing Ornate Frames_22
+  - first:
+      213: -3718802193333477355
+    second: Five Glowing Ornate Frames_23
+  - first:
+      213: 6835758967619258226
+    second: Five Glowing Ornate Frames_24
+  - first:
+      213: 7737706113497452326
+    second: Five Glowing Ornate Frames_25
+  - first:
+      213: 4093327623449441528
+    second: Five Glowing Ornate Frames_26
+  - first:
+      213: 1252870993759553266
+    second: Five Glowing Ornate Frames_27
+  - first:
+      213: -816027389729211945
+    second: Five Glowing Ornate Frames_28
+  - first:
+      213: -7464841575164164863
+    second: Five Glowing Ornate Frames_29
+  - first:
+      213: 8839719900137842546
+    second: Five Glowing Ornate Frames_30
+  - first:
+      213: 371177079240800369
+    second: Five Glowing Ornate Frames_31
+  - first:
+      213: -4168417842078415904
+    second: Five Glowing Ornate Frames_32
+  - first:
+      213: -8006316304092192070
+    second: Five Glowing Ornate Frames_33
+  - first:
+      213: 3892305663982048833
+    second: Five Glowing Ornate Frames_34
+  - first:
+      213: 7297608451054590181
+    second: Five Glowing Ornate Frames_35
+  - first:
+      213: -7996456673965983642
+    second: Five Glowing Ornate Frames_36
+  - first:
+      213: -785032893438837790
+    second: Five Glowing Ornate Frames_37
+  - first:
+      213: 3491485768807619825
+    second: Five Glowing Ornate Frames_38
+  - first:
+      213: -7593990369047785295
+    second: Five Glowing Ornate Frames_39
+  - first:
+      213: -5538646035060597966
+    second: Five Glowing Ornate Frames_40
+  - first:
+      213: 4962663706631370726
+    second: Five Glowing Ornate Frames_41
+  - first:
+      213: -6981510250232877266
+    second: Five Glowing Ornate Frames_42
+  - first:
+      213: -1129751388346944198
+    second: Five Glowing Ornate Frames_43
+  - first:
+      213: 8381209209461014090
+    second: Five Glowing Ornate Frames_44
+  - first:
+      213: -5672767216299363483
+    second: Five Glowing Ornate Frames_45
+  - first:
+      213: 8818888534926137231
+    second: Five Glowing Ornate Frames_46
+  - first:
+      213: 5409453762479876525
+    second: Five Glowing Ornate Frames_47
+  - first:
+      213: -1648450538217322636
+    second: Five Glowing Ornate Frames_48
+  - first:
+      213: 8147508893006171752
+    second: Five Glowing Ornate Frames_49
+  - first:
+      213: 4853584849136148713
+    second: Five Glowing Ornate Frames_50
+  - first:
+      213: -3647356987541906049
+    second: Five Glowing Ornate Frames_51
+  - first:
+      213: -1321746506556656031
+    second: Five Glowing Ornate Frames_52
+  - first:
+      213: 2403205649789532425
+    second: Five Glowing Ornate Frames_53
+  - first:
+      213: -445591126532607585
+    second: Five Glowing Ornate Frames_54
+  - first:
+      213: -3254054450089348140
+    second: Five Glowing Ornate Frames_55
+  - first:
+      213: 1212775887007858841
+    second: Five Glowing Ornate Frames_56
+  - first:
+      213: -2399057459709362661
+    second: Five Glowing Ornate Frames_57
+  - first:
+      213: -6558765401383312156
+    second: Five Glowing Ornate Frames_58
+  - first:
+      213: -1283291540112680821
+    second: Five Glowing Ornate Frames_59
+  - first:
+      213: 5294765214716864396
+    second: Five Glowing Ornate Frames_60
+  - first:
+      213: -6626573251444655859
+    second: Five Glowing Ornate Frames_61
+  - first:
+      213: -93092723276877384
+    second: Five Glowing Ornate Frames_62
+  - first:
+      213: -6373642921978884414
+    second: Five Glowing Ornate Frames_63
+  - first:
+      213: 49130874385299972
+    second: Five Glowing Ornate Frames_64
+  - first:
+      213: -7486282352340174069
+    second: Five Glowing Ornate Frames_65
+  - first:
+      213: -1575880232713693180
+    second: Five Glowing Ornate Frames_66
+  - first:
+      213: -2858326585140855342
+    second: Five Glowing Ornate Frames_67
+  - first:
+      213: 8373126463001976401
+    second: Five Glowing Ornate Frames_68
+  - first:
+      213: 7800639498740971981
+    second: Five Glowing Ornate Frames_69
+  - first:
+      213: -4949448823923418134
+    second: Five Glowing Ornate Frames_70
+  - first:
+      213: -6248923839234032511
+    second: Five Glowing Ornate Frames_71
+  - first:
+      213: -8523951024327845711
+    second: Five Glowing Ornate Frames_72
+  - first:
+      213: -4510445653213954453
+    second: Five Glowing Ornate Frames_73
+  - first:
+      213: -2852825253735078209
+    second: Five Glowing Ornate Frames_74
+  - first:
+      213: 1717727871350031884
+    second: Five Glowing Ornate Frames_75
+  - first:
+      213: -506275001497915471
+    second: Five Glowing Ornate Frames_76
+  - first:
+      213: -1716798364006590262
+    second: Five Glowing Ornate Frames_77
+  - first:
+      213: 4575772823414860775
+    second: Five Glowing Ornate Frames_78
+  - first:
+      213: 5622454370480013118
+    second: Five Glowing Ornate Frames_79
+  - first:
+      213: 4223958525574525276
+    second: Five Glowing Ornate Frames_80
+  - first:
+      213: -2924928217954848567
+    second: Five Glowing Ornate Frames_81
+  - first:
+      213: -3869212566635582651
+    second: Five Glowing Ornate Frames_82
+  - first:
+      213: -6408450707593378837
+    second: Five Glowing Ornate Frames_83
+  - first:
+      213: 528687399858779533
+    second: Five Glowing Ornate Frames_84
+  - first:
+      213: 4368108419482809632
+    second: Five Glowing Ornate Frames_85
+  - first:
+      213: -1996467191833535338
+    second: Five Glowing Ornate Frames_86
+  - first:
+      213: 3064279390873884900
+    second: Five Glowing Ornate Frames_87
+  - first:
+      213: -7385612945986436661
+    second: Five Glowing Ornate Frames_88
+  - first:
+      213: 216176607180915481
+    second: Five Glowing Ornate Frames_89
+  - first:
+      213: -6964982162893875713
+    second: Five Glowing Ornate Frames_90
+  - first:
+      213: 4697607633639332046
+    second: Five Glowing Ornate Frames_91
+  - first:
+      213: 2690900782542413002
+    second: Five Glowing Ornate Frames_92
+  - first:
+      213: -1890883475862425942
+    second: Five Glowing Ornate Frames_93
+  - first:
+      213: -1856262451922928488
+    second: Five Glowing Ornate Frames_94
+  - first:
+      213: 5426626236180021135
+    second: Five Glowing Ornate Frames_95
+  - first:
+      213: 6080452468381901612
+    second: Five Glowing Ornate Frames_96
+  - first:
+      213: 2987090182452442770
+    second: Five Glowing Ornate Frames_97
+  - first:
+      213: -1882424249242092556
+    second: Five Glowing Ornate Frames_98
+  - first:
+      213: -4780855655894791347
+    second: Five Glowing Ornate Frames_99
+  - first:
+      213: 7628525062503259274
+    second: Five Glowing Ornate Frames_100
+  - first:
+      213: -927361270490751314
+    second: Five Glowing Ornate Frames_101
+  - first:
+      213: -3074641057077444465
+    second: Five Glowing Ornate Frames_102
+  - first:
+      213: 2862416815442351709
+    second: Five Glowing Ornate Frames_103
+  - first:
+      213: -4950443273592463345
+    second: Five Glowing Ornate Frames_104
+  - first:
+      213: 2319836418828724035
+    second: Five Glowing Ornate Frames_105
+  - first:
+      213: -9217886340738330857
+    second: Five Glowing Ornate Frames_106
+  - first:
+      213: -5242966169797382787
+    second: Five Glowing Ornate Frames_107
+  - first:
+      213: 3845523732731949875
+    second: Five Glowing Ornate Frames_108
+  - first:
+      213: -5177427800738015550
+    second: Five Glowing Ornate Frames_109
+  - first:
+      213: 4842471282735996185
+    second: Five Glowing Ornate Frames_110
+  - first:
+      213: 7974502514707440339
+    second: Five Glowing Ornate Frames_111
+  - first:
+      213: -3911837547470569374
+    second: Five Glowing Ornate Frames_112
+  - first:
+      213: -7257139087902807944
+    second: Five Glowing Ornate Frames_113
+  - first:
+      213: -6885458790649277630
+    second: Five Glowing Ornate Frames_114
+  - first:
+      213: 6844111649066876492
+    second: Five Glowing Ornate Frames_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Five Glowing Ornate Frames_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 190
+        width: 390
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d307b91987e7f23b0800000000000000
+      internalID: -5535066360710991811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Five Glowing Ornate Frames_1
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 193
+        width: 390
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac8abcaa223aa5b0800000000000000
+      internalID: -5356413647935861590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Five Glowing Ornate Frames_2
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 191
+        width: 390
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2240515beeac8b5b0800000000000000
+      internalID: -5352305030540753886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Five Glowing Ornate Frames_3
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 195
+        width: 390
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da346f559c31c1b40800000000000000
+      internalID: 5412222607644050349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Five Glowing Ornate Frames_4
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 196
+        width: 390
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71cf0e2f2b871b10800000000000000
+      internalID: 1952181998240907644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ae845c8090b9cec4c823e3e1599d2c40
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Five Glowing Ornate Frames_0: -5535066360710991811
+      Five Glowing Ornate Frames_1: -5356413647935861590
+      Five Glowing Ornate Frames_10: -8990974830607655237
+      Five Glowing Ornate Frames_100: 7628525062503259274
+      Five Glowing Ornate Frames_101: -927361270490751314
+      Five Glowing Ornate Frames_102: -3074641057077444465
+      Five Glowing Ornate Frames_103: 2862416815442351709
+      Five Glowing Ornate Frames_104: -4950443273592463345
+      Five Glowing Ornate Frames_105: 2319836418828724035
+      Five Glowing Ornate Frames_106: -9217886340738330857
+      Five Glowing Ornate Frames_107: -5242966169797382787
+      Five Glowing Ornate Frames_108: 3845523732731949875
+      Five Glowing Ornate Frames_109: -5177427800738015550
+      Five Glowing Ornate Frames_11: -9038508763837986581
+      Five Glowing Ornate Frames_110: 4842471282735996185
+      Five Glowing Ornate Frames_111: 7974502514707440339
+      Five Glowing Ornate Frames_112: -3911837547470569374
+      Five Glowing Ornate Frames_113: -7257139087902807944
+      Five Glowing Ornate Frames_114: -6885458790649277630
+      Five Glowing Ornate Frames_115: 6844111649066876492
+      Five Glowing Ornate Frames_12: 659614219122112137
+      Five Glowing Ornate Frames_13: 6083868242022806710
+      Five Glowing Ornate Frames_14: -1574359650703418958
+      Five Glowing Ornate Frames_15: -76394117020415661
+      Five Glowing Ornate Frames_16: -5527513300879785157
+      Five Glowing Ornate Frames_17: -4555106610392928576
+      Five Glowing Ornate Frames_18: -7146480803303934149
+      Five Glowing Ornate Frames_19: -8177005316999314467
+      Five Glowing Ornate Frames_2: -5352305030540753886
+      Five Glowing Ornate Frames_20: 2459925969932357260
+      Five Glowing Ornate Frames_21: -7354465230324929908
+      Five Glowing Ornate Frames_22: -628485483405057677
+      Five Glowing Ornate Frames_23: -3718802193333477355
+      Five Glowing Ornate Frames_24: 6835758967619258226
+      Five Glowing Ornate Frames_25: 7737706113497452326
+      Five Glowing Ornate Frames_26: 4093327623449441528
+      Five Glowing Ornate Frames_27: 1252870993759553266
+      Five Glowing Ornate Frames_28: -816027389729211945
+      Five Glowing Ornate Frames_29: -7464841575164164863
+      Five Glowing Ornate Frames_3: 5412222607644050349
+      Five Glowing Ornate Frames_30: 8839719900137842546
+      Five Glowing Ornate Frames_31: 371177079240800369
+      Five Glowing Ornate Frames_32: -4168417842078415904
+      Five Glowing Ornate Frames_33: -8006316304092192070
+      Five Glowing Ornate Frames_34: 3892305663982048833
+      Five Glowing Ornate Frames_35: 7297608451054590181
+      Five Glowing Ornate Frames_36: -7996456673965983642
+      Five Glowing Ornate Frames_37: -785032893438837790
+      Five Glowing Ornate Frames_38: 3491485768807619825
+      Five Glowing Ornate Frames_39: -7593990369047785295
+      Five Glowing Ornate Frames_4: 1952181998240907644
+      Five Glowing Ornate Frames_40: -5538646035060597966
+      Five Glowing Ornate Frames_41: 4962663706631370726
+      Five Glowing Ornate Frames_42: -6981510250232877266
+      Five Glowing Ornate Frames_43: -1129751388346944198
+      Five Glowing Ornate Frames_44: 8381209209461014090
+      Five Glowing Ornate Frames_45: -5672767216299363483
+      Five Glowing Ornate Frames_46: 8818888534926137231
+      Five Glowing Ornate Frames_47: 5409453762479876525
+      Five Glowing Ornate Frames_48: -1648450538217322636
+      Five Glowing Ornate Frames_49: 8147508893006171752
+      Five Glowing Ornate Frames_5: -4546666385561828963
+      Five Glowing Ornate Frames_50: 4853584849136148713
+      Five Glowing Ornate Frames_51: -3647356987541906049
+      Five Glowing Ornate Frames_52: -1321746506556656031
+      Five Glowing Ornate Frames_53: 2403205649789532425
+      Five Glowing Ornate Frames_54: -445591126532607585
+      Five Glowing Ornate Frames_55: -3254054450089348140
+      Five Glowing Ornate Frames_56: 1212775887007858841
+      Five Glowing Ornate Frames_57: -2399057459709362661
+      Five Glowing Ornate Frames_58: -6558765401383312156
+      Five Glowing Ornate Frames_59: -1283291540112680821
+      Five Glowing Ornate Frames_6: -3518653315440871818
+      Five Glowing Ornate Frames_60: 5294765214716864396
+      Five Glowing Ornate Frames_61: -6626573251444655859
+      Five Glowing Ornate Frames_62: -93092723276877384
+      Five Glowing Ornate Frames_63: -6373642921978884414
+      Five Glowing Ornate Frames_64: 49130874385299972
+      Five Glowing Ornate Frames_65: -7486282352340174069
+      Five Glowing Ornate Frames_66: -1575880232713693180
+      Five Glowing Ornate Frames_67: -2858326585140855342
+      Five Glowing Ornate Frames_68: 8373126463001976401
+      Five Glowing Ornate Frames_69: 7800639498740971981
+      Five Glowing Ornate Frames_7: -6138707552865443284
+      Five Glowing Ornate Frames_70: -4949448823923418134
+      Five Glowing Ornate Frames_71: -6248923839234032511
+      Five Glowing Ornate Frames_72: -8523951024327845711
+      Five Glowing Ornate Frames_73: -4510445653213954453
+      Five Glowing Ornate Frames_74: -2852825253735078209
+      Five Glowing Ornate Frames_75: 1717727871350031884
+      Five Glowing Ornate Frames_76: -506275001497915471
+      Five Glowing Ornate Frames_77: -1716798364006590262
+      Five Glowing Ornate Frames_78: 4575772823414860775
+      Five Glowing Ornate Frames_79: 5622454370480013118
+      Five Glowing Ornate Frames_8: -2369266784520498928
+      Five Glowing Ornate Frames_80: 4223958525574525276
+      Five Glowing Ornate Frames_81: -2924928217954848567
+      Five Glowing Ornate Frames_82: -3869212566635582651
+      Five Glowing Ornate Frames_83: -6408450707593378837
+      Five Glowing Ornate Frames_84: 528687399858779533
+      Five Glowing Ornate Frames_85: 4368108419482809632
+      Five Glowing Ornate Frames_86: -1996467191833535338
+      Five Glowing Ornate Frames_87: 3064279390873884900
+      Five Glowing Ornate Frames_88: -7385612945986436661
+      Five Glowing Ornate Frames_89: 216176607180915481
+      Five Glowing Ornate Frames_9: 5012625861620781606
+      Five Glowing Ornate Frames_90: -6964982162893875713
+      Five Glowing Ornate Frames_91: 4697607633639332046
+      Five Glowing Ornate Frames_92: 2690900782542413002
+      Five Glowing Ornate Frames_93: -1890883475862425942
+      Five Glowing Ornate Frames_94: -1856262451922928488
+      Five Glowing Ornate Frames_95: 5426626236180021135
+      Five Glowing Ornate Frames_96: 6080452468381901612
+      Five Glowing Ornate Frames_97: 2987090182452442770
+      Five Glowing Ornate Frames_98: -1882424249242092556
+      Five Glowing Ornate Frames_99: -4780855655894791347
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

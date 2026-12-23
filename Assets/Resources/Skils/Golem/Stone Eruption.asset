@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4332647647732328877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
+  m_Name: Stone Eruption - Targeting
+  m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
+  aimMode: 1
+  targetTeam: 0
+  priority: 1
+  castRange: 6
+  requiresLineOfSight: 1
+  includeCaster: 0
+  allowCastWithoutTarget: 0
+--- !u!114 &-1178564949214202794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
+  m_Name: Stone Eruption - Presentation
+  m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
+  animationName: Attack
+  castDuration: 1.2
+  impactProgress: 0.5
+  castVFX: {fileID: 0}
+  castVFXDuration: 3
+  hitVFX: {fileID: 5333360942703687587, guid: a3dfab4e161b78344a3d99699f5b8168, type: 3}
+  hitVFXDuration: 2
+  expireVFX: {fileID: 0}
+  castSound: {fileID: 0}
+  hitSound: {fileID: 0}
+  expireSound: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86a79b795ce1b646962e915f91d57bd, type: 3}
+  m_Name: Stone Eruption
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterSkillData
+  skillID: golem_stone_eruption
+  skillName: Stone Eruption
+  skillIcon: {fileID: 21300000, guid: 595691bb1b206174ab094b26cba067aa, type: 3}
+  allowAutomaticCast: 1
+  autoSkillPriority: 1.3
+  autoOnlyDuringCombat: 1
+  autoMaxTargetHealthPercent: 100
+  autoMinimumTargets: 1
+  autoRepeatMultiplier: 0.4
+  description: Erupts jagged stone spikes beneath an enemy, dealing heavy Earth damage to surrounding enemies.
+  useModularRuntime: 1
+  targetingProfile: {fileID: -4332647647732328877}
+  deliveryProfile: {fileID: 5220832339935783915}
+  effectProfiles:
+  - effect: {fileID: 2914824722558037144}
+    trigger: 1
+    recipient: 0
+    radius: 2
+    includeCaster: 1
+  presentationProfile: {fileID: -1178564949214202794}
+  skillType: 0
+  element: 3
+  skillEffect: 0
+  attackStyle: 0
+  targetType: 0
+  attackRange: 2
+  cooldown: 12
+  areaRadius: 2
+  basePowerPercent: 100
+  powerIncreasePerLevel: 10
+  maxSkillLevel: 5
+  animationName: 
+  impactProgress: 0.5
+  castDuration: 0.8
+  lungeDistance: 2
+  lungeStopDistance: 0.65
+  skillVFX: {fileID: 0}
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 8
+  projectileTravelDistance: 6
+  healBasePercent: 20
+  healPercentPerLevel: 5
+  autoHealThresholdPercent: 50
+  hitVFX: {fileID: 0}
+  hitEffectDuration: 0.6
+  effectDuration: 3
+  baseUpgradeCost: 1000
+--- !u!114 &2914824722558037144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a3c64e249d9ea468de062604354c55, type: 3}
+  m_Name: Stone Eruption - Damage Effect
+  m_EditorClassIdentifier: Assembly-CSharp::DamageSkillEffectData
+  scale: 0
+  baseAmount: 160
+  amountPerLevel: 20
+  useSkillElement: 1
+  element: 3
+  canCrit: 1
+  ignoreDefense: 0
+--- !u!114 &5220832339935783915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9a129a2561e08e499efe9a9d1a8147a, type: 3}
+  m_Name: Stone Eruption - Area Delivery
+  m_EditorClassIdentifier: Assembly-CSharp::AreaSkillDeliveryData
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  shape: 0
+  origin: 1
+  radius: 2
+  innerRadius: 0
+  coneAngle: 90
+  length: 4
+  width: 1
+  activation: 0
+  delay: 0.4
+  duration: 0
+  tickInterval: 0.5
+  followOrigin: 0
+  expandOverTime: 0
+  startRadius: 0
+  maxTargets: 0
+  requireClearPath: 1

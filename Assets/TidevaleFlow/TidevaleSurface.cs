@@ -1,0 +1,177 @@
+using UnityEngine;
+using UnityEngine.Tilemaps;
+using System.Collections.Generic;
+#if UNITY_EDITOR
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+#endif
+namespace TidevaleFlow {
+[ExecuteAlways, DisallowMultipleComponent, RequireComponent(typeof(Tilemap),typeof(TilemapRenderer))]
+public sealed class TidevaleSurface : MonoBehaviour {
+    [System.Serializable] class Patch {
+        public int x,y;
+        public byte[] source,png;
+        [System.NonSerialized] public SpriteRenderer view;
+    }
+    [SerializeField,HideInInspector] List<Patch> patches=new List<Patch>();
+    Tilemap terrain;
+    TilemapRenderer original;
+    void OnEnable(){
+        terrain=GetComponent<Tilemap>();
+        original=GetComponent<TilemapRenderer>();
+#if UNITY_EDITOR
+        if(!Application.IsPlaying(gameObject)){
+            EditorApplication.update+=Tick;
+            EditorSceneManager.sceneSaving+=OnSave;
+            Tilemap.tilemapTileChanged+=Changed;
+            Undo.undoRedoPerformed+=Queue;
+            Queue();
+            return;
+        }
+#endif
+        foreach(var p in patches)Show(p);
+        original.forceRenderingOff=patches.Count>0;
+    }
+    void OnDisable(){
+#if UNITY_EDITOR
+        EditorApplication.update-=Tick;
+        EditorSceneManager.sceneSaving-=OnSave;
+        Tilemap.tilemapTileChanged-=Changed;
+        Undo.undoRedoPerformed-=Queue;
+#endif
+        if(original)original.forceRenderingOff=false;
+        foreach(var p in patches)Release(p);
+    }
+    static void Dispose(Object obj){
+        if(!obj)return;
+        if(Application.isPlaying)Destroy(obj);else DestroyImmediate(obj);
+    }
+    static void Release(Patch p){
+        if(!p.view)return;
+        var sp=p.view.sprite;
+        p.view.enabled=false;
+        Dispose(p.view.gameObject);
+        p.view=null;
+        if(sp){var texture=sp.texture;Dispose(sp);Dispose(texture);}
+    }
+    void Show(Patch p){
+        if(p.view)return;
+        var texture=new Texture2D(2,2,TextureFormat.RGBA32,false);
+        texture.hideFlags=HideFlags.HideAndDontSave;
+        if(!texture.LoadImage(p.png,true)){Dispose(texture);return;}
+        texture.filterMode=FilterMode.Point;
+        texture.wrapMode=TextureWrapMode.Clamp;
+        var sprite=Sprite.Create(texture,new Rect(0,0,texture.width,texture.height),Vector2.zero,16,0,SpriteMeshType.FullRect);
+        sprite.hideFlags=HideFlags.HideAndDontSave;
+        var go=new GameObject("Flow preview");
+        go.hideFlags=HideFlags.HideAndDontSave;
+        go.layer=gameObject.layer;
+        go.transform.SetParent(transform,false);
+        go.transform.localPosition=new Vector3(p.x,p.y,0);
+        p.view=go.AddComponent<SpriteRenderer>();
+        p.view.sprite=sprite;
+        p.view.sortingLayerID=original.sortingLayerID;
+        p.view.sortingOrder=original.sortingOrder;
+        p.view.sharedMaterial=original.sharedMaterial;
+    }
+#if UNITY_EDITOR
+    bool queued;
+    double next;
+    void Queue(){queued=true;}
+    void Changed(Tilemap map,Tilemap.SyncTile[] changes){if(map==terrain)Queue();}
+    void OnSave(Scene scene,string path){if(this && scene==gameObject.scene)Bake(false);}
+    void Tick(){
+        if(!this||!isActiveAndEnabled||EditorApplication.isCompiling||EditorApplication.isUpdating||
+           EditorApplication.isPlayingOrWillChangePlaymode||!queued||EditorApplication.timeSinceStartup<next)return;
+        Bake(false);
+        next=EditorApplication.timeSinceStartup+.085;
+    }
+    static int Floor12(int v)=>Mathf.FloorToInt(v/12f)*12;
+    static bool Same(byte[] a,byte[] b){
+        if(a==null||a.Length!=b.Length)return false;
+        for(int i=0;i<a.Length;i++)if(a[i]!=b[i])return false;
+        return true;
+    }
+    static int Kind(TileBase t){
+        var field=t.GetType().GetField("kind");
+        if(field!=null&&field.FieldType==typeof(int))return (int)field.GetValue(t);
+        return -1;
+    }
+    [ContextMenu("Rebuild smooth terrain")]
+    public void Rebuild(){Bake(true);}
+    public void Bake(bool force){
+        if(!isActiveAndEnabled||!terrain||Application.IsPlaying(gameObject))return;
+        queued=false;
+        var bounds=terrain.cellBounds;
+        if((long)bounds.size.x*bounds.size.y>1500000||bounds.size.z>1){
+            original.forceRenderingOff=false;
+            foreach(var patch in patches)Release(patch);
+            Debug.LogError("Flow needs one XY layer with compact bounds. Compress tilemap bounds and rebuild.",this);return;
+        }
+        var palette=new Dictionary<TileBase,int>();
+        var raw=terrain.GetTilesBlock(bounds);
+        var grid=new byte[raw.Length];
+        for(int i=0;i<raw.Length;i++){
+            var t=raw[i];
+            if(!t){grid[i]=12;continue;}
+            if(!palette.TryGetValue(t,out int k)){
+                k=Kind(t);
+                if(k<0||k>11){
+                    original.forceRenderingOff=false;
+                    foreach(var patch in patches)Release(patch);
+                    Debug.LogError("Use only TidevaleEdit terrain tiles here. Move other tiles to a separate tilemap.",this);return;
+                }
+                palette.Add(t,k);
+            }
+            grid[i]=(byte)k;
+        }
+        var old=new Dictionary<Vector2Int,Patch>();
+        foreach(var p in patches)old[new Vector2Int(p.x,p.y)]=p;
+        var fresh=new List<Patch>();
+        var brush=new FlowPaint();
+        bool changed=false;
+        const int side=FlowPaint.Side,pad=FlowPaint.Pad,stride=FlowPaint.Stride;
+        var input=new byte[stride*stride];
+        Texture2D encoder=null;
+        try{
+            for(int y=Floor12(bounds.yMin);y<bounds.yMax;y+=side)
+            for(int x=Floor12(bounds.xMin);x<bounds.xMax;x+=side){
+                bool used=false;
+                for(int v=0;v<stride;v++)for(int u=0;u<stride;u++){
+                    int tx=x+u-pad,ty=y+side-1-v+pad;
+                    byte k=12;
+                    if(tx>=bounds.xMin&&tx<bounds.xMax&&ty>=bounds.yMin&&ty<bounds.yMax)
+                        k=grid[(ty-bounds.yMin)*bounds.size.x+tx-bounds.xMin];
+                    input[v*stride+u]=k;
+                    if(k!=12&&u>=pad&&u<pad+side&&v>=pad&&v<pad+side)used=true;
+                }
+                if(!used)continue;
+                var key=new Vector2Int(x,y);
+                if(!old.TryGetValue(key,out Patch p))p=new Patch{x=x,y=y};
+                old.Remove(key);
+                if(force||!Same(p.source,input)||p.png==null||p.png.Length==0){
+                    if(!encoder)encoder=new Texture2D(FlowPaint.Size,FlowPaint.Size,TextureFormat.RGBA32,false);
+                    encoder.LoadRawTextureData(brush.Render(input,(x+80)*16,(60-y-side)*16));
+                    encoder.Apply(false,false);
+                    p.png=encoder.EncodeToPNG();
+                    p.source=(byte[])input.Clone();
+                    Release(p);
+                    changed=true;
+                }
+                Show(p);
+                fresh.Add(p);
+            }
+        }finally{Dispose(encoder);}
+        foreach(var p in old.Values){Release(p);changed=true;}
+        patches=fresh;
+        original.forceRenderingOff=fresh.Count>0;
+        if(changed){
+            EditorUtility.SetDirty(this);
+            if(!EditorApplication.isPlayingOrWillChangePlaymode)EditorSceneManager.MarkSceneDirty(gameObject.scene);
+        }
+        SceneView.RepaintAll();
+    }
+#endif
+}
+}

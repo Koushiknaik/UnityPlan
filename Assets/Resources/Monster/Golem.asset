@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba3e765d00adc694fa5d49cb61fc1ad6, type: 3}
+  m_Name: Golem
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  rarity: 0
+  defense: 8
+  monsterID: golem_01
+  monsterName: Golem
+  description: A small stone monster powered by mysterious blue crystals. Although slow-moving, its sturdy rocky body provides excellent defense, and its oversized fists deliver powerful blows. The tiny sprout on its head hints at its hidden evolutionary potential.
+  icon: {fileID: 156994465, guid: 32e26838afeb02740b6fbb917fac5bcf, type: 3}
+  monsterPrefab: {fileID: 1268667395158055043, guid: 889df5243350c304487817ab1751ec7a, type: 3}
+  monsterLevel: 1
+  maxHealth: 60
+  damage: 5
+  walkSpeed: 0.8
+  runSpeed: 1.2
+  moveSpeed: 1.5
+  detectionRange: 4
+  attackRange: 1.2
+  attackCooldown: 1.8
+  attackImpactProgress: 0.5
+  attackPreparationProgress: 0.2
+  lungeStopDistance: 0.65
+  attackStyle: 0
+  lungeDistance: 1
+  patrolRadius: 3
+  patrolWaitTime: 2
+  monsterCardPrefab: {fileID: 6572280547803609842, guid: e00622eee91efb548b67ccfc54c37e26, type: 3}
+  monsterCardItem: {fileID: 11400000, guid: a0f9338daf150464797d46fb9c1400b5, type: 2}
+  cardLifetime: 90
+  materialDropTable:
+  - materialItem: {fileID: 11400000, guid: c084a9bf2885b434e9fcbe00034c6512, type: 2}
+    dropChance: 21
+    minQuantity: 1
+    maxQuantity: 1
+  displaySprite: {fileID: 21300000, guid: d22b3a716899c80498f0879de5dfe8ea, type: 3}
+  displayBackground: {fileID: 21300000, guid: 05d9b1c595a9db54fa27aa66ff8ab44b, type: 3}
+  element: 3
+  monsterType: Beast
+  growthRank: D
+  speed: 10
+  criticalChance: 5
+  criticalDamage: 150
+  maxLevel: 40
+  requiredExperience: 50
+  skillDescription: 
+  learnableSkills:
+  - skillData: {fileID: 11400000, guid: c344eeff3238c7e4186a58f292e9eaae, type: 2}
+    requiredMonsterLevel: 1
+  - skillData: {fileID: 11400000, guid: 13f7c3e62779c274cb044faea1abb697, type: 2}
+    requiredMonsterLevel: 3
+  - skillData: {fileID: 11400000, guid: 8fdf6058b3f2c514d8afdf312ab12ba8, type: 2}
+    requiredMonsterLevel: 5
+  - skillData: {fileID: 11400000, guid: 202ec3174a35945459a57076cd08c699, type: 2}
+    requiredMonsterLevel: 1
+  companionPrefab: {fileID: 7003585354298590222, guid: 1a27629c3253d344397b546e56231fca, type: 3}
+  evolutionPaths: []
+  wildStatGrowthPercent: 10

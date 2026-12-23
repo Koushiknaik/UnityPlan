@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 31e36e128975a67409496a01764eaebf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1143471401436477840
+    second: Fantasy Monster RPG UI Sprite Sheet_0
+  - first:
+      213: -5296045924368320106
+    second: Fantasy Monster RPG UI Sprite Sheet_1
+  - first:
+      213: -3223171814104125277
+    second: Fantasy Monster RPG UI Sprite Sheet_2
+  - first:
+      213: 6113767630250388214
+    second: Fantasy Monster RPG UI Sprite Sheet_3
+  - first:
+      213: 2862950314336510234
+    second: Fantasy Monster RPG UI Sprite Sheet_4
+  - first:
+      213: -7517170083169139951
+    second: Fantasy Monster RPG UI Sprite Sheet_5
+  - first:
+      213: -7934133434805320796
+    second: Fantasy Monster RPG UI Sprite Sheet_6
+  - first:
+      213: -2492048097406666763
+    second: Fantasy Monster RPG UI Sprite Sheet_7
+  - first:
+      213: 1796857658318127280
+    second: Fantasy Monster RPG UI Sprite Sheet_8
+  - first:
+      213: -604670768627840854
+    second: Fantasy Monster RPG UI Sprite Sheet_9
+  - first:
+      213: 6226909195820876892
+    second: Fantasy Monster RPG UI Sprite Sheet_10
+  - first:
+      213: -4813300569714012213
+    second: Fantasy Monster RPG UI Sprite Sheet_11
+  - first:
+      213: 8087495309110358797
+    second: Fantasy Monster RPG UI Sprite Sheet_12
+  - first:
+      213: -8408624153221162043
+    second: Fantasy Monster RPG UI Sprite Sheet_13
+  - first:
+      213: 1409797318479095489
+    second: Fantasy Monster RPG UI Sprite Sheet_14
+  - first:
+      213: -3803218686274642311
+    second: Fantasy Monster RPG UI Sprite Sheet_15
+  - first:
+      213: 7540588610202971626
+    second: Fantasy Monster RPG UI Sprite Sheet_16
+  - first:
+      213: -6868476676629704474
+    second: Fantasy Monster RPG UI Sprite Sheet_17
+  - first:
+      213: -7834266812584230611
+    second: Fantasy Monster RPG UI Sprite Sheet_18
+  - first:
+      213: -8725461199269589430
+    second: Fantasy Monster RPG UI Sprite Sheet_19
+  - first:
+      213: -759426716432317595
+    second: Fantasy Monster RPG UI Sprite Sheet_20
+  - first:
+      213: -1502667942004134766
+    second: Fantasy Monster RPG UI Sprite Sheet_21
+  - first:
+      213: 4746491974578774695
+    second: Fantasy Monster RPG UI Sprite Sheet_22
+  - first:
+      213: 2612398969207466468
+    second: Fantasy Monster RPG UI Sprite Sheet_23
+  - first:
+      213: 7617657948859482833
+    second: Fantasy Monster RPG UI Sprite Sheet_24
+  - first:
+      213: 4038117534927686331
+    second: Fantasy Monster RPG UI Sprite Sheet_25
+  - first:
+      213: -14770652432078339
+    second: Fantasy Monster RPG UI Sprite Sheet_26
+  - first:
+      213: 7534773852961401821
+    second: Fantasy Monster RPG UI Sprite Sheet_27
+  - first:
+      213: -4743707312665902235
+    second: Fantasy Monster RPG UI Sprite Sheet_28
+  - first:
+      213: 2574289112914369696
+    second: Fantasy Monster RPG UI Sprite Sheet_29
+  - first:
+      213: 5553575732111291977
+    second: Fantasy Monster RPG UI Sprite Sheet_30
+  - first:
+      213: 6340074753934954278
+    second: Fantasy Monster RPG UI Sprite Sheet_31
+  - first:
+      213: -3792477090323615038
+    second: Fantasy Monster RPG UI Sprite Sheet_32
+  - first:
+      213: 5000851194806348067
+    second: Fantasy Monster RPG UI Sprite Sheet_33
+  - first:
+      213: 6405618824487445033
+    second: Fantasy Monster RPG UI Sprite Sheet_34
+  - first:
+      213: 4514820555468516086
+    second: Fantasy Monster RPG UI Sprite Sheet_35
+  - first:
+      213: -4016023560849867835
+    second: Fantasy Monster RPG UI Sprite Sheet_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 924
+        width: 170
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09970756e2d6edf00800000000000000
+      internalID: 1143471401436477840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 817
+        width: 973
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699fedb9a4aa086b0800000000000000
+      internalID: -5296045924368320106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1056
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0b54aef4ef443d0800000000000000
+      internalID: -3223171814104125277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1026
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa2b50844778d450800000000000000
+      internalID: 6113767630250388214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1013
+        width: 80
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11ee9f642e3bb720800000000000000
+      internalID: 2862950314336510234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 1012
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113828413a5ada790800000000000000
+      internalID: -7517170083169139951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 1000
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a301e98dab44e190800000000000000
+      internalID: -7934133434805320796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 680
+        width: 172
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f733e675777a6dd0800000000000000
+      internalID: -2492048097406666763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 637
+        width: 214
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b00ef32588bfe810800000000000000
+      internalID: 1796857658318127280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 836
+        width: 426
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa800edb327cb97f0800000000000000
+      internalID: -604670768627840854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 698
+        width: 206
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5444890cec6a6650800000000000000
+      internalID: 6226909195820876892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 534
+        width: 798
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfc20142a8b33db0800000000000000
+      internalID: -4813300569714012213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 231
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03392e522e8c3070800000000000000
+      internalID: 8087495309110358797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 542
+        width: 106
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb9b7922e09e4b80800000000000000
+      internalID: -8408624153221162043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 530
+        width: 175
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6ae35113b909310800000000000000
+      internalID: 1409797318479095489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 530
+        width: 170
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ed87151c0483bc0800000000000000
+      internalID: -3803218686274642311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 631
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed2184a36d85a860800000000000000
+      internalID: 7540588610202971626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 619
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e05e657ad44ea0a0800000000000000
+      internalID: -6868476676629704474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 599
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21094877d7174390800000000000000
+      internalID: -7834266812584230611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 603
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e051cc44fe8e680800000000000000
+      internalID: -8725461199269589430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 593
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5634c1ecc69f575f0800000000000000
+      internalID: -759426716432317595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 573
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ce97dd773752be0800000000000000
+      internalID: -1502667942004134766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 580
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2a20a8d4deed140800000000000000
+      internalID: 4746491974578774695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 566
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9253b750b114420800000000000000
+      internalID: 2612398969207466468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 556
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2433e5b8b57b960800000000000000
+      internalID: 7617657948859482833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 584
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba04aec0864a0830800000000000000
+      internalID: 4038117534927686331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 572
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df96fac7b268bcff0800000000000000
+      internalID: -14770652432078339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 574
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb6aa8f5e4e09860800000000000000
+      internalID: 7534773852961401821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 570
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56340261557fa2eb0800000000000000
+      internalID: -4743707312665902235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 0
+        width: 890
+        height: 559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac9a6c1f46b9b320800000000000000
+      internalID: 2574289112914369696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 400
+        width: 312
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94639b944b3421d40800000000000000
+      internalID: 5553575732111291977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 37
+        width: 566
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f07b5c5687cf750800000000000000
+      internalID: 6340074753934954278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 33
+        width: 149
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c234740e2a6e5bc0800000000000000
+      internalID: -3792477090323615038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 185
+        width: 265
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32925018aa7966540800000000000000
+      internalID: 5000851194806348067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 197
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9222128e16455e850800000000000000
+      internalID: 6405618824487445033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 212
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa2559ef5dd7ae30800000000000000
+      internalID: 4514820555468516086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Monster RPG UI Sprite Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 33
+        width: 132
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbb1f569d73448c0800000000000000
+      internalID: -4016023560849867835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fantasy Monster RPG UI Sprite Sheet_0: 1143471401436477840
+      Fantasy Monster RPG UI Sprite Sheet_1: -5296045924368320106
+      Fantasy Monster RPG UI Sprite Sheet_10: 6226909195820876892
+      Fantasy Monster RPG UI Sprite Sheet_11: -4813300569714012213
+      Fantasy Monster RPG UI Sprite Sheet_12: 8087495309110358797
+      Fantasy Monster RPG UI Sprite Sheet_13: -8408624153221162043
+      Fantasy Monster RPG UI Sprite Sheet_14: 1409797318479095489
+      Fantasy Monster RPG UI Sprite Sheet_15: -3803218686274642311
+      Fantasy Monster RPG UI Sprite Sheet_16: 7540588610202971626
+      Fantasy Monster RPG UI Sprite Sheet_17: -6868476676629704474
+      Fantasy Monster RPG UI Sprite Sheet_18: -7834266812584230611
+      Fantasy Monster RPG UI Sprite Sheet_19: -8725461199269589430
+      Fantasy Monster RPG UI Sprite Sheet_2: -3223171814104125277
+      Fantasy Monster RPG UI Sprite Sheet_20: -759426716432317595
+      Fantasy Monster RPG UI Sprite Sheet_21: -1502667942004134766
+      Fantasy Monster RPG UI Sprite Sheet_22: 4746491974578774695
+      Fantasy Monster RPG UI Sprite Sheet_23: 2612398969207466468
+      Fantasy Monster RPG UI Sprite Sheet_24: 7617657948859482833
+      Fantasy Monster RPG UI Sprite Sheet_25: 4038117534927686331
+      Fantasy Monster RPG UI Sprite Sheet_26: -14770652432078339
+      Fantasy Monster RPG UI Sprite Sheet_27: 7534773852961401821
+      Fantasy Monster RPG UI Sprite Sheet_28: -4743707312665902235
+      Fantasy Monster RPG UI Sprite Sheet_29: 2574289112914369696
+      Fantasy Monster RPG UI Sprite Sheet_3: 6113767630250388214
+      Fantasy Monster RPG UI Sprite Sheet_30: 5553575732111291977
+      Fantasy Monster RPG UI Sprite Sheet_31: 6340074753934954278
+      Fantasy Monster RPG UI Sprite Sheet_32: -3792477090323615038
+      Fantasy Monster RPG UI Sprite Sheet_33: 5000851194806348067
+      Fantasy Monster RPG UI Sprite Sheet_34: 6405618824487445033
+      Fantasy Monster RPG UI Sprite Sheet_35: 4514820555468516086
+      Fantasy Monster RPG UI Sprite Sheet_36: -4016023560849867835
+      Fantasy Monster RPG UI Sprite Sheet_4: 2862950314336510234
+      Fantasy Monster RPG UI Sprite Sheet_5: -7517170083169139951
+      Fantasy Monster RPG UI Sprite Sheet_6: -7934133434805320796
+      Fantasy Monster RPG UI Sprite Sheet_7: -2492048097406666763
+      Fantasy Monster RPG UI Sprite Sheet_8: 1796857658318127280
+      Fantasy Monster RPG UI Sprite Sheet_9: -604670768627840854
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

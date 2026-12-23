@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d2ec0296551da84f8a9d9f962ffb2bb, type: 3}
+  m_Name: FirstQuest
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questID: first_evolution
+  questName: Tamer's First Journey
+  description: Learn the basics of becoming a Tamer, capture your first monster, train it and unlock its evolution.
+  objectives:
+  - objectiveType: 0
+    objectiveName: Meet the village Chief
+    tutorialInstruction: Approach the Village Chief and speak to him.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 1
+    objectiveName: Defeat a wild Slime
+    tutorialInstruction: Travel to the forest and defeat a wild Slime.
+    targetID: slime
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 2
+    objectiveName: Collect a Slime Card
+    tutorialInstruction: Collect the card dropped by the defeated Slime
+    targetID: slime_card
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 0
+    objectiveName: Return to the Village Chief
+    tutorialInstruction: Return to the Village Chief with your Slime Card.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 10
+    objectiveName: Follow the Chief.
+    tutorialInstruction: Follow the Village Chief to the Research House.
+    targetID: chief_to_house
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 3
+    objectiveName: Research House
+    tutorialInstruction: Enter the Reseach House throuw the entrance.
+    targetID: research_center
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 10
+    objectiveName: Reconstruction Machine
+    tutorialInstruction: Follow the chief to the reconstraction machine
+    targetID: chief_to_machine
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 0
+    objectiveName: Learn Reconstrion
+    tutorialInstruction: Speak with the Chief to learn about reconstruction.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 12
+    objectiveName: Start Reconstruction
+    tutorialInstruction: Interact with the reconstruction machine, select your Slime card, and start reconstruction.
+    targetID: Slime
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 13
+    objectiveName: Collect Slime
+    tutorialInstruction: Interact with the reconstruction machine, Collect your monster
+    targetID: Slime
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 0
+    objectiveName: About Companions
+    tutorialInstruction: Speak with the Chief to learn about your companions.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 5
+    objectiveName: Equip Your First Companion
+    tutorialInstruction: Open your Monster Collection and equip Slime in an available party slot.
+    targetID: Slime
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 6
+    objectiveName: Summon Monster
+    tutorialInstruction: Tap the SlimeIcon on your HUD to summon your companion
+    targetID: Slime
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 0
+    objectiveName: Learn Companion Combat
+    tutorialInstruction: Speak to the Village chief to learn about the companion combat.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 10
+    objectiveName: Follow Chief
+    tutorialInstruction: Follow the Chief to the Research House exit.
+    targetID: chief_to_exit
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 3
+    objectiveName: Exit House
+    tutorialInstruction: Leave the Research House.
+    targetID: research_house_exit
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 10
+    objectiveName: Follow Chief
+    tutorialInstruction: Follow the Chief to the recovery point.
+    targetID: chief_to_recovery
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 0
+    objectiveName: Learn Recovery
+    tutorialInstruction: Speak with the Chief to learn about recovery.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 7
+    objectiveName: Use Body Slam
+    tutorialInstruction: Hold your companion icon, drag towards Body Slam and release.
+    targetID: slime_bodyslam
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 1
+    objectiveName: Defeat Slimes
+    tutorialInstruction: Defeat 3 wild Slimes.
+    targetID: slime
+    requiredAmount: 3
+    rewards: []
+  - objectiveType: 11
+    objectiveName: Reach Level 2
+    tutorialInstruction: Train your Slime until it reaches Level 2.
+    targetID: Slime
+    requiredAmount: 2
+    rewards: []
+  - objectiveType: 0
+    objectiveName: Learn Evolution
+    tutorialInstruction: Return to the Chief to learn about evolution.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards:
+    - item: {fileID: 11400000, guid: c084a9bf2885b434e9fcbe00034c6512, type: 2}
+      quantity: 10
+    - item: {fileID: 11400000, guid: d0ec16ba57d43b740ba8cb63de667e25, type: 2}
+      quantity: 55
+  - objectiveType: 3
+    objectiveName: Visit Alter
+    tutorialInstruction: Travel with the Chief to the evolution altar.
+    targetID: evolution_altar
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 0
+    objectiveName: Learn Altar
+    tutorialInstruction: Speak with the Chief at the evolution altar.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 8
+    objectiveName: Begin Evolution
+    tutorialInstruction: Use the evolution altar to evolve your Slime.
+    targetID: slime
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 9
+    objectiveName: Protect Your Companion
+    tutorialInstruction: Protect your Slime from wild monsters until its evolution is complete.
+    targetID: slime
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 3
+    objectiveName: Return to Village
+    tutorialInstruction: Use the evolution altar to evolve your Slime.
+    targetID: return_to_village
+    requiredAmount: 1
+    rewards: []
+  - objectiveType: 0
+    objectiveName: Complete Your Training
+    tutorialInstruction: Speak with the Village Chief to complete your training.
+    targetID: town_chief
+    requiredAmount: 1
+    rewards:
+    - item: {fileID: 11400000, guid: dbc7b7df133809b4599c23f89df38520, type: 2}
+      quantity: 10

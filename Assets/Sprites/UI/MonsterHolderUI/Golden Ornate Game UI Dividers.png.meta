@@ -1,0 +1,490 @@
+fileFormatVersion: 2
+guid: 15c003578549957498894ddd80214eae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8976181863665202258
+    second: Golden Ornate Game UI Dividers_0
+  - first:
+      213: -1235934712837010304
+    second: Golden Ornate Game UI Dividers_1
+  - first:
+      213: 1384878829388945930
+    second: Golden Ornate Game UI Dividers_2
+  - first:
+      213: 3578714282574646722
+    second: Golden Ornate Game UI Dividers_3
+  - first:
+      213: -5045085123042180086
+    second: Golden Ornate Game UI Dividers_4
+  - first:
+      213: 7544725016796948961
+    second: Golden Ornate Game UI Dividers_5
+  - first:
+      213: -6586435413001698927
+    second: Golden Ornate Game UI Dividers_6
+  - first:
+      213: -4956379397853356481
+    second: Golden Ornate Game UI Dividers_7
+  - first:
+      213: 2049712327534707518
+    second: Golden Ornate Game UI Dividers_8
+  - first:
+      213: 7978380685800550001
+    second: Golden Ornate Game UI Dividers_9
+  - first:
+      213: 498750029245000102
+    second: Golden Ornate Game UI Dividers_10
+  - first:
+      213: 5917326646662165877
+    second: Golden Ornate Game UI Dividers_11
+  - first:
+      213: -440863378770826380
+    second: Golden Ornate Game UI Dividers_12
+  - first:
+      213: -4247192958148528042
+    second: Golden Ornate Game UI Dividers_13
+  - first:
+      213: -5531186630512733432
+    second: Golden Ornate Game UI Dividers_14
+  - first:
+      213: -5634554478641090665
+    second: Golden Ornate Game UI Dividers_15
+  - first:
+      213: 5128646085078465114
+    second: Golden Ornate Game UI Dividers_16
+  - first:
+      213: 834071215099636841
+    second: Golden Ornate Game UI Dividers_17
+  - first:
+      213: 7716466681029740322
+    second: Golden Ornate Game UI Dividers_18
+  - first:
+      213: 1581955937967925741
+    second: Golden Ornate Game UI Dividers_19
+  - first:
+      213: -6165405875783812602
+    second: Golden Ornate Game UI Dividers_20
+  - first:
+      213: -4825303594886594170
+    second: Golden Ornate Game UI Dividers_21
+  - first:
+      213: -6698758802676877625
+    second: Golden Ornate Game UI Dividers_22
+  - first:
+      213: -4139340073056169750
+    second: Golden Ornate Game UI Dividers_23
+  - first:
+      213: -5098641301232442210
+    second: Golden Ornate Game UI Dividers_24
+  - first:
+      213: 7250917885159380066
+    second: Golden Ornate Game UI Dividers_25
+  - first:
+      213: -3009611980250096651
+    second: Golden Ornate Game UI Dividers_26
+  - first:
+      213: 2314916492871579774
+    second: Golden Ornate Game UI Dividers_27
+  - first:
+      213: 2761215251968276668
+    second: Golden Ornate Game UI Dividers_28
+  - first:
+      213: -3759730231272285164
+    second: Golden Ornate Game UI Dividers_29
+  - first:
+      213: -3920639455426242835
+    second: Golden Ornate Game UI Dividers_30
+  - first:
+      213: -4087811185972286332
+    second: Golden Ornate Game UI Dividers_31
+  - first:
+      213: 8588434050981893156
+    second: Golden Ornate Game UI Dividers_32
+  - first:
+      213: -8432939891019804336
+    second: Golden Ornate Game UI Dividers_33
+  - first:
+      213: -8493447464588890952
+    second: Golden Ornate Game UI Dividers_34
+  - first:
+      213: -3206216172314761438
+    second: Golden Ornate Game UI Dividers_35
+  - first:
+      213: 4063281848579216862
+    second: Golden Ornate Game UI Dividers_36
+  - first:
+      213: 5930899708260768020
+    second: Golden Ornate Game UI Dividers_37
+  - first:
+      213: -7701966890237533769
+    second: Golden Ornate Game UI Dividers_38
+  - first:
+      213: 2606408911859353439
+    second: Golden Ornate Game UI Dividers_39
+  - first:
+      213: 487180756616803359
+    second: Golden Ornate Game UI Dividers_40
+  - first:
+      213: -2412917205544482314
+    second: Golden Ornate Game UI Dividers_41
+  - first:
+      213: -8390603476142850453
+    second: Golden Ornate Game UI Dividers_42
+  - first:
+      213: -2541808791378339403
+    second: Golden Ornate Game UI Dividers_43
+  - first:
+      213: -1024074001469265356
+    second: Golden Ornate Game UI Dividers_44
+  - first:
+      213: -5357388192459630077
+    second: Golden Ornate Game UI Dividers_45
+  - first:
+      213: -3055731238808231272
+    second: Golden Ornate Game UI Dividers_46
+  - first:
+      213: 7666349835234440851
+    second: Golden Ornate Game UI Dividers_47
+  - first:
+      213: -3350056907294541791
+    second: Golden Ornate Game UI Dividers_48
+  - first:
+      213: -1275117193698279749
+    second: Golden Ornate Game UI Dividers_49
+  - first:
+      213: 8550002076949112983
+    second: Golden Ornate Game UI Dividers_50
+  - first:
+      213: 5435919246508627623
+    second: Golden Ornate Game UI Dividers_51
+  - first:
+      213: 5056811340468192860
+    second: Golden Ornate Game UI Dividers_52
+  - first:
+      213: -7847077949739380694
+    second: Golden Ornate Game UI Dividers_53
+  - first:
+      213: 5454607070354969313
+    second: Golden Ornate Game UI Dividers_54
+  - first:
+      213: 8141609680883271674
+    second: Golden Ornate Game UI Dividers_55
+  - first:
+      213: 7865654101503606069
+    second: Golden Ornate Game UI Dividers_56
+  - first:
+      213: -3308611523179900293
+    second: Golden Ornate Game UI Dividers_57
+  - first:
+      213: -86648530398934974
+    second: Golden Ornate Game UI Dividers_58
+  - first:
+      213: 8242854612693037774
+    second: Golden Ornate Game UI Dividers_59
+  - first:
+      213: 1520933033740133273
+    second: Golden Ornate Game UI Dividers_60
+  - first:
+      213: 1118438191517552434
+    second: Golden Ornate Game UI Dividers_61
+  - first:
+      213: -2620090710478765662
+    second: Golden Ornate Game UI Dividers_62
+  - first:
+      213: 6107071048276202135
+    second: Golden Ornate Game UI Dividers_63
+  - first:
+      213: -7887030565177038392
+    second: Golden Ornate Game UI Dividers_64
+  - first:
+      213: 8303409952408405670
+    second: Golden Ornate Game UI Dividers_65
+  - first:
+      213: 3214124215605814325
+    second: Golden Ornate Game UI Dividers_66
+  - first:
+      213: 8069593140971407845
+    second: Golden Ornate Game UI Dividers_67
+  - first:
+      213: 4364134710487599473
+    second: Golden Ornate Game UI Dividers_68
+  - first:
+      213: 5233880146255841713
+    second: Golden Ornate Game UI Dividers_69
+  - first:
+      213: -1877832885529731267
+    second: Golden Ornate Game UI Dividers_70
+  - first:
+      213: 7208070557205525807
+    second: Golden Ornate Game UI Dividers_71
+  - first:
+      213: -1775873488340911626
+    second: Golden Ornate Game UI Dividers_72
+  - first:
+      213: -4321441899613264483
+    second: Golden Ornate Game UI Dividers_73
+  - first:
+      213: 1669915004759323325
+    second: Golden Ornate Game UI Dividers_74
+  - first:
+      213: -2682422900438030404
+    second: Golden Ornate Game UI Dividers_75
+  - first:
+      213: 446056249712957895
+    second: Golden Ornate Game UI Dividers_76
+  - first:
+      213: 47381773635903206
+    second: Golden Ornate Game UI Dividers_77
+  - first:
+      213: -1435556560321828282
+    second: Golden Ornate Game UI Dividers_78
+  - first:
+      213: -7471312527551812284
+    second: Golden Ornate Game UI Dividers_79
+  - first:
+      213: -4333519486866922500
+    second: Golden Ornate Game UI Dividers_80
+  - first:
+      213: 306708256558505783
+    second: Golden Ornate Game UI Dividers_81
+  - first:
+      213: 8747320255197607625
+    second: Golden Ornate Game UI Dividers_82
+  - first:
+      213: 269674291266396686
+    second: Golden Ornate Game UI Dividers_83
+  - first:
+      213: 6395574880352827921
+    second: Golden Ornate Game UI Dividers_84
+  - first:
+      213: 2571798243270881976
+    second: Golden Ornate Game UI Dividers_85
+  - first:
+      213: 812618558346477149
+    second: Golden Ornate Game UI Dividers_86
+  - first:
+      213: -327166201374404497
+    second: Golden Ornate Game UI Dividers_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golden Ornate Game UI Dividers_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 574
+        width: 840
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 385, y: 0, z: 389, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab8ee027223e6380800000000000000
+      internalID: -8976181863665202258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game UI Dividers_1
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 94
+        width: 80
+        height: 544
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c52a533ff6fb74a90dec3cbc819f09
+      internalID: -1235934712837010304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game UI Dividers_2
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 465
+        width: 1076
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 269, y: 0, z: 289, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b255f4aa6bb9c004d8ab27ac43a310fb
+      internalID: 1384878829388945930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game UI Dividers_3
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 150
+        width: 1151
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 78, y: 61, z: 75, w: 64}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9827d12d29a5d04a904b657ed9fd0e7
+      internalID: 3578714282574646722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 49148c22e3d67044daa85edebf873789
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2105.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Golden Ornate Game UI Dividers_0: -8976181863665202258
+      Golden Ornate Game UI Dividers_1: -1235934712837010304
+      Golden Ornate Game UI Dividers_2: 1384878829388945930
+      Golden Ornate Game UI Dividers_3: 3578714282574646722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

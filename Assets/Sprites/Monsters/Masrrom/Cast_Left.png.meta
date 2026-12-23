@@ -1,0 +1,1718 @@
+fileFormatVersion: 2
+guid: 7c5d77863dc68df45beaa60e83134030
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2437007141974884855
+    second: masroom-iso_custom_cast_southwest-v2_0
+  - first:
+      213: -8591325746614883662
+    second: masroom-iso_custom_cast_southwest-v2_1
+  - first:
+      213: 585485852728717666
+    second: masroom-iso_custom_cast_southwest-v2_2
+  - first:
+      213: -2082566438891984245
+    second: masroom-iso_custom_cast_southwest-v2_3
+  - first:
+      213: 13221343442372152
+    second: masroom-iso_custom_cast_southwest-v2_4
+  - first:
+      213: 5687559708798228550
+    second: masroom-iso_custom_cast_southwest-v2_5
+  - first:
+      213: 5737589879027601767
+    second: masroom-iso_custom_cast_southwest-v2_6
+  - first:
+      213: 3804362975924877818
+    second: masroom-iso_custom_cast_southwest-v2_7
+  - first:
+      213: 3032229475978846033
+    second: masroom-iso_custom_cast_southwest-v2_8
+  - first:
+      213: 8238193320142872567
+    second: masroom-iso_custom_cast_southwest-v2_9
+  - first:
+      213: -6179869080629196795
+    second: masroom-iso_custom_cast_southwest-v2_10
+  - first:
+      213: -26873948277478225
+    second: masroom-iso_custom_cast_southwest-v2_11
+  - first:
+      213: 8786211061053974745
+    second: masroom-iso_custom_cast_southwest-v2_12
+  - first:
+      213: 5448383926453239114
+    second: masroom-iso_custom_cast_southwest-v2_13
+  - first:
+      213: 2047342685619556526
+    second: masroom-iso_custom_cast_southwest-v2_14
+  - first:
+      213: -3879682570029583259
+    second: masroom-iso_custom_cast_southwest-v2_15
+  - first:
+      213: 1131909308260950600
+    second: masroom-iso_custom_cast_southwest-v2_16
+  - first:
+      213: -4267405330491835683
+    second: masroom-iso_custom_cast_southwest-v2_17
+  - first:
+      213: 6681901327941358486
+    second: masroom-iso_custom_cast_southwest-v2_18
+  - first:
+      213: 6061627861963971053
+    second: masroom-iso_custom_cast_southwest-v2_19
+  - first:
+      213: -9055195226528017055
+    second: masroom-iso_custom_cast_southwest-v2_20
+  - first:
+      213: 5659199967849716401
+    second: masroom-iso_custom_cast_southwest-v2_21
+  - first:
+      213: -7593823242668539399
+    second: masroom-iso_custom_cast_southwest-v2_22
+  - first:
+      213: -8205936872331811339
+    second: masroom-iso_custom_cast_southwest-v2_23
+  - first:
+      213: -3925256767631226265
+    second: masroom-iso_custom_cast_southwest-v2_24
+  - first:
+      213: -2954277511740625635
+    second: masroom-iso_custom_cast_southwest-v2_25
+  - first:
+      213: 2367010840273862061
+    second: masroom-iso_custom_cast_southwest-v2_26
+  - first:
+      213: 5964534693719302645
+    second: masroom-iso_custom_cast_southwest-v2_27
+  - first:
+      213: -6046271382689280656
+    second: masroom-iso_custom_cast_southwest-v2_28
+  - first:
+      213: -7067152737665262448
+    second: masroom-iso_custom_cast_southwest-v2_29
+  - first:
+      213: 3863134992411391038
+    second: masroom-iso_custom_cast_southwest-v2_30
+  - first:
+      213: 5263170824048318784
+    second: masroom-iso_custom_cast_southwest-v2_31
+  - first:
+      213: -7542928646483467677
+    second: masroom-iso_custom_cast_southwest-v2_32
+  - first:
+      213: -7311771414211906820
+    second: masroom-iso_custom_cast_southwest-v2_33
+  - first:
+      213: -7779645554352473077
+    second: masroom-iso_custom_cast_southwest-v2_34
+  - first:
+      213: 5677517020258247887
+    second: masroom-iso_custom_cast_southwest-v2_35
+  - first:
+      213: 9005022853168120729
+    second: masroom-iso_custom_cast_southwest-v2_36
+  - first:
+      213: -3390424360897460371
+    second: masroom-iso_custom_cast_southwest-v2_37
+  - first:
+      213: 4262971260259278186
+    second: masroom-iso_custom_cast_southwest-v2_38
+  - first:
+      213: 6885794496241309805
+    second: masroom-iso_custom_cast_southwest-v2_39
+  - first:
+      213: 7359636058563242115
+    second: masroom-iso_custom_cast_southwest-v2_40
+  - first:
+      213: 3261519908654950423
+    second: masroom-iso_custom_cast_southwest-v2_41
+  - first:
+      213: 7156076591148354564
+    second: masroom-iso_custom_cast_southwest-v2_42
+  - first:
+      213: -6005378708649226135
+    second: masroom-iso_custom_cast_southwest-v2_43
+  - first:
+      213: -6584469302453807693
+    second: masroom-iso_custom_cast_southwest-v2_44
+  - first:
+      213: -7865397059886902624
+    second: masroom-iso_custom_cast_southwest-v2_45
+  - first:
+      213: 9109824484678884198
+    second: masroom-iso_custom_cast_southwest-v2_46
+  - first:
+      213: 5230327518943051531
+    second: masroom-iso_custom_cast_southwest-v2_47
+  - first:
+      213: -1971879934318172057
+    second: masroom-iso_custom_cast_southwest-v2_48
+  - first:
+      213: 4872819804396796218
+    second: masroom-iso_custom_cast_southwest-v2_49
+  - first:
+      213: -1803573643770131052
+    second: masroom-iso_custom_cast_southwest-v2_50
+  - first:
+      213: -7324152362930163492
+    second: masroom-iso_custom_cast_southwest-v2_51
+  - first:
+      213: 250123919149663275
+    second: masroom-iso_custom_cast_southwest-v2_52
+  - first:
+      213: -4815400845763106730
+    second: masroom-iso_custom_cast_southwest-v2_53
+  - first:
+      213: -1976487141624818888
+    second: masroom-iso_custom_cast_southwest-v2_54
+  - first:
+      213: 2775537629894554747
+    second: masroom-iso_custom_cast_southwest-v2_55
+  - first:
+      213: -4829004813751076136
+    second: masroom-iso_custom_cast_southwest-v2_56
+  - first:
+      213: 3914003811105187964
+    second: masroom-iso_custom_cast_southwest-v2_57
+  - first:
+      213: 6809768256219297636
+    second: masroom-iso_custom_cast_southwest-v2_58
+  - first:
+      213: 1196771973836071950
+    second: masroom-iso_custom_cast_southwest-v2_59
+  - first:
+      213: -2508191747185137115
+    second: masroom-iso_custom_cast_southwest-v2_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1552
+        width: 167
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1c084751df1d120800000000000000
+      internalID: 2437007141974884855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1552
+        width: 167
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba2a5390ca75c880800000000000000
+      internalID: -8591325746614883662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_2
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1552
+        width: 165
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26179e0f740102800800000000000000
+      internalID: 585485852728717666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_3
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1552
+        width: 164
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a61b49bdc3913e0800000000000000
+      internalID: -2082566438891984245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_4
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1552
+        width: 163
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8360657edb8fe2000800000000000000
+      internalID: 13221343442372152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_5
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1552
+        width: 163
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6481eb1db654eee40800000000000000
+      internalID: 5687559708798228550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_6
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 1552
+        width: 164
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761115e889300af40800000000000000
+      internalID: 5737589879027601767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_7
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 1552
+        width: 181
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af976a068ffcbc430800000000000000
+      internalID: 3804362975924877818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1296
+        width: 188
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f103994a4a41a20800000000000000
+      internalID: 3032229475978846033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_9
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1296
+        width: 190
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff9c164d21f35270800000000000000
+      internalID: 8238193320142872567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_10
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1397
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5084da240d1bc3aa0800000000000000
+      internalID: -6179869080629196795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_11
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1296
+        width: 178
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac6533594680aff0800000000000000
+      internalID: -26873948277478225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_12
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1296
+        width: 183
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8eabf9864eee970800000000000000
+      internalID: 8786211061053974745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_13
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1296
+        width: 188
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d7138705c8c9b40800000000000000
+      internalID: 5448383926453239114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_14
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1296
+        width: 189
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea019d5435f996c10800000000000000
+      internalID: 2047342685619556526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_15
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 1296
+        width: 193
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564bc1c0249982ac0800000000000000
+      internalID: -3879682570029583259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_16
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1296
+        width: 196
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8422adcc48955bf00800000000000000
+      internalID: 1131909308260950600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_17
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1040
+        width: 201
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddafc6b267127c4c0800000000000000
+      internalID: -4267405330491835683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_18
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1040
+        width: 204
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693d7240bd1eabc50800000000000000
+      internalID: 6681901327941358486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_19
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1040
+        width: 206
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de919f0bc6a3f1450800000000000000
+      internalID: 6061627861963971053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_20
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1040
+        width: 207
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1651cfefaeb755280800000000000000
+      internalID: -9055195226528017055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_21
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1040
+        width: 210
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba95941364898e40800000000000000
+      internalID: 5659199967849716401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_22
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 1040
+        width: 218
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f103ad9ef15d9690800000000000000
+      internalID: -7593823242668539399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_23
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 1040
+        width: 176
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5e16b34e7ae1e80800000000000000
+      internalID: -8205936872331811339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_24
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 1040
+        width: 186
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a842944cfa689c0800000000000000
+      internalID: -3925256767631226265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 784
+        width: 197
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d66c8614c4007d0800000000000000
+      internalID: -2954277511740625635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_26
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 784
+        width: 225
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadb50a71df49d020800000000000000
+      internalID: 2367010840273862061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_27
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 783
+        width: 240
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1e1a5d3b846c250800000000000000
+      internalID: 5964534693719302645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_28
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 783
+        width: 243
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d02334634571ca0800000000000000
+      internalID: -6046271382689280656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_29
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 784
+        width: 245
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c580a470e6ced90800000000000000
+      internalID: -7067152737665262448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_30
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 783
+        width: 245
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34ff0ececc9c9530800000000000000
+      internalID: 3863134992411391038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_31
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 825
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049999f9af98a0940800000000000000
+      internalID: 5263170824048318784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_32
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 784
+        width: 171
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3622c343c52225790800000000000000
+      internalID: -7542928646483467677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_33
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 825
+        width: 29
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf23b0163ae578a90800000000000000
+      internalID: -7311771414211906820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_34
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 784
+        width: 168
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cbf5e2695290490800000000000000
+      internalID: -7779645554352473077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562
+        width: 34
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc42abe26a79ace40800000000000000
+      internalID: 5677517020258247887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_36
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 528
+        width: 162
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9934c55039448fc70800000000000000
+      internalID: 9005022853168120729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_37
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 565
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6740eac10bc2f0d0800000000000000
+      internalID: -3390424360897460371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_38
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 528
+        width: 159
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d147766cd192b30800000000000000
+      internalID: 4262971260259278186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_39
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 528
+        width: 152
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d689dc0ac914f8f50800000000000000
+      internalID: 6885794496241309805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_40
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 528
+        width: 151
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38861d2900ea22660800000000000000
+      internalID: 7359636058563242115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_41
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 528
+        width: 148
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7182e3f931f334d20800000000000000
+      internalID: 3261519908654950423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_42
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 528
+        width: 148
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cc2e0cebd7f4360800000000000000
+      internalID: 7156076591148354564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_43
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 528
+        width: 150
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960d441e1eb98aca0800000000000000
+      internalID: -6005378708649226135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_44
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 528
+        width: 148
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5d6c03e044f94a0800000000000000
+      internalID: -6584469302453807693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_45
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 272
+        width: 148
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a21a04fb0f78d290800000000000000
+      internalID: -7865397059886902624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_46
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 272
+        width: 147
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bd0775a199c6e70800000000000000
+      internalID: 9109824484678884198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_47
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 272
+        width: 147
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ffc81ca2bd59840800000000000000
+      internalID: 5230327518943051531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_48
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 271
+        width: 148
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768ae3fa5a972a4e0800000000000000
+      internalID: -1971879934318172057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_49
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 272
+        width: 148
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a393f877bcbbf9340800000000000000
+      internalID: 4872819804396796218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_50
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 272
+        width: 149
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d03d4a35b68f6e0800000000000000
+      internalID: -1803573643770131052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_51
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 272
+        width: 150
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0b5be1b326b5a90800000000000000
+      internalID: -7324152362930163492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_52
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 272
+        width: 149
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b248eb6116e987300800000000000000
+      internalID: 250123919149663275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_53
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 148
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658ac21a1724c2db0800000000000000
+      internalID: -4815400845763106730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_54
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 16
+        width: 149
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8335354aa6b1294e0800000000000000
+      internalID: -1976487141624818888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_55
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 16
+        width: 148
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74389ad4c0b48620800000000000000
+      internalID: 2775537629894554747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_56
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 16
+        width: 148
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da37b105bdebfcb0800000000000000
+      internalID: -4829004813751076136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_57
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 16
+        width: 148
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78237a9ab5515630800000000000000
+      internalID: 3914003811105187964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_58
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 16
+        width: 148
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467beaa3628218e50800000000000000
+      internalID: 6809768256219297636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_59
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 16
+        width: 149
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0464a9f4c9cb9010800000000000000
+      internalID: 1196771973836071950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masroom-iso_custom_cast_southwest-v2_60
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 16
+        width: 148
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52aa67815ec113dd0800000000000000
+      internalID: -2508191747185137115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      masroom-iso_custom_cast_southwest-v2_0: 2437007141974884855
+      masroom-iso_custom_cast_southwest-v2_1: -8591325746614883662
+      masroom-iso_custom_cast_southwest-v2_10: -6179869080629196795
+      masroom-iso_custom_cast_southwest-v2_11: -26873948277478225
+      masroom-iso_custom_cast_southwest-v2_12: 8786211061053974745
+      masroom-iso_custom_cast_southwest-v2_13: 5448383926453239114
+      masroom-iso_custom_cast_southwest-v2_14: 2047342685619556526
+      masroom-iso_custom_cast_southwest-v2_15: -3879682570029583259
+      masroom-iso_custom_cast_southwest-v2_16: 1131909308260950600
+      masroom-iso_custom_cast_southwest-v2_17: -4267405330491835683
+      masroom-iso_custom_cast_southwest-v2_18: 6681901327941358486
+      masroom-iso_custom_cast_southwest-v2_19: 6061627861963971053
+      masroom-iso_custom_cast_southwest-v2_2: 585485852728717666
+      masroom-iso_custom_cast_southwest-v2_20: -9055195226528017055
+      masroom-iso_custom_cast_southwest-v2_21: 5659199967849716401
+      masroom-iso_custom_cast_southwest-v2_22: -7593823242668539399
+      masroom-iso_custom_cast_southwest-v2_23: -8205936872331811339
+      masroom-iso_custom_cast_southwest-v2_24: -3925256767631226265
+      masroom-iso_custom_cast_southwest-v2_25: -2954277511740625635
+      masroom-iso_custom_cast_southwest-v2_26: 2367010840273862061
+      masroom-iso_custom_cast_southwest-v2_27: 5964534693719302645
+      masroom-iso_custom_cast_southwest-v2_28: -6046271382689280656
+      masroom-iso_custom_cast_southwest-v2_29: -7067152737665262448
+      masroom-iso_custom_cast_southwest-v2_3: -2082566438891984245
+      masroom-iso_custom_cast_southwest-v2_30: 3863134992411391038
+      masroom-iso_custom_cast_southwest-v2_31: 5263170824048318784
+      masroom-iso_custom_cast_southwest-v2_32: -7542928646483467677
+      masroom-iso_custom_cast_southwest-v2_33: -7311771414211906820
+      masroom-iso_custom_cast_southwest-v2_34: -7779645554352473077
+      masroom-iso_custom_cast_southwest-v2_35: 5677517020258247887
+      masroom-iso_custom_cast_southwest-v2_36: 9005022853168120729
+      masroom-iso_custom_cast_southwest-v2_37: -3390424360897460371
+      masroom-iso_custom_cast_southwest-v2_38: 4262971260259278186
+      masroom-iso_custom_cast_southwest-v2_39: 6885794496241309805
+      masroom-iso_custom_cast_southwest-v2_4: 13221343442372152
+      masroom-iso_custom_cast_southwest-v2_40: 7359636058563242115
+      masroom-iso_custom_cast_southwest-v2_41: 3261519908654950423
+      masroom-iso_custom_cast_southwest-v2_42: 7156076591148354564
+      masroom-iso_custom_cast_southwest-v2_43: -6005378708649226135
+      masroom-iso_custom_cast_southwest-v2_44: -6584469302453807693
+      masroom-iso_custom_cast_southwest-v2_45: -7865397059886902624
+      masroom-iso_custom_cast_southwest-v2_46: 9109824484678884198
+      masroom-iso_custom_cast_southwest-v2_47: 5230327518943051531
+      masroom-iso_custom_cast_southwest-v2_48: -1971879934318172057
+      masroom-iso_custom_cast_southwest-v2_49: 4872819804396796218
+      masroom-iso_custom_cast_southwest-v2_5: 5687559708798228550
+      masroom-iso_custom_cast_southwest-v2_50: -1803573643770131052
+      masroom-iso_custom_cast_southwest-v2_51: -7324152362930163492
+      masroom-iso_custom_cast_southwest-v2_52: 250123919149663275
+      masroom-iso_custom_cast_southwest-v2_53: -4815400845763106730
+      masroom-iso_custom_cast_southwest-v2_54: -1976487141624818888
+      masroom-iso_custom_cast_southwest-v2_55: 2775537629894554747
+      masroom-iso_custom_cast_southwest-v2_56: -4829004813751076136
+      masroom-iso_custom_cast_southwest-v2_57: 3914003811105187964
+      masroom-iso_custom_cast_southwest-v2_58: 6809768256219297636
+      masroom-iso_custom_cast_southwest-v2_59: 1196771973836071950
+      masroom-iso_custom_cast_southwest-v2_6: 5737589879027601767
+      masroom-iso_custom_cast_southwest-v2_60: -2508191747185137115
+      masroom-iso_custom_cast_southwest-v2_7: 3804362975924877818
+      masroom-iso_custom_cast_southwest-v2_8: 3032229475978846033
+      masroom-iso_custom_cast_southwest-v2_9: 8238193320142872567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

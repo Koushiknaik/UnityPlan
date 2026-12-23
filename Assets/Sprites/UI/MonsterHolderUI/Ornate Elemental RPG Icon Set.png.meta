@@ -1,0 +1,418 @@
+fileFormatVersion: 2
+guid: d24ceb4e4f4a135439bb8a0e86fa750c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -382572093834821543
+    second: Ornate Elemental RPG Icon Set_0
+  - first:
+      213: 6831150767034777335
+    second: Ornate Elemental RPG Icon Set_1
+  - first:
+      213: 7408416166077934949
+    second: Ornate Elemental RPG Icon Set_2
+  - first:
+      213: 1286983566551878287
+    second: Ornate Elemental RPG Icon Set_3
+  - first:
+      213: 8925454037707207566
+    second: Ornate Elemental RPG Icon Set_4
+  - first:
+      213: -448991287680418693
+    second: Ornate Elemental RPG Icon Set_5
+  - first:
+      213: -7065300461858750823
+    second: Ornate Elemental RPG Icon Set_6
+  - first:
+      213: 8441000166080610990
+    second: Ornate Elemental RPG Icon Set_7
+  - first:
+      213: 4706860763991061124
+    second: Ornate Elemental RPG Icon Set_8
+  - first:
+      213: -8215308646440017476
+    second: Ornate Elemental RPG Icon Set_9
+  - first:
+      213: -2968189315211934549
+    second: Ornate Elemental RPG Icon Set_10
+  - first:
+      213: 6504647494656181352
+    second: Ornate Elemental RPG Icon Set_11
+  - first:
+      213: 3610919216018053421
+    second: Ornate Elemental RPG Icon Set_12
+  - first:
+      213: -5072321424903068680
+    second: Ornate Elemental RPG Icon Set_13
+  - first:
+      213: 7017677684012937181
+    second: Ornate Elemental RPG Icon Set_14
+  - first:
+      213: 1422005303935305682
+    second: Ornate Elemental RPG Icon Set_15
+  - first:
+      213: 1048681322433789688
+    second: Ornate Elemental RPG Icon Set_16
+  - first:
+      213: -2338959529570854211
+    second: Ornate Elemental RPG Icon Set_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 552
+        width: 309
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9508ff525b4d0baf0800000000000000
+      internalID: -382572093834821543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_1
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 552
+        width: 299
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a524cbcfd46044a83ac5d71c13d88f
+      internalID: 6831150767034777335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_2
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 552
+        width: 297
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b334014bee1494c8edf5e48721f8c8
+      internalID: 7408416166077934949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_3
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 552
+        width: 300
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f527ebb4db9355f4393cd758b65bd733
+      internalID: 1286983566551878287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_4
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 552
+        width: 304
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f1b4bac91f055469148a89daa0ded3
+      internalID: 8925454037707207566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_5
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 174
+        width: 309
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 565e8545cc826a2438ab9b90cf71a0f8
+      internalID: 1487913470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_6
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 174
+        width: 299
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7f0e2984307ae0479347e690de8c4b1
+      internalID: 29642828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_7
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 174
+        width: 297
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f8234810333c540a24541bc206190e
+      internalID: -291780479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_8
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 174
+        width: 300
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b2f5baefd6a2854b84afc3965bbc402
+      internalID: 687483422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Elemental RPG Icon Set_9
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 174
+        width: 304
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b26c465e5cb2b3649bd56e1e54ffac4d
+      internalID: -2011134246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 170b7e778bac3ce49973ff6fa0ad0988
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1536.0,"y":994.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Ornate Elemental RPG Icon Set_0: -382572093834821543
+      Ornate Elemental RPG Icon Set_1: 6831150767034777335
+      Ornate Elemental RPG Icon Set_2: 7408416166077934949
+      Ornate Elemental RPG Icon Set_3: 1286983566551878287
+      Ornate Elemental RPG Icon Set_4: 8925454037707207566
+      Ornate Elemental RPG Icon Set_5: 1487913470
+      Ornate Elemental RPG Icon Set_6: 29642828
+      Ornate Elemental RPG Icon Set_7: -291780479
+      Ornate Elemental RPG Icon Set_8: 687483422
+      Ornate Elemental RPG Icon Set_9: -2011134246
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

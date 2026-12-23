@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 9d0fbbd20d3f5114188b924e351bcece
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3773476651269074046
+    second: Yb-iso_custom_death_left-v1_0
+  - first:
+      213: 7984522618306478447
+    second: Yb-iso_custom_death_left-v1_1
+  - first:
+      213: 5398036010763156097
+    second: Yb-iso_custom_death_left-v1_2
+  - first:
+      213: 6487927764761544394
+    second: Yb-iso_custom_death_left-v1_3
+  - first:
+      213: -189484992163112456
+    second: Yb-iso_custom_death_left-v1_4
+  - first:
+      213: -2658305755073320983
+    second: Yb-iso_custom_death_left-v1_5
+  - first:
+      213: 4419518928583241175
+    second: Yb-iso_custom_death_left-v1_6
+  - first:
+      213: 3674176510300233926
+    second: Yb-iso_custom_death_left-v1_7
+  - first:
+      213: -7671079841238933051
+    second: Yb-iso_custom_death_left-v1_8
+  - first:
+      213: -3372144276244444094
+    second: Yb-iso_custom_death_left-v1_9
+  - first:
+      213: 6153081112410636204
+    second: Yb-iso_custom_death_left-v1_10
+  - first:
+      213: -7325727203552527401
+    second: Yb-iso_custom_death_left-v1_11
+  - first:
+      213: -3713201615024840137
+    second: Yb-iso_custom_death_left-v1_12
+  - first:
+      213: -6156853728050775995
+    second: Yb-iso_custom_death_left-v1_13
+  - first:
+      213: -8461399939433714989
+    second: Yb-iso_custom_death_left-v1_14
+  - first:
+      213: -4883534745314374975
+    second: Yb-iso_custom_death_left-v1_15
+  - first:
+      213: 2876658144309345588
+    second: Yb-iso_custom_death_left-v1_16
+  - first:
+      213: 1433941556032843560
+    second: Yb-iso_custom_death_left-v1_17
+  - first:
+      213: 5841888863519180594
+    second: Yb-iso_custom_death_left-v1_18
+  - first:
+      213: -9039116934362275393
+    second: Yb-iso_custom_death_left-v1_19
+  - first:
+      213: 1187743733383903467
+    second: Yb-iso_custom_death_left-v1_20
+  - first:
+      213: 7820245474402303407
+    second: Yb-iso_custom_death_left-v1_21
+  - first:
+      213: 4673778356037102815
+    second: Yb-iso_custom_death_left-v1_22
+  - first:
+      213: -213012398648060919
+    second: Yb-iso_custom_death_left-v1_23
+  - first:
+      213: 2113190143807488986
+    second: Yb-iso_custom_death_left-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1059
+        width: 137
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28350e87afae1abc0800000000000000
+      internalID: -3773476651269074046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_1
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1059
+        width: 138
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61ca3d7409bece60800000000000000
+      internalID: 7984522618306478447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_2
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1064
+        width: 161
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18afd4ad62da9ea40800000000000000
+      internalID: 5398036010763156097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_3
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1066
+        width: 156
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac681037defb90a50800000000000000
+      internalID: 6487927764761544394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1065
+        width: 157
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f999df4760de5df0800000000000000
+      internalID: -189484992163112456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_5
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 806
+        width: 159
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e76a74000dcb1bd0800000000000000
+      internalID: -2658305755073320983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_6
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 806
+        width: 152
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dda158cc09455d30800000000000000
+      internalID: 4419518928583241175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_7
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 806
+        width: 147
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0a78ac11c4df230800000000000000
+      internalID: 3674176510300233926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_8
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 807
+        width: 139
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c12b4b0789da8590800000000000000
+      internalID: -7671079841238933051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 807
+        width: 132
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c451ba5acb331d0800000000000000
+      internalID: -3372144276244444094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_10
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 551
+        width: 129
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafb66bdba2246550800000000000000
+      internalID: 6153081112410636204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 551
+        width: 124
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbf5d6fbe9c55a90800000000000000
+      internalID: -7325727203552527401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_12
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 537
+        width: 171
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732a905fdce087cc0800000000000000
+      internalID: -3713201615024840137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_13
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 515
+        width: 196
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5487e7d97267e8aa0800000000000000
+      internalID: -6156853728050775995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 517
+        width: 196
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daaa83e591139a80800000000000000
+      internalID: -8461399939433714989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_15
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 263
+        width: 196
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca4241f5033a3cb0800000000000000
+      internalID: -4883534745314374975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_16
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 264
+        width: 194
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43dfacf4751fbe720800000000000000
+      internalID: 2876658144309345588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_17
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 263
+        width: 194
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f22047f3266e310800000000000000
+      internalID: 1433941556032843560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_18
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 263
+        width: 195
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2370f5f38fe821150800000000000000
+      internalID: 5841888863519180594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 263
+        width: 194
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb16e1c1a0b9e8280800000000000000
+      internalID: -9039116934362275393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_20
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 7
+        width: 195
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be83b80f1a6bb7010800000000000000
+      internalID: 1187743733383903467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_21
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 7
+        width: 194
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadfa1653d7178c60800000000000000
+      internalID: 7820245474402303407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_22
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 6
+        width: 195
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc208ee6a89cd040800000000000000
+      internalID: 4673778356037102815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_23
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 7
+        width: 194
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90414dd1a5a3b0df0800000000000000
+      internalID: -213012398648060919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yb-iso_custom_death_left-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 6
+        width: 194
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad380885d3f835d10800000000000000
+      internalID: 2113190143807488986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yb-iso_custom_death_left-v1_0: -3773476651269074046
+      Yb-iso_custom_death_left-v1_1: 7984522618306478447
+      Yb-iso_custom_death_left-v1_10: 6153081112410636204
+      Yb-iso_custom_death_left-v1_11: -7325727203552527401
+      Yb-iso_custom_death_left-v1_12: -3713201615024840137
+      Yb-iso_custom_death_left-v1_13: -6156853728050775995
+      Yb-iso_custom_death_left-v1_14: -8461399939433714989
+      Yb-iso_custom_death_left-v1_15: -4883534745314374975
+      Yb-iso_custom_death_left-v1_16: 2876658144309345588
+      Yb-iso_custom_death_left-v1_17: 1433941556032843560
+      Yb-iso_custom_death_left-v1_18: 5841888863519180594
+      Yb-iso_custom_death_left-v1_19: -9039116934362275393
+      Yb-iso_custom_death_left-v1_2: 5398036010763156097
+      Yb-iso_custom_death_left-v1_20: 1187743733383903467
+      Yb-iso_custom_death_left-v1_21: 7820245474402303407
+      Yb-iso_custom_death_left-v1_22: 4673778356037102815
+      Yb-iso_custom_death_left-v1_23: -213012398648060919
+      Yb-iso_custom_death_left-v1_24: 2113190143807488986
+      Yb-iso_custom_death_left-v1_3: 6487927764761544394
+      Yb-iso_custom_death_left-v1_4: -189484992163112456
+      Yb-iso_custom_death_left-v1_5: -2658305755073320983
+      Yb-iso_custom_death_left-v1_6: 4419518928583241175
+      Yb-iso_custom_death_left-v1_7: 3674176510300233926
+      Yb-iso_custom_death_left-v1_8: -7671079841238933051
+      Yb-iso_custom_death_left-v1_9: -3372144276244444094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

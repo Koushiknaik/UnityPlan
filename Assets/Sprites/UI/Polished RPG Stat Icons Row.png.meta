@@ -1,0 +1,969 @@
+fileFormatVersion: 2
+guid: 508ebf1653e13cf4787db814ce18ba2c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2944702187162993733
+    second: Polished RPG Stat Icons Row_0
+  - first:
+      213: -3196575500332673996
+    second: Polished RPG Stat Icons Row_1
+  - first:
+      213: -1016652423694145745
+    second: Polished RPG Stat Icons Row_2
+  - first:
+      213: -5629725256519988729
+    second: Polished RPG Stat Icons Row_3
+  - first:
+      213: 7383829778906938794
+    second: Polished RPG Stat Icons Row_4
+  - first:
+      213: 4338940951579348928
+    second: Polished RPG Stat Icons Row_5
+  - first:
+      213: 2588645676514129551
+    second: Polished RPG Stat Icons Row_6
+  - first:
+      213: 687409718169841468
+    second: Polished RPG Stat Icons Row_7
+  - first:
+      213: 5624109987599019119
+    second: Polished RPG Stat Icons Row_8
+  - first:
+      213: -8358921787736094757
+    second: Polished RPG Stat Icons Row_9
+  - first:
+      213: -5203136291262888959
+    second: Polished RPG Stat Icons Row_10
+  - first:
+      213: 2900930286155455106
+    second: Polished RPG Stat Icons Row_11
+  - first:
+      213: -885355727133984212
+    second: Polished RPG Stat Icons Row_12
+  - first:
+      213: 5094587956021069169
+    second: Polished RPG Stat Icons Row_13
+  - first:
+      213: -7635222528162291191
+    second: Polished RPG Stat Icons Row_14
+  - first:
+      213: 5712158189227717391
+    second: Polished RPG Stat Icons Row_15
+  - first:
+      213: -7315480083473860846
+    second: Polished RPG Stat Icons Row_16
+  - first:
+      213: -2668437007840603855
+    second: Polished RPG Stat Icons Row_17
+  - first:
+      213: 5254852534233674857
+    second: Polished RPG Stat Icons Row_18
+  - first:
+      213: -1320916834594861170
+    second: Polished RPG Stat Icons Row_19
+  - first:
+      213: -7129663331686571162
+    second: Polished RPG Stat Icons Row_20
+  - first:
+      213: -4393414739911545994
+    second: Polished RPG Stat Icons Row_21
+  - first:
+      213: 3674480332388609359
+    second: Polished RPG Stat Icons Row_22
+  - first:
+      213: -23384661040857183
+    second: Polished RPG Stat Icons Row_23
+  - first:
+      213: -2700699273536074803
+    second: Polished RPG Stat Icons Row_24
+  - first:
+      213: 4758455976054368508
+    second: Polished RPG Stat Icons Row_25
+  - first:
+      213: 4755573819409451590
+    second: Polished RPG Stat Icons Row_26
+  - first:
+      213: -6237469752544209826
+    second: Polished RPG Stat Icons Row_27
+  - first:
+      213: 7031268744568244756
+    second: Polished RPG Stat Icons Row_28
+  - first:
+      213: 4769079907085752262
+    second: Polished RPG Stat Icons Row_29
+  - first:
+      213: 8255057521251645612
+    second: Polished RPG Stat Icons Row_30
+  - first:
+      213: -1531535942410329102
+    second: Polished RPG Stat Icons Row_31
+  - first:
+      213: -8019921603340986716
+    second: Polished RPG Stat Icons Row_32
+  - first:
+      213: 3188785910658945875
+    second: Polished RPG Stat Icons Row_33
+  - first:
+      213: 2571814680646580654
+    second: Polished RPG Stat Icons Row_34
+  - first:
+      213: -8665067512198495529
+    second: Polished RPG Stat Icons Row_35
+  - first:
+      213: -5551901381295115027
+    second: Polished RPG Stat Icons Row_36
+  - first:
+      213: 648052030048052308
+    second: Polished RPG Stat Icons Row_37
+  - first:
+      213: 5248177768658989397
+    second: Polished RPG Stat Icons Row_38
+  - first:
+      213: 498693049656892677
+    second: Polished RPG Stat Icons Row_39
+  - first:
+      213: 6570157458599387293
+    second: Polished RPG Stat Icons Row_40
+  - first:
+      213: -8521405669761889561
+    second: Polished RPG Stat Icons Row_41
+  - first:
+      213: 9206945387352811774
+    second: Polished RPG Stat Icons Row_42
+  - first:
+      213: -2496181248559000103
+    second: Polished RPG Stat Icons Row_43
+  - first:
+      213: -1221221157325516355
+    second: Polished RPG Stat Icons Row_44
+  - first:
+      213: -6828273487001844027
+    second: Polished RPG Stat Icons Row_45
+  - first:
+      213: 2989392104249120127
+    second: Polished RPG Stat Icons Row_46
+  - first:
+      213: 5278959996567487489
+    second: Polished RPG Stat Icons Row_47
+  - first:
+      213: 1069431873353972592
+    second: Polished RPG Stat Icons Row_48
+  - first:
+      213: 800088211341033443
+    second: Polished RPG Stat Icons Row_49
+  - first:
+      213: 7805418122437146595
+    second: Polished RPG Stat Icons Row_50
+  - first:
+      213: -361914331172833615
+    second: Polished RPG Stat Icons Row_51
+  - first:
+      213: -3186662700028611544
+    second: Polished RPG Stat Icons Row_52
+  - first:
+      213: -1467025897079315693
+    second: Polished RPG Stat Icons Row_53
+  - first:
+      213: 3263070850401295299
+    second: Polished RPG Stat Icons Row_54
+  - first:
+      213: -3700486452575062864
+    second: Polished RPG Stat Icons Row_55
+  - first:
+      213: -7849786229429239793
+    second: Polished RPG Stat Icons Row_56
+  - first:
+      213: 4907196857632784347
+    second: Polished RPG Stat Icons Row_57
+  - first:
+      213: 4270186000306860005
+    second: Polished RPG Stat Icons Row_58
+  - first:
+      213: -1736527893669950806
+    second: Polished RPG Stat Icons Row_59
+  - first:
+      213: 9083687400547072889
+    second: Polished RPG Stat Icons Row_60
+  - first:
+      213: 6129758344285614811
+    second: Polished RPG Stat Icons Row_61
+  - first:
+      213: -444270281628344725
+    second: Polished RPG Stat Icons Row_62
+  - first:
+      213: 1629966546047354445
+    second: Polished RPG Stat Icons Row_63
+  - first:
+      213: 7914990420977628377
+    second: Polished RPG Stat Icons Row_64
+  - first:
+      213: 4594832779635453612
+    second: Polished RPG Stat Icons Row_65
+  - first:
+      213: -3108263878991667051
+    second: Polished RPG Stat Icons Row_66
+  - first:
+      213: -2526286170718862737
+    second: Polished RPG Stat Icons Row_67
+  - first:
+      213: 8764129970443249426
+    second: Polished RPG Stat Icons Row_68
+  - first:
+      213: 4219003576853296637
+    second: Polished RPG Stat Icons Row_69
+  - first:
+      213: 6693724415063616065
+    second: Polished RPG Stat Icons Row_70
+  - first:
+      213: 4161068181774579329
+    second: Polished RPG Stat Icons Row_71
+  - first:
+      213: 6199096967839871546
+    second: Polished RPG Stat Icons Row_72
+  - first:
+      213: -6109940991771440024
+    second: Polished RPG Stat Icons Row_73
+  - first:
+      213: -6537147454952692831
+    second: Polished RPG Stat Icons Row_74
+  - first:
+      213: -5489935239467919536
+    second: Polished RPG Stat Icons Row_75
+  - first:
+      213: 168095270656588379
+    second: Polished RPG Stat Icons Row_76
+  - first:
+      213: 7674691478964877303
+    second: Polished RPG Stat Icons Row_77
+  - first:
+      213: -6430523165356769420
+    second: Polished RPG Stat Icons Row_78
+  - first:
+      213: -5053505757243185463
+    second: Polished RPG Stat Icons Row_79
+  - first:
+      213: 2012462675002926778
+    second: Polished RPG Stat Icons Row_80
+  - first:
+      213: 2739302155179624144
+    second: Polished RPG Stat Icons Row_81
+  - first:
+      213: -3861742782062335330
+    second: Polished RPG Stat Icons Row_82
+  - first:
+      213: -3332160728456389897
+    second: Polished RPG Stat Icons Row_83
+  - first:
+      213: 5704245525930098999
+    second: Polished RPG Stat Icons Row_84
+  - first:
+      213: 9115210789381521557
+    second: Polished RPG Stat Icons Row_85
+  - first:
+      213: 4804272998343710725
+    second: Polished RPG Stat Icons Row_86
+  - first:
+      213: 4777875538055379059
+    second: Polished RPG Stat Icons Row_87
+  - first:
+      213: -3266134666634581521
+    second: Polished RPG Stat Icons Row_88
+  - first:
+      213: 6459367971849216766
+    second: Polished RPG Stat Icons Row_89
+  - first:
+      213: -4106033433420560906
+    second: Polished RPG Stat Icons Row_90
+  - first:
+      213: 6665487329455155593
+    second: Polished RPG Stat Icons Row_91
+  - first:
+      213: 7140860252235596789
+    second: Polished RPG Stat Icons Row_92
+  - first:
+      213: -8828182647609771303
+    second: Polished RPG Stat Icons Row_93
+  - first:
+      213: 3419102949721930786
+    second: Polished RPG Stat Icons Row_94
+  - first:
+      213: 8598149045982759407
+    second: Polished RPG Stat Icons Row_95
+  - first:
+      213: -4374631461804117607
+    second: Polished RPG Stat Icons Row_96
+  - first:
+      213: 1352312953908739572
+    second: Polished RPG Stat Icons Row_97
+  - first:
+      213: -4492083248780083121
+    second: Polished RPG Stat Icons Row_98
+  - first:
+      213: 2416317877120249162
+    second: Polished RPG Stat Icons Row_99
+  - first:
+      213: -5134890420180453963
+    second: Polished RPG Stat Icons Row_100
+  - first:
+      213: 2186469038672607453
+    second: Polished RPG Stat Icons Row_101
+  - first:
+      213: 6401608198256208320
+    second: Polished RPG Stat Icons Row_102
+  - first:
+      213: 5458068337708246466
+    second: Polished RPG Stat Icons Row_103
+  - first:
+      213: -511880510899078050
+    second: Polished RPG Stat Icons Row_104
+  - first:
+      213: -2548715361810123928
+    second: Polished RPG Stat Icons Row_105
+  - first:
+      213: 701912949129885445
+    second: Polished RPG Stat Icons Row_106
+  - first:
+      213: 3758907918697053842
+    second: Polished RPG Stat Icons Row_107
+  - first:
+      213: -2877254631217952083
+    second: Polished RPG Stat Icons Row_108
+  - first:
+      213: -5154424822997862799
+    second: Polished RPG Stat Icons Row_109
+  - first:
+      213: -3434955570028790420
+    second: Polished RPG Stat Icons Row_110
+  - first:
+      213: -7302285354361761541
+    second: Polished RPG Stat Icons Row_111
+  - first:
+      213: 875512152287576121
+    second: Polished RPG Stat Icons Row_112
+  - first:
+      213: -4637328974935724188
+    second: Polished RPG Stat Icons Row_113
+  - first:
+      213: 3608230723623418693
+    second: Polished RPG Stat Icons Row_114
+  - first:
+      213: 7828488579745042950
+    second: Polished RPG Stat Icons Row_115
+  - first:
+      213: -3654167402065861069
+    second: Polished RPG Stat Icons Row_116
+  - first:
+      213: -2185743667640272946
+    second: Polished RPG Stat Icons Row_117
+  - first:
+      213: 3617564275115877327
+    second: Polished RPG Stat Icons Row_118
+  - first:
+      213: 8822857831140015780
+    second: Polished RPG Stat Icons Row_119
+  - first:
+      213: -3654309622062768792
+    second: Polished RPG Stat Icons Row_120
+  - first:
+      213: 7975169507140420357
+    second: Polished RPG Stat Icons Row_121
+  - first:
+      213: 6706954865863544090
+    second: Polished RPG Stat Icons Row_122
+  - first:
+      213: -3518895183608408986
+    second: Polished RPG Stat Icons Row_123
+  - first:
+      213: 1972316995775294890
+    second: Polished RPG Stat Icons Row_124
+  - first:
+      213: 6188095192923251929
+    second: Polished RPG Stat Icons Row_125
+  - first:
+      213: -5323233317545420715
+    second: Polished RPG Stat Icons Row_126
+  - first:
+      213: -2511599769224286748
+    second: Polished RPG Stat Icons Row_127
+  - first:
+      213: 4880674217977593651
+    second: Polished RPG Stat Icons Row_128
+  - first:
+      213: -201462101567363298
+    second: Polished RPG Stat Icons Row_129
+  - first:
+      213: -6386960749813929341
+    second: Polished RPG Stat Icons Row_130
+  - first:
+      213: -6077222532395040974
+    second: Polished RPG Stat Icons Row_131
+  - first:
+      213: 8644698224757150193
+    second: Polished RPG Stat Icons Row_132
+  - first:
+      213: -1477834882711646742
+    second: Polished RPG Stat Icons Row_133
+  - first:
+      213: 2123839160695025303
+    second: Polished RPG Stat Icons Row_134
+  - first:
+      213: 4234528767216972299
+    second: Polished RPG Stat Icons Row_135
+  - first:
+      213: -3879785079567771276
+    second: Polished RPG Stat Icons Row_136
+  - first:
+      213: -8604617252077717269
+    second: Polished RPG Stat Icons Row_137
+  - first:
+      213: 8375141830371995997
+    second: Polished RPG Stat Icons Row_138
+  - first:
+      213: 2359126706353242639
+    second: Polished RPG Stat Icons Row_139
+  - first:
+      213: -1071394572958584934
+    second: Polished RPG Stat Icons Row_140
+  - first:
+      213: -7525763740350483933
+    second: Polished RPG Stat Icons Row_141
+  - first:
+      213: -1094186362221679822
+    second: Polished RPG Stat Icons Row_142
+  - first:
+      213: 8935300429131049650
+    second: Polished RPG Stat Icons Row_143
+  - first:
+      213: -5183499330297075293
+    second: Polished RPG Stat Icons Row_144
+  - first:
+      213: 4436798882546469915
+    second: Polished RPG Stat Icons Row_145
+  - first:
+      213: 9214989652669679707
+    second: Polished RPG Stat Icons Row_146
+  - first:
+      213: 4758842999153957167
+    second: Polished RPG Stat Icons Row_147
+  - first:
+      213: 1428821653383810874
+    second: Polished RPG Stat Icons Row_148
+  - first:
+      213: 3573174680715165757
+    second: Polished RPG Stat Icons Row_149
+  - first:
+      213: -5713646281836946853
+    second: Polished RPG Stat Icons Row_150
+  - first:
+      213: -4304651366159472279
+    second: Polished RPG Stat Icons Row_151
+  - first:
+      213: -7151948938754364271
+    second: Polished RPG Stat Icons Row_152
+  - first:
+      213: -7086855719817850022
+    second: Polished RPG Stat Icons Row_153
+  - first:
+      213: 6743842768404463360
+    second: Polished RPG Stat Icons Row_154
+  - first:
+      213: -3883984420421988297
+    second: Polished RPG Stat Icons Row_155
+  - first:
+      213: -6143343375614566198
+    second: Polished RPG Stat Icons Row_156
+  - first:
+      213: 1628910576038906560
+    second: Polished RPG Stat Icons Row_157
+  - first:
+      213: 6450396859000642807
+    second: Polished RPG Stat Icons Row_158
+  - first:
+      213: 5019618288895699106
+    second: Polished RPG Stat Icons Row_159
+  - first:
+      213: -6583637282600195835
+    second: Polished RPG Stat Icons Row_160
+  - first:
+      213: -8033652298525953889
+    second: Polished RPG Stat Icons Row_161
+  - first:
+      213: 3215833201951237734
+    second: Polished RPG Stat Icons Row_162
+  - first:
+      213: 7110552140311971506
+    second: Polished RPG Stat Icons Row_163
+  - first:
+      213: -7960788645717557080
+    second: Polished RPG Stat Icons Row_164
+  - first:
+      213: 8259187635481547264
+    second: Polished RPG Stat Icons Row_165
+  - first:
+      213: -4828407143741452896
+    second: Polished RPG Stat Icons Row_166
+  - first:
+      213: -6575937631969262411
+    second: Polished RPG Stat Icons Row_167
+  - first:
+      213: -8373326015168733468
+    second: Polished RPG Stat Icons Row_168
+  - first:
+      213: -7297052542115546919
+    second: Polished RPG Stat Icons Row_169
+  - first:
+      213: -8941966249306431452
+    second: Polished RPG Stat Icons Row_170
+  - first:
+      213: -6075280039437394635
+    second: Polished RPG Stat Icons Row_171
+  - first:
+      213: 3254575594348837203
+    second: Polished RPG Stat Icons Row_172
+  - first:
+      213: -6871620385351938770
+    second: Polished RPG Stat Icons Row_173
+  - first:
+      213: 3710590251972786706
+    second: Polished RPG Stat Icons Row_174
+  - first:
+      213: 1829890873922696757
+    second: Polished RPG Stat Icons Row_175
+  - first:
+      213: 1367532312623467772
+    second: Polished RPG Stat Icons Row_176
+  - first:
+      213: 2283362045599042250
+    second: Polished RPG Stat Icons Row_177
+  - first:
+      213: 1691398292996407584
+    second: Polished RPG Stat Icons Row_178
+  - first:
+      213: -1794808437337908406
+    second: Polished RPG Stat Icons Row_179
+  - first:
+      213: 2141941977277835509
+    second: Polished RPG Stat Icons Row_180
+  - first:
+      213: -5834145931736535891
+    second: Polished RPG Stat Icons Row_181
+  - first:
+      213: -928460106753479082
+    second: Polished RPG Stat Icons Row_182
+  - first:
+      213: 2191779076055416308
+    second: Polished RPG Stat Icons Row_183
+  - first:
+      213: 292961169977026026
+    second: Polished RPG Stat Icons Row_184
+  - first:
+      213: 1829189444453053613
+    second: Polished RPG Stat Icons Row_185
+  - first:
+      213: 6711256175183545887
+    second: Polished RPG Stat Icons Row_186
+  - first:
+      213: -9046670745901853033
+    second: Polished RPG Stat Icons Row_187
+  - first:
+      213: -3598239186596644414
+    second: Polished RPG Stat Icons Row_188
+  - first:
+      213: 2260352188315487598
+    second: Polished RPG Stat Icons Row_189
+  - first:
+      213: -5797330216799845402
+    second: Polished RPG Stat Icons Row_190
+  - first:
+      213: 2726359279689209644
+    second: Polished RPG Stat Icons Row_191
+  - first:
+      213: -1341630944390969853
+    second: Polished RPG Stat Icons Row_192
+  - first:
+      213: 1476144047156897854
+    second: Polished RPG Stat Icons Row_193
+  - first:
+      213: 1243868821739847603
+    second: Polished RPG Stat Icons Row_194
+  - first:
+      213: 8493413779087255378
+    second: Polished RPG Stat Icons Row_195
+  - first:
+      213: -3798309182169383976
+    second: Polished RPG Stat Icons Row_196
+  - first:
+      213: 7331688343656775222
+    second: Polished RPG Stat Icons Row_197
+  - first:
+      213: -3011760532550682380
+    second: Polished RPG Stat Icons Row_198
+  - first:
+      213: 7517441030478975288
+    second: Polished RPG Stat Icons Row_199
+  - first:
+      213: -563501923010930151
+    second: Polished RPG Stat Icons Row_200
+  - first:
+      213: 3576287857308494490
+    second: Polished RPG Stat Icons Row_201
+  - first:
+      213: 8450315435989830089
+    second: Polished RPG Stat Icons Row_202
+  - first:
+      213: 3180701646924877803
+    second: Polished RPG Stat Icons Row_203
+  - first:
+      213: -7130609752730947044
+    second: Polished RPG Stat Icons Row_204
+  - first:
+      213: -7467456046582065693
+    second: Polished RPG Stat Icons Row_205
+  - first:
+      213: 3037365234910445804
+    second: Polished RPG Stat Icons Row_206
+  - first:
+      213: -5225973133162435114
+    second: Polished RPG Stat Icons Row_207
+  - first:
+      213: -6153003775150681451
+    second: Polished RPG Stat Icons Row_208
+  - first:
+      213: -3691276366858989822
+    second: Polished RPG Stat Icons Row_209
+  - first:
+      213: -4516292996473156222
+    second: Polished RPG Stat Icons Row_210
+  - first:
+      213: 6560978650951610769
+    second: Polished RPG Stat Icons Row_211
+  - first:
+      213: -5766251648310717311
+    second: Polished RPG Stat Icons Row_212
+  - first:
+      213: 1568011266513543979
+    second: Polished RPG Stat Icons Row_213
+  - first:
+      213: -6801487038953740508
+    second: Polished RPG Stat Icons Row_214
+  - first:
+      213: -6312540065411126402
+    second: Polished RPG Stat Icons Row_215
+  - first:
+      213: 2913619488013198229
+    second: Polished RPG Stat Icons Row_216
+  - first:
+      213: 9047266788005127672
+    second: Polished RPG Stat Icons Row_217
+  - first:
+      213: -3918867102675452455
+    second: Polished RPG Stat Icons Row_218
+  - first:
+      213: -3712826799948848441
+    second: Polished RPG Stat Icons Row_219
+  - first:
+      213: 4648483646433274001
+    second: Polished RPG Stat Icons Row_220
+  - first:
+      213: 205363725640824407
+    second: Polished RPG Stat Icons Row_221
+  - first:
+      213: 2765063281772435446
+    second: Polished RPG Stat Icons Row_222
+  - first:
+      213: 4622043170995100536
+    second: Polished RPG Stat Icons Row_223
+  - first:
+      213: -5068112141774369914
+    second: Polished RPG Stat Icons Row_224
+  - first:
+      213: 1686723466716196378
+    second: Polished RPG Stat Icons Row_225
+  - first:
+      213: 5626758221145712157
+    second: Polished RPG Stat Icons Row_226
+  - first:
+      213: 6907790390481842991
+    second: Polished RPG Stat Icons Row_227
+  - first:
+      213: -5074239259589230520
+    second: Polished RPG Stat Icons Row_228
+  - first:
+      213: 7422709493693508547
+    second: Polished RPG Stat Icons Row_229
+  - first:
+      213: 2996088319922578795
+    second: Polished RPG Stat Icons Row_230
+  - first:
+      213: -7004911242202318172
+    second: Polished RPG Stat Icons Row_231
+  - first:
+      213: 4199095449668866684
+    second: Polished RPG Stat Icons Row_232
+  - first:
+      213: -6697653418229978536
+    second: Polished RPG Stat Icons Row_233
+  - first:
+      213: 7146397737350627110
+    second: Polished RPG Stat Icons Row_234
+  - first:
+      213: 8071900030926162465
+    second: Polished RPG Stat Icons Row_235
+  - first:
+      213: -2687852941052260575
+    second: Polished RPG Stat Icons Row_236
+  - first:
+      213: -6635539447942571376
+    second: Polished RPG Stat Icons Row_237
+  - first:
+      213: -2829812946802184893
+    second: Polished RPG Stat Icons Row_238
+  - first:
+      213: 385501306798079755
+    second: Polished RPG Stat Icons Row_239
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Polished RPG Stat Icons Row_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 161
+        width: 402
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb75d466f05227d0800000000000000
+      internalID: -2944702187162993733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Polished RPG Stat Icons Row_1
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 140
+        width: 346
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76c15cd4210a0054ea3a1b86ebcceb37
+      internalID: -3196575500332673996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Polished RPG Stat Icons Row_2
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 140
+        width: 454
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce0872ad34de12641808d4f3000ac67f
+      internalID: -1016652423694145745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Polished RPG Stat Icons Row_3
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 144
+        width: 390
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6284764ba2f0f34c92bd4644cff1714
+      internalID: -5629725256519988729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Polished RPG Stat Icons Row_4
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 146
+        width: 427
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea9faadcd5236b49a67a08c623351dc
+      internalID: 7383829778906938794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 11c42c9141d837e448eb718943de7045
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1399.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Polished RPG Stat Icons Row_0: -2944702187162993733
+      Polished RPG Stat Icons Row_1: -3196575500332673996
+      Polished RPG Stat Icons Row_2: -1016652423694145745
+      Polished RPG Stat Icons Row_3: -5629725256519988729
+      Polished RPG Stat Icons Row_4: 7383829778906938794
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

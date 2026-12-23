@@ -152,5 +152,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d9ae47f02db51a4b84dc76ab84eaefc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
-  itemData: {fileID: 11400000, guid: 36f176bd3b0661e41964044a36095374, type: 2}
+  itemData: {fileID: 11400000, guid: 035a2374250d37647b50d62397176254, type: 2}
   amount: 1

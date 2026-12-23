@@ -1,0 +1,2789 @@
+fileFormatVersion: 2
+guid: 74713734de88cb842aa963377578dde5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7216729992679076584
+    second: level-up-sheet (1)_0
+  - first:
+      213: -3259124682633972988
+    second: level-up-sheet (1)_1
+  - first:
+      213: 4511399464819794685
+    second: level-up-sheet (1)_2
+  - first:
+      213: -6612294442241112095
+    second: level-up-sheet (1)_3
+  - first:
+      213: -7661511470105123135
+    second: level-up-sheet (1)_4
+  - first:
+      213: -4385186593586301516
+    second: level-up-sheet (1)_5
+  - first:
+      213: -5839038711506154787
+    second: level-up-sheet (1)_6
+  - first:
+      213: -2225910786819816694
+    second: level-up-sheet (1)_7
+  - first:
+      213: 4820365011160901162
+    second: level-up-sheet (1)_8
+  - first:
+      213: -8172864160707218030
+    second: level-up-sheet (1)_9
+  - first:
+      213: -7356582935751825843
+    second: level-up-sheet (1)_10
+  - first:
+      213: -6769420516341418416
+    second: level-up-sheet (1)_11
+  - first:
+      213: -6557118107903442941
+    second: level-up-sheet (1)_12
+  - first:
+      213: 6304726555439745712
+    second: level-up-sheet (1)_13
+  - first:
+      213: 8409292554927454502
+    second: level-up-sheet (1)_14
+  - first:
+      213: -5647231980526523147
+    second: level-up-sheet (1)_15
+  - first:
+      213: 331541087616915591
+    second: level-up-sheet (1)_16
+  - first:
+      213: 1162700695671476989
+    second: level-up-sheet (1)_17
+  - first:
+      213: 9010331752382111949
+    second: level-up-sheet (1)_18
+  - first:
+      213: 340881391395716633
+    second: level-up-sheet (1)_19
+  - first:
+      213: -6486125508475123695
+    second: level-up-sheet (1)_20
+  - first:
+      213: -821929213857208923
+    second: level-up-sheet (1)_21
+  - first:
+      213: -7583132259112869615
+    second: level-up-sheet (1)_22
+  - first:
+      213: 2504742857051574467
+    second: level-up-sheet (1)_23
+  - first:
+      213: 6927906250744200374
+    second: level-up-sheet (1)_24
+  - first:
+      213: 7151746106086986956
+    second: level-up-sheet (1)_25
+  - first:
+      213: 61053305376893008
+    second: level-up-sheet (1)_26
+  - first:
+      213: 7157552113399757483
+    second: level-up-sheet (1)_27
+  - first:
+      213: 6404797864226028727
+    second: level-up-sheet (1)_28
+  - first:
+      213: 5245851121170003500
+    second: level-up-sheet (1)_29
+  - first:
+      213: 372194227927738440
+    second: level-up-sheet (1)_30
+  - first:
+      213: 8177940112905457694
+    second: level-up-sheet (1)_31
+  - first:
+      213: -20702337279010812
+    second: level-up-sheet (1)_32
+  - first:
+      213: -6700578211303309348
+    second: level-up-sheet (1)_33
+  - first:
+      213: 3316325016787223345
+    second: level-up-sheet (1)_34
+  - first:
+      213: -8358236548098564541
+    second: level-up-sheet (1)_35
+  - first:
+      213: 2352284666808308916
+    second: level-up-sheet (1)_36
+  - first:
+      213: -2730707843247273049
+    second: level-up-sheet (1)_37
+  - first:
+      213: 3975344072224091856
+    second: level-up-sheet (1)_38
+  - first:
+      213: 3655692529393951558
+    second: level-up-sheet (1)_39
+  - first:
+      213: -970440642236031728
+    second: level-up-sheet (1)_40
+  - first:
+      213: -1466101155974730581
+    second: level-up-sheet (1)_41
+  - first:
+      213: -1000235606660882672
+    second: level-up-sheet (1)_42
+  - first:
+      213: 5129284398232759026
+    second: level-up-sheet (1)_43
+  - first:
+      213: -5748068502971582434
+    second: level-up-sheet (1)_44
+  - first:
+      213: -8150181502871277410
+    second: level-up-sheet (1)_45
+  - first:
+      213: 7076115992984334361
+    second: level-up-sheet (1)_46
+  - first:
+      213: -1684984221424101970
+    second: level-up-sheet (1)_47
+  - first:
+      213: -4090268101542114523
+    second: level-up-sheet (1)_48
+  - first:
+      213: 970447706667119246
+    second: level-up-sheet (1)_49
+  - first:
+      213: 6754496602212385933
+    second: level-up-sheet (1)_50
+  - first:
+      213: -4564716795749921589
+    second: level-up-sheet (1)_51
+  - first:
+      213: -5707568501954041498
+    second: level-up-sheet (1)_52
+  - first:
+      213: -3519169194206753426
+    second: level-up-sheet (1)_53
+  - first:
+      213: 1188766545318513237
+    second: level-up-sheet (1)_54
+  - first:
+      213: -3932758937771048246
+    second: level-up-sheet (1)_55
+  - first:
+      213: -3793375246208084485
+    second: level-up-sheet (1)_56
+  - first:
+      213: -6539348309213668408
+    second: level-up-sheet (1)_57
+  - first:
+      213: 4539501393917986542
+    second: level-up-sheet (1)_58
+  - first:
+      213: -6517783380156659961
+    second: level-up-sheet (1)_59
+  - first:
+      213: 4002514260524290991
+    second: level-up-sheet (1)_60
+  - first:
+      213: -1826976877421048395
+    second: level-up-sheet (1)_61
+  - first:
+      213: 1886519915965773007
+    second: level-up-sheet (1)_62
+  - first:
+      213: -4388917431871331442
+    second: level-up-sheet (1)_63
+  - first:
+      213: -7921493810022247525
+    second: level-up-sheet (1)_64
+  - first:
+      213: -5215740001744409370
+    second: level-up-sheet (1)_65
+  - first:
+      213: -7837678050649608370
+    second: level-up-sheet (1)_66
+  - first:
+      213: 8808190982722821484
+    second: level-up-sheet (1)_67
+  - first:
+      213: -5862189599870777667
+    second: level-up-sheet (1)_68
+  - first:
+      213: -543854546559779134
+    second: level-up-sheet (1)_69
+  - first:
+      213: -7413902176825047168
+    second: level-up-sheet (1)_70
+  - first:
+      213: 6901955496579672172
+    second: level-up-sheet (1)_71
+  - first:
+      213: -8722819277559706750
+    second: level-up-sheet (1)_72
+  - first:
+      213: -3897854682286557131
+    second: level-up-sheet (1)_73
+  - first:
+      213: -4300063228287268929
+    second: level-up-sheet (1)_74
+  - first:
+      213: 8573397223128117935
+    second: level-up-sheet (1)_75
+  - first:
+      213: -5172653897467137475
+    second: level-up-sheet (1)_76
+  - first:
+      213: 2131149851939103916
+    second: level-up-sheet (1)_77
+  - first:
+      213: -2084207819827221450
+    second: level-up-sheet (1)_78
+  - first:
+      213: -5484923282565482746
+    second: level-up-sheet (1)_79
+  - first:
+      213: 8707714668357630725
+    second: level-up-sheet (1)_80
+  - first:
+      213: -7947888893916000255
+    second: level-up-sheet (1)_81
+  - first:
+      213: -8235837255746221634
+    second: level-up-sheet (1)_82
+  - first:
+      213: -4309549892796521608
+    second: level-up-sheet (1)_83
+  - first:
+      213: -44635944781059087
+    second: level-up-sheet (1)_84
+  - first:
+      213: 5910658444498905772
+    second: level-up-sheet (1)_85
+  - first:
+      213: 873366493866623744
+    second: level-up-sheet (1)_86
+  - first:
+      213: -9158079018720255647
+    second: level-up-sheet (1)_87
+  - first:
+      213: -3173894858241661206
+    second: level-up-sheet (1)_88
+  - first:
+      213: 1068919770815472248
+    second: level-up-sheet (1)_89
+  - first:
+      213: -59046250939110182
+    second: level-up-sheet (1)_90
+  - first:
+      213: 2331500405521190272
+    second: level-up-sheet (1)_91
+  - first:
+      213: -4981442936252981831
+    second: level-up-sheet (1)_92
+  - first:
+      213: -94909512674932127
+    second: level-up-sheet (1)_93
+  - first:
+      213: 2907591553764579625
+    second: level-up-sheet (1)_94
+  - first:
+      213: 134583881739280105
+    second: level-up-sheet (1)_95
+  - first:
+      213: 4953469726049455743
+    second: level-up-sheet (1)_96
+  - first:
+      213: 4604747790187131819
+    second: level-up-sheet (1)_97
+  - first:
+      213: -385253773186920682
+    second: level-up-sheet (1)_98
+  - first:
+      213: -1053238379273597558
+    second: level-up-sheet (1)_99
+  - first:
+      213: 4656986522538429327
+    second: level-up-sheet (1)_100
+  - first:
+      213: -1126187460026679859
+    second: level-up-sheet (1)_101
+  - first:
+      213: -7143622267421553616
+    second: level-up-sheet (1)_102
+  - first:
+      213: -7013904369113375419
+    second: level-up-sheet (1)_103
+  - first:
+      213: -7412242442226555994
+    second: level-up-sheet (1)_104
+  - first:
+      213: -1835511005259575950
+    second: level-up-sheet (1)_105
+  - first:
+      213: -2908019928026172274
+    second: level-up-sheet (1)_106
+  - first:
+      213: -4132005887542880578
+    second: level-up-sheet (1)_107
+  - first:
+      213: 5104937816080094984
+    second: level-up-sheet (1)_108
+  - first:
+      213: -5016882662042040836
+    second: level-up-sheet (1)_109
+  - first:
+      213: -8994478152968765958
+    second: level-up-sheet (1)_110
+  - first:
+      213: 5634698574845071640
+    second: level-up-sheet (1)_111
+  - first:
+      213: -281705741186107046
+    second: level-up-sheet (1)_112
+  - first:
+      213: 3139689837465771379
+    second: level-up-sheet (1)_113
+  - first:
+      213: -8044557195009912967
+    second: level-up-sheet (1)_114
+  - first:
+      213: 6912023586699370685
+    second: level-up-sheet (1)_115
+  - first:
+      213: 6141437478850598382
+    second: level-up-sheet (1)_116
+  - first:
+      213: -6416305018172166212
+    second: level-up-sheet (1)_117
+  - first:
+      213: 6858548876424910945
+    second: level-up-sheet (1)_118
+  - first:
+      213: 157064106343724392
+    second: level-up-sheet (1)_119
+  - first:
+      213: 6990511933891035242
+    second: level-up-sheet (1)_120
+  - first:
+      213: 5954169889369967328
+    second: level-up-sheet (1)_121
+  - first:
+      213: -438753435426116762
+    second: level-up-sheet (1)_122
+  - first:
+      213: -3159383841274975455
+    second: level-up-sheet (1)_123
+  - first:
+      213: 4578802812346749644
+    second: level-up-sheet (1)_124
+  - first:
+      213: 523681552364985314
+    second: level-up-sheet (1)_125
+  - first:
+      213: 4785926597798334560
+    second: level-up-sheet (1)_126
+  - first:
+      213: 7657378890126014540
+    second: level-up-sheet (1)_127
+  - first:
+      213: -7520355005514624458
+    second: level-up-sheet (1)_128
+  - first:
+      213: -2860733420184002728
+    second: level-up-sheet (1)_129
+  - first:
+      213: 8501360542231636466
+    second: level-up-sheet (1)_130
+  - first:
+      213: 4275056920424065639
+    second: level-up-sheet (1)_131
+  - first:
+      213: 3932981612487193205
+    second: level-up-sheet (1)_132
+  - first:
+      213: -4559539764742404637
+    second: level-up-sheet (1)_133
+  - first:
+      213: -6586375250505848039
+    second: level-up-sheet (1)_134
+  - first:
+      213: -526576750186808598
+    second: level-up-sheet (1)_135
+  - first:
+      213: -236715134394741887
+    second: level-up-sheet (1)_136
+  - first:
+      213: -2146884829478551076
+    second: level-up-sheet (1)_137
+  - first:
+      213: -5082576896390904170
+    second: level-up-sheet (1)_138
+  - first:
+      213: 1723481695544556980
+    second: level-up-sheet (1)_139
+  - first:
+      213: -1013412099472566173
+    second: level-up-sheet (1)_140
+  - first:
+      213: 2232282208156606801
+    second: level-up-sheet (1)_141
+  - first:
+      213: 773230786117439471
+    second: level-up-sheet (1)_142
+  - first:
+      213: -6732909313168308854
+    second: level-up-sheet (1)_143
+  - first:
+      213: -4651135243251021543
+    second: level-up-sheet (1)_144
+  - first:
+      213: 7351319224346657971
+    second: level-up-sheet (1)_145
+  - first:
+      213: -3269248480085213564
+    second: level-up-sheet (1)_146
+  - first:
+      213: 5047033077836756159
+    second: level-up-sheet (1)_147
+  - first:
+      213: 4742874414482708459
+    second: level-up-sheet (1)_148
+  - first:
+      213: -5146439520385646948
+    second: level-up-sheet (1)_149
+  - first:
+      213: 7173320672379052979
+    second: level-up-sheet (1)_150
+  - first:
+      213: 1273433444648528958
+    second: level-up-sheet (1)_151
+  - first:
+      213: -7273749152721624689
+    second: level-up-sheet (1)_152
+  - first:
+      213: 4647652293101706261
+    second: level-up-sheet (1)_153
+  - first:
+      213: 3562438392745086523
+    second: level-up-sheet (1)_154
+  - first:
+      213: 4210954538609896276
+    second: level-up-sheet (1)_155
+  - first:
+      213: -2315383118427250602
+    second: level-up-sheet (1)_156
+  - first:
+      213: -2786357784250697408
+    second: level-up-sheet (1)_157
+  - first:
+      213: -1926909527017833967
+    second: level-up-sheet (1)_158
+  - first:
+      213: -5346295161261853325
+    second: level-up-sheet (1)_159
+  - first:
+      213: -4579085518075432042
+    second: level-up-sheet (1)_160
+  - first:
+      213: 9079996290343961215
+    second: level-up-sheet (1)_161
+  - first:
+      213: 2025417364923863426
+    second: level-up-sheet (1)_162
+  - first:
+      213: 4341995439640033172
+    second: level-up-sheet (1)_163
+  - first:
+      213: -4815466396725927973
+    second: level-up-sheet (1)_164
+  - first:
+      213: 9000219258479920607
+    second: level-up-sheet (1)_165
+  - first:
+      213: -3372666674879023071
+    second: level-up-sheet (1)_166
+  - first:
+      213: 7601139822075341345
+    second: level-up-sheet (1)_167
+  - first:
+      213: -1961557828288848587
+    second: level-up-sheet (1)_168
+  - first:
+      213: 345478477374805289
+    second: level-up-sheet (1)_169
+  - first:
+      213: 1533652322258478512
+    second: level-up-sheet (1)_170
+  - first:
+      213: -2838302441532342963
+    second: level-up-sheet (1)_171
+  - first:
+      213: 2622614383837009193
+    second: level-up-sheet (1)_172
+  - first:
+      213: 1332997736576257341
+    second: level-up-sheet (1)_173
+  - first:
+      213: 256152481848274058
+    second: level-up-sheet (1)_174
+  - first:
+      213: -3481163302609943553
+    second: level-up-sheet (1)_175
+  - first:
+      213: -8173767790595934894
+    second: level-up-sheet (1)_176
+  - first:
+      213: -641337438139666714
+    second: level-up-sheet (1)_177
+  - first:
+      213: 5919143519062493040
+    second: level-up-sheet (1)_178
+  - first:
+      213: 1190127379162687125
+    second: level-up-sheet (1)_179
+  - first:
+      213: -6812402063215342175
+    second: level-up-sheet (1)_180
+  - first:
+      213: 8593475748864201975
+    second: level-up-sheet (1)_181
+  - first:
+      213: 5444320689646166452
+    second: level-up-sheet (1)_182
+  - first:
+      213: 1160836926827612510
+    second: level-up-sheet (1)_183
+  - first:
+      213: 6904326995042288548
+    second: level-up-sheet (1)_184
+  - first:
+      213: 7708315092162931453
+    second: level-up-sheet (1)_185
+  - first:
+      213: -6219755908835706996
+    second: level-up-sheet (1)_186
+  - first:
+      213: -6164002654897483384
+    second: level-up-sheet (1)_187
+  - first:
+      213: -8193891242270690090
+    second: level-up-sheet (1)_188
+  - first:
+      213: 942188921220666905
+    second: level-up-sheet (1)_189
+  - first:
+      213: 3687694344764362980
+    second: level-up-sheet (1)_190
+  - first:
+      213: 5840281673568237690
+    second: level-up-sheet (1)_191
+  - first:
+      213: 4678342549180526373
+    second: level-up-sheet (1)_192
+  - first:
+      213: -8919484717018996567
+    second: level-up-sheet (1)_193
+  - first:
+      213: 5737454135973937247
+    second: level-up-sheet (1)_194
+  - first:
+      213: 4504390430208524919
+    second: level-up-sheet (1)_195
+  - first:
+      213: 3395349103712057070
+    second: level-up-sheet (1)_196
+  - first:
+      213: -4209002700404720788
+    second: level-up-sheet (1)_197
+  - first:
+      213: 3405656564350829635
+    second: level-up-sheet (1)_198
+  - first:
+      213: 6627122691587150629
+    second: level-up-sheet (1)_199
+  - first:
+      213: 1579821069203664754
+    second: level-up-sheet (1)_200
+  - first:
+      213: -4901415807840340095
+    second: level-up-sheet (1)_201
+  - first:
+      213: 1988841858697569802
+    second: level-up-sheet (1)_202
+  - first:
+      213: 3292916248930137112
+    second: level-up-sheet (1)_203
+  - first:
+      213: -3970453634604008551
+    second: level-up-sheet (1)_204
+  - first:
+      213: 4792874194104103903
+    second: level-up-sheet (1)_205
+  - first:
+      213: -3629251267144852823
+    second: level-up-sheet (1)_206
+  - first:
+      213: -1456207466531667667
+    second: level-up-sheet (1)_207
+  - first:
+      213: -7435879453313165452
+    second: level-up-sheet (1)_208
+  - first:
+      213: -2347882025323640296
+    second: level-up-sheet (1)_209
+  - first:
+      213: 6494280060534348749
+    second: level-up-sheet (1)_210
+  - first:
+      213: 6751102209308340815
+    second: level-up-sheet (1)_211
+  - first:
+      213: -5583910471670499320
+    second: level-up-sheet (1)_212
+  - first:
+      213: -4818553984407403611
+    second: level-up-sheet (1)_213
+  - first:
+      213: 116308969391726993
+    second: level-up-sheet (1)_214
+  - first:
+      213: 802495067456861793
+    second: level-up-sheet (1)_215
+  - first:
+      213: 215450414116386633
+    second: level-up-sheet (1)_216
+  - first:
+      213: -8216404363341873784
+    second: level-up-sheet (1)_217
+  - first:
+      213: -3703033154378061791
+    second: level-up-sheet (1)_218
+  - first:
+      213: -6934906615488632748
+    second: level-up-sheet (1)_219
+  - first:
+      213: 5395073129158372582
+    second: level-up-sheet (1)_220
+  - first:
+      213: -7252182827397593990
+    second: level-up-sheet (1)_221
+  - first:
+      213: -3090945245363403247
+    second: level-up-sheet (1)_222
+  - first:
+      213: -4918377589434059701
+    second: level-up-sheet (1)_223
+  - first:
+      213: -5852303138105204738
+    second: level-up-sheet (1)_224
+  - first:
+      213: 5637399267251114978
+    second: level-up-sheet (1)_225
+  - first:
+      213: 1755208849642576389
+    second: level-up-sheet (1)_226
+  - first:
+      213: -7188616245645525187
+    second: level-up-sheet (1)_227
+  - first:
+      213: -2628825512237269467
+    second: level-up-sheet (1)_228
+  - first:
+      213: -7523965795206686140
+    second: level-up-sheet (1)_229
+  - first:
+      213: 4760140410650758503
+    second: level-up-sheet (1)_230
+  - first:
+      213: -4844140768242377695
+    second: level-up-sheet (1)_231
+  - first:
+      213: -6727784023084589086
+    second: level-up-sheet (1)_232
+  - first:
+      213: 427170225329138630
+    second: level-up-sheet (1)_233
+  - first:
+      213: 4575177162811211757
+    second: level-up-sheet (1)_234
+  - first:
+      213: 6156151974515440057
+    second: level-up-sheet (1)_235
+  - first:
+      213: 963860781671526699
+    second: level-up-sheet (1)_236
+  - first:
+      213: -6141282121063494671
+    second: level-up-sheet (1)_237
+  - first:
+      213: -1895730675388404473
+    second: level-up-sheet (1)_238
+  - first:
+      213: -5612590897629381145
+    second: level-up-sheet (1)_239
+  - first:
+      213: -4650541343176994243
+    second: level-up-sheet (1)_240
+  - first:
+      213: 7753152412331686742
+    second: level-up-sheet (1)_241
+  - first:
+      213: -7060907516689675203
+    second: level-up-sheet (1)_242
+  - first:
+      213: -6789273074375300403
+    second: level-up-sheet (1)_243
+  - first:
+      213: -924910664892903569
+    second: level-up-sheet (1)_244
+  - first:
+      213: 5369100328782747026
+    second: level-up-sheet (1)_245
+  - first:
+      213: 6167412850106298233
+    second: level-up-sheet (1)_246
+  - first:
+      213: -4214710861664158418
+    second: level-up-sheet (1)_247
+  - first:
+      213: 7529383303131638565
+    second: level-up-sheet (1)_248
+  - first:
+      213: 3447774203603947309
+    second: level-up-sheet (1)_249
+  - first:
+      213: -108098829583533531
+    second: level-up-sheet (1)_250
+  - first:
+      213: -3085918398018866162
+    second: level-up-sheet (1)_251
+  - first:
+      213: -8522058515942024713
+    second: level-up-sheet (1)_252
+  - first:
+      213: 747976962020511116
+    second: level-up-sheet (1)_253
+  - first:
+      213: -1998994587297261191
+    second: level-up-sheet (1)_254
+  - first:
+      213: 8087773449379534118
+    second: level-up-sheet (1)_255
+  - first:
+      213: -3291967927667503092
+    second: level-up-sheet (1)_256
+  - first:
+      213: 4387889183722996767
+    second: level-up-sheet (1)_257
+  - first:
+      213: -3966131780460815753
+    second: level-up-sheet (1)_258
+  - first:
+      213: -4909549143196050620
+    second: level-up-sheet (1)_259
+  - first:
+      213: 8765161181633580355
+    second: level-up-sheet (1)_260
+  - first:
+      213: 9019429682064786597
+    second: level-up-sheet (1)_261
+  - first:
+      213: -1736292521919288270
+    second: level-up-sheet (1)_262
+  - first:
+      213: 1971889446589430074
+    second: level-up-sheet (1)_263
+  - first:
+      213: 4376453535732682090
+    second: level-up-sheet (1)_264
+  - first:
+      213: -4061688438126717557
+    second: level-up-sheet (1)_265
+  - first:
+      213: 6146489798445455524
+    second: level-up-sheet (1)_266
+  - first:
+      213: -6712842309748688630
+    second: level-up-sheet (1)_267
+  - first:
+      213: -2575328454205898699
+    second: level-up-sheet (1)_268
+  - first:
+      213: 4861924008042758470
+    second: level-up-sheet (1)_269
+  - first:
+      213: -7737670871121791608
+    second: level-up-sheet (1)_270
+  - first:
+      213: 8425115669520501085
+    second: level-up-sheet (1)_271
+  - first:
+      213: 3238716196355081932
+    second: level-up-sheet (1)_272
+  - first:
+      213: 5158734580158673336
+    second: level-up-sheet (1)_273
+  - first:
+      213: 6505641112642345563
+    second: level-up-sheet (1)_274
+  - first:
+      213: -4076755423070863950
+    second: level-up-sheet (1)_275
+  - first:
+      213: 7836194183403978256
+    second: level-up-sheet (1)_276
+  - first:
+      213: 2848465153434016
+    second: level-up-sheet (1)_277
+  - first:
+      213: 1719124365492352764
+    second: level-up-sheet (1)_278
+  - first:
+      213: 6484634588965643638
+    second: level-up-sheet (1)_279
+  - first:
+      213: 8255705159289189759
+    second: level-up-sheet (1)_280
+  - first:
+      213: 8292801754115383087
+    second: level-up-sheet (1)_281
+  - first:
+      213: -8936893854342938480
+    second: level-up-sheet (1)_282
+  - first:
+      213: -797071005620969222
+    second: level-up-sheet (1)_283
+  - first:
+      213: -3744438326386246206
+    second: level-up-sheet (1)_284
+  - first:
+      213: -422917143006527078
+    second: level-up-sheet (1)_285
+  - first:
+      213: 8664370707377054210
+    second: level-up-sheet (1)_286
+  - first:
+      213: -5363257551936566232
+    second: level-up-sheet (1)_287
+  - first:
+      213: -1411505120950983150
+    second: level-up-sheet (1)_288
+  - first:
+      213: -8983249101219817813
+    second: level-up-sheet (1)_289
+  - first:
+      213: -2478248970195063895
+    second: level-up-sheet (1)_290
+  - first:
+      213: 7474641536522119293
+    second: level-up-sheet (1)_291
+  - first:
+      213: 3016513005298377712
+    second: level-up-sheet (1)_292
+  - first:
+      213: -2139487912137992403
+    second: level-up-sheet (1)_293
+  - first:
+      213: 3398063349501788243
+    second: level-up-sheet (1)_294
+  - first:
+      213: 6701696922335010276
+    second: level-up-sheet (1)_295
+  - first:
+      213: 8507429351091633609
+    second: level-up-sheet (1)_296
+  - first:
+      213: 7160564675185036587
+    second: level-up-sheet (1)_297
+  - first:
+      213: 991109154581652398
+    second: level-up-sheet (1)_298
+  - first:
+      213: 3713890618729116238
+    second: level-up-sheet (1)_299
+  - first:
+      213: 5618751992489283602
+    second: level-up-sheet (1)_300
+  - first:
+      213: -272075180508949639
+    second: level-up-sheet (1)_301
+  - first:
+      213: 1847373949007899527
+    second: level-up-sheet (1)_302
+  - first:
+      213: -3677300114713561890
+    second: level-up-sheet (1)_303
+  - first:
+      213: 7093672344410845791
+    second: level-up-sheet (1)_304
+  - first:
+      213: -6629224333940617704
+    second: level-up-sheet (1)_305
+  - first:
+      213: 3855054911610044360
+    second: level-up-sheet (1)_306
+  - first:
+      213: -353522693402188530
+    second: level-up-sheet (1)_307
+  - first:
+      213: 5016812518748197191
+    second: level-up-sheet (1)_308
+  - first:
+      213: 5339339765065457688
+    second: level-up-sheet (1)_309
+  - first:
+      213: 2203509332401107876
+    second: level-up-sheet (1)_310
+  - first:
+      213: -7729219597289384585
+    second: level-up-sheet (1)_311
+  - first:
+      213: 4302812131651580404
+    second: level-up-sheet (1)_312
+  - first:
+      213: -6187231962405418384
+    second: level-up-sheet (1)_313
+  - first:
+      213: 7969846772503649228
+    second: level-up-sheet (1)_314
+  - first:
+      213: 6072934638337661777
+    second: level-up-sheet (1)_315
+  - first:
+      213: -5330057973365298585
+    second: level-up-sheet (1)_316
+  - first:
+      213: 1247087251311908719
+    second: level-up-sheet (1)_317
+  - first:
+      213: 4037268466999638278
+    second: level-up-sheet (1)_318
+  - first:
+      213: -4373572682825073441
+    second: level-up-sheet (1)_319
+  - first:
+      213: 1518803226729220429
+    second: level-up-sheet (1)_320
+  - first:
+      213: 6608029034952504312
+    second: level-up-sheet (1)_321
+  - first:
+      213: -6089577583759131928
+    second: level-up-sheet (1)_322
+  - first:
+      213: 4789756471952042773
+    second: level-up-sheet (1)_323
+  - first:
+      213: 9113447780609869349
+    second: level-up-sheet (1)_324
+  - first:
+      213: 4800420441307369057
+    second: level-up-sheet (1)_325
+  - first:
+      213: -19202178705567545
+    second: level-up-sheet (1)_326
+  - first:
+      213: 1660134222532430991
+    second: level-up-sheet (1)_327
+  - first:
+      213: 351703606466708985
+    second: level-up-sheet (1)_328
+  - first:
+      213: 6329004676909998887
+    second: level-up-sheet (1)_329
+  - first:
+      213: 9178443741494771399
+    second: level-up-sheet (1)_330
+  - first:
+      213: 841787718678313391
+    second: level-up-sheet (1)_331
+  - first:
+      213: -6038875561011446890
+    second: level-up-sheet (1)_332
+  - first:
+      213: -4218720836276911489
+    second: level-up-sheet (1)_333
+  - first:
+      213: 6593560253336949427
+    second: level-up-sheet (1)_334
+  - first:
+      213: 1214965210893537210
+    second: level-up-sheet (1)_335
+  - first:
+      213: -7196416359033963324
+    second: level-up-sheet (1)_336
+  - first:
+      213: 7880508104513122362
+    second: level-up-sheet (1)_337
+  - first:
+      213: -6859852041842480754
+    second: level-up-sheet (1)_338
+  - first:
+      213: 9056961873393212271
+    second: level-up-sheet (1)_339
+  - first:
+      213: 7489742973824603024
+    second: level-up-sheet (1)_340
+  - first:
+      213: -3422007361951801659
+    second: level-up-sheet (1)_341
+  - first:
+      213: -8092022878241466055
+    second: level-up-sheet (1)_342
+  - first:
+      213: 161064990718122153
+    second: level-up-sheet (1)_343
+  - first:
+      213: 1263001858185281943
+    second: level-up-sheet (1)_344
+  - first:
+      213: 2218017026917146665
+    second: level-up-sheet (1)_345
+  - first:
+      213: 7196045465716319637
+    second: level-up-sheet (1)_346
+  - first:
+      213: -7458428734660891564
+    second: level-up-sheet (1)_347
+  - first:
+      213: -7862750755552266045
+    second: level-up-sheet (1)_348
+  - first:
+      213: -4562207858831591427
+    second: level-up-sheet (1)_349
+  - first:
+      213: -5440035937204728752
+    second: level-up-sheet (1)_350
+  - first:
+      213: 3563616251816098807
+    second: level-up-sheet (1)_351
+  - first:
+      213: 2310478972275277880
+    second: level-up-sheet (1)_352
+  - first:
+      213: 2424141677575786926
+    second: level-up-sheet (1)_353
+  - first:
+      213: -67423389960455441
+    second: level-up-sheet (1)_354
+  - first:
+      213: -7558763311123645851
+    second: level-up-sheet (1)_355
+  - first:
+      213: 6074817546350634412
+    second: level-up-sheet (1)_356
+  - first:
+      213: -8480938748201044119
+    second: level-up-sheet (1)_357
+  - first:
+      213: 1617778359815471230
+    second: level-up-sheet (1)_358
+  - first:
+      213: 4102692283091975953
+    second: level-up-sheet (1)_359
+  - first:
+      213: -6210777517335841764
+    second: level-up-sheet (1)_360
+  - first:
+      213: -6029229849787643533
+    second: level-up-sheet (1)_361
+  - first:
+      213: 5857436793057101197
+    second: level-up-sheet (1)_362
+  - first:
+      213: -2505136691137693754
+    second: level-up-sheet (1)_363
+  - first:
+      213: -5749949006340894919
+    second: level-up-sheet (1)_364
+  - first:
+      213: -338901415397423165
+    second: level-up-sheet (1)_365
+  - first:
+      213: 1909978252236472336
+    second: level-up-sheet (1)_366
+  - first:
+      213: 6880589133280426982
+    second: level-up-sheet (1)_367
+  - first:
+      213: 2024593346412903452
+    second: level-up-sheet (1)_368
+  - first:
+      213: -8190727781118025286
+    second: level-up-sheet (1)_369
+  - first:
+      213: 4406763926439340068
+    second: level-up-sheet (1)_370
+  - first:
+      213: 4545058742975168808
+    second: level-up-sheet (1)_371
+  - first:
+      213: -4417375620658853378
+    second: level-up-sheet (1)_372
+  - first:
+      213: -2445296577031082129
+    second: level-up-sheet (1)_373
+  - first:
+      213: 7581366045726591903
+    second: level-up-sheet (1)_374
+  - first:
+      213: -5219081787068491868
+    second: level-up-sheet (1)_375
+  - first:
+      213: 1281162568227507775
+    second: level-up-sheet (1)_376
+  - first:
+      213: 5395169667851920462
+    second: level-up-sheet (1)_377
+  - first:
+      213: 6053934685460654077
+    second: level-up-sheet (1)_378
+  - first:
+      213: 7448382235830113348
+    second: level-up-sheet (1)_379
+  - first:
+      213: -6770805772426654309
+    second: level-up-sheet (1)_380
+  - first:
+      213: 1466824356072576880
+    second: level-up-sheet (1)_381
+  - first:
+      213: 2600878896466193829
+    second: level-up-sheet (1)_382
+  - first:
+      213: -3362826118134997049
+    second: level-up-sheet (1)_383
+  - first:
+      213: -8548194248697524879
+    second: level-up-sheet (1)_384
+  - first:
+      213: 7822676211642706120
+    second: level-up-sheet (1)_385
+  - first:
+      213: -5004554821180837162
+    second: level-up-sheet (1)_386
+  - first:
+      213: -4439292732025044023
+    second: level-up-sheet (1)_387
+  - first:
+      213: -2744640304681850091
+    second: level-up-sheet (1)_388
+  - first:
+      213: -7630721910870982449
+    second: level-up-sheet (1)_389
+  - first:
+      213: 1116767906476407792
+    second: level-up-sheet (1)_390
+  - first:
+      213: -557913341994452824
+    second: level-up-sheet (1)_391
+  - first:
+      213: -7579238112357124929
+    second: level-up-sheet (1)_392
+  - first:
+      213: -3995140799327714315
+    second: level-up-sheet (1)_393
+  - first:
+      213: 6112580739015661174
+    second: level-up-sheet (1)_394
+  - first:
+      213: -7026518044328031529
+    second: level-up-sheet (1)_395
+  - first:
+      213: -7604838335117615131
+    second: level-up-sheet (1)_396
+  - first:
+      213: 2255632901660575993
+    second: level-up-sheet (1)_397
+  - first:
+      213: -1580108506348328166
+    second: level-up-sheet (1)_398
+  - first:
+      213: 2376395723485131032
+    second: level-up-sheet (1)_399
+  - first:
+      213: 1438780122403824220
+    second: level-up-sheet (1)_400
+  - first:
+      213: -2858306640462797463
+    second: level-up-sheet (1)_401
+  - first:
+      213: 2063079140224032245
+    second: level-up-sheet (1)_402
+  - first:
+      213: 3468385597109398994
+    second: level-up-sheet (1)_403
+  - first:
+      213: 8672570031340591399
+    second: level-up-sheet (1)_404
+  - first:
+      213: -6305656216300569392
+    second: level-up-sheet (1)_405
+  - first:
+      213: 3139757364355836669
+    second: level-up-sheet (1)_406
+  - first:
+      213: -9075760227478066559
+    second: level-up-sheet (1)_407
+  - first:
+      213: 6716167586211527537
+    second: level-up-sheet (1)_408
+  - first:
+      213: 1836589444132860466
+    second: level-up-sheet (1)_409
+  - first:
+      213: -3653335062396793626
+    second: level-up-sheet (1)_410
+  - first:
+      213: -3339517998499054774
+    second: level-up-sheet (1)_411
+  - first:
+      213: -2688552462223334307
+    second: level-up-sheet (1)_412
+  - first:
+      213: 2004796316074929844
+    second: level-up-sheet (1)_413
+  - first:
+      213: -6016556785533934318
+    second: level-up-sheet (1)_414
+  - first:
+      213: 6282147547232761703
+    second: level-up-sheet (1)_415
+  - first:
+      213: 2308683680044449019
+    second: level-up-sheet (1)_416
+  - first:
+      213: 3644045454638206374
+    second: level-up-sheet (1)_417
+  - first:
+      213: -148411365774949805
+    second: level-up-sheet (1)_418
+  - first:
+      213: 9163537037430257573
+    second: level-up-sheet (1)_419
+  - first:
+      213: 4634613423013379534
+    second: level-up-sheet (1)_420
+  - first:
+      213: -7762624093669461097
+    second: level-up-sheet (1)_421
+  - first:
+      213: 5367179324027037150
+    second: level-up-sheet (1)_422
+  - first:
+      213: 4421926319123689780
+    second: level-up-sheet (1)_423
+  - first:
+      213: 4354978942130328709
+    second: level-up-sheet (1)_424
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: level-up-sheet (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4565
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dc47abe4609db90800000000000000
+      internalID: -7216729992679076584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_1
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 4565
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403f4e46e5345c2d0800000000000000
+      internalID: -3259124682633972988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_2
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 4565
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2a87c29e5bb9e30800000000000000
+      internalID: 4511399464819794685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_3
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 4565
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7cdebfc396c34a0800000000000000
+      internalID: -6612294442241112095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_4
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 4565
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6adcd09e7dca590800000000000000
+      internalID: -7661511470105123135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_5
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 4565
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5bb7fd600b423c0800000000000000
+      internalID: -4385186593586301516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_6
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 4565
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddacbea7a3197fea0800000000000000
+      internalID: -5839038711506154787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_7
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 4565
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0305e9cee9fb11e0800000000000000
+      internalID: -2225910786819816694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3914
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26a7f1307065e240800000000000000
+      internalID: 4820365011160901162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_9
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3914
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2957687f857249e80800000000000000
+      internalID: -8172864160707218030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_10
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3914
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46efc9fbca28e990800000000000000
+      internalID: -7356582935751825843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_11
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 3914
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0567a3408ef2e02a0800000000000000
+      internalID: -6769420516341418416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_12
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 3914
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300422c62df6005a0800000000000000
+      internalID: -6557118107903442941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_13
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 3914
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba45f6f563ee7750800000000000000
+      internalID: 6304726555439745712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_14
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 3914
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629b9cc360fc3b470800000000000000
+      internalID: 8409292554927454502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 3914
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcad7c1f6001a1b0800000000000000
+      internalID: -5647231980526523147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3263
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7885ad3dcded99400800000000000000
+      internalID: 331541087616915591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_17
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3263
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df219995f1eb22010800000000000000
+      internalID: 1162700695671476989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_18
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3263
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0a8217df02b0d70800000000000000
+      internalID: 9010331752382111949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_19
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 3263
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ebea4c1dd0bb400800000000000000
+      internalID: 340881391395716633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_20
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 3263
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1188dba0737acf5a0800000000000000
+      internalID: -6486125508475123695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_21
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 3263
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a566891cbbe794f0800000000000000
+      internalID: -821929213857208923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_22
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 3263
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111a5c2336d43c690800000000000000
+      internalID: -7583132259112869615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_23
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 3263
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c091489b52a2c220800000000000000
+      internalID: 2504742857051574467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2612
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcf0d8870ed42060800000000000000
+      internalID: 6927906250744200374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_25
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2612
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc41911213b104360800000000000000
+      internalID: 7151746106086986956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_26
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2612
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0586a5368a7e8d000800000000000000
+      internalID: 61053305376893008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_27
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 2612
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baaf98c89bbb45360800000000000000
+      internalID: 7157552113399757483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_28
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 2612
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc7f5339b962e850800000000000000
+      internalID: 6404797864226028727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_29
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 2612
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c263ced0dc10dc840800000000000000
+      internalID: 5245851121170003500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_30
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 2612
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8486517adac4a2500800000000000000
+      internalID: 372194227927738440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_31
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 2612
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10d5204431ed7170800000000000000
+      internalID: 8177940112905457694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1961
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408d67c755376bff0800000000000000
+      internalID: -20702337279010812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_33
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1961
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf3b853e93c203a0800000000000000
+      internalID: -6700578211303309348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_34
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1961
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13308593804f50e20800000000000000
+      internalID: 3316325016787223345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_35
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1961
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ed5e1b424910c80800000000000000
+      internalID: -8358236548098564541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_36
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1961
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b415b7017ef4a020800000000000000
+      internalID: 2352284666808308916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_37
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 1961
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab8fd93fa39a1ad0800000000000000
+      internalID: -2730707843247273049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_38
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 1961
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de2fd41f524b2730800000000000000
+      internalID: 3975344072224091856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_39
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 1961
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643639e9cf0abb230800000000000000
+      internalID: 3655692529393951558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1310
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d5be3a06d4882f0800000000000000
+      internalID: -970440642236031728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_41
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1310
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac265134cc57abe0800000000000000
+      internalID: -1466101155974730581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_42
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1310
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fd745e3037e12f0800000000000000
+      internalID: -1000235606660882672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_43
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1310
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2faed9cebf0ee2740800000000000000
+      internalID: 5129284398232759026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_44
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1310
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1874cfa622ca30b0800000000000000
+      internalID: -5748068502971582434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_45
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 1310
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90f56aca1db4ee80800000000000000
+      internalID: -8150181502871277410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_46
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 1310
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910ba47310a633260800000000000000
+      internalID: 7076115992984334361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_47
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 1310
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5d0ed27cbbd98e0800000000000000
+      internalID: -1684984221424101970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 659
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b887335d27c37c0800000000000000
+      internalID: -4090268101542114523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_49
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 659
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e827cfc2c09b77d00800000000000000
+      internalID: 970447706667119246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_50
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 659
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84c3737fdaccbd50800000000000000
+      internalID: 6754496602212385933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_51
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 659
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc0119524ed6a0c0800000000000000
+      internalID: -4564716795749921589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_52
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 659
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66922ddffa4aac0b0800000000000000
+      internalID: -5707568501954041498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_53
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 659
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d0fc26346692fc0800000000000000
+      internalID: -3519169194206753426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_54
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 659
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a0496efd85f7010800000000000000
+      internalID: 1188766545318513237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_55
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 659
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac20aee25980c69c0800000000000000
+      internalID: -3932758937771048246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5d10ecf493b5bc0800000000000000
+      internalID: -3793375246208084485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_57
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 8
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb94c61c519f35a0800000000000000
+      internalID: -6539348309213668408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_58
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 8
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee64fd9677c8ffe30800000000000000
+      internalID: 4539501393917986542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level-up-sheet (1)_59
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 8
+        width: 540
+        height: 651
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70741d66c8e2c85a0800000000000000
+      internalID: -6517783380156659961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: add41560c4042284eb18249a85d4bd8c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":540.0,"y":651.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.20000000298023224},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      level-up-sheet (1)_0: -7216729992679076584
+      level-up-sheet (1)_1: -3259124682633972988
+      level-up-sheet (1)_10: -7356582935751825843
+      level-up-sheet (1)_11: -6769420516341418416
+      level-up-sheet (1)_12: -6557118107903442941
+      level-up-sheet (1)_13: 6304726555439745712
+      level-up-sheet (1)_14: 8409292554927454502
+      level-up-sheet (1)_15: -5647231980526523147
+      level-up-sheet (1)_16: 331541087616915591
+      level-up-sheet (1)_17: 1162700695671476989
+      level-up-sheet (1)_18: 9010331752382111949
+      level-up-sheet (1)_19: 340881391395716633
+      level-up-sheet (1)_2: 4511399464819794685
+      level-up-sheet (1)_20: -6486125508475123695
+      level-up-sheet (1)_21: -821929213857208923
+      level-up-sheet (1)_22: -7583132259112869615
+      level-up-sheet (1)_23: 2504742857051574467
+      level-up-sheet (1)_24: 6927906250744200374
+      level-up-sheet (1)_25: 7151746106086986956
+      level-up-sheet (1)_26: 61053305376893008
+      level-up-sheet (1)_27: 7157552113399757483
+      level-up-sheet (1)_28: 6404797864226028727
+      level-up-sheet (1)_29: 5245851121170003500
+      level-up-sheet (1)_3: -6612294442241112095
+      level-up-sheet (1)_30: 372194227927738440
+      level-up-sheet (1)_31: 8177940112905457694
+      level-up-sheet (1)_32: -20702337279010812
+      level-up-sheet (1)_33: -6700578211303309348
+      level-up-sheet (1)_34: 3316325016787223345
+      level-up-sheet (1)_35: -8358236548098564541
+      level-up-sheet (1)_36: 2352284666808308916
+      level-up-sheet (1)_37: -2730707843247273049
+      level-up-sheet (1)_38: 3975344072224091856
+      level-up-sheet (1)_39: 3655692529393951558
+      level-up-sheet (1)_4: -7661511470105123135
+      level-up-sheet (1)_40: -970440642236031728
+      level-up-sheet (1)_41: -1466101155974730581
+      level-up-sheet (1)_42: -1000235606660882672
+      level-up-sheet (1)_43: 5129284398232759026
+      level-up-sheet (1)_44: -5748068502971582434
+      level-up-sheet (1)_45: -8150181502871277410
+      level-up-sheet (1)_46: 7076115992984334361
+      level-up-sheet (1)_47: -1684984221424101970
+      level-up-sheet (1)_48: -4090268101542114523
+      level-up-sheet (1)_49: 970447706667119246
+      level-up-sheet (1)_5: -4385186593586301516
+      level-up-sheet (1)_50: 6754496602212385933
+      level-up-sheet (1)_51: -4564716795749921589
+      level-up-sheet (1)_52: -5707568501954041498
+      level-up-sheet (1)_53: -3519169194206753426
+      level-up-sheet (1)_54: 1188766545318513237
+      level-up-sheet (1)_55: -3932758937771048246
+      level-up-sheet (1)_56: -3793375246208084485
+      level-up-sheet (1)_57: -6539348309213668408
+      level-up-sheet (1)_58: 4539501393917986542
+      level-up-sheet (1)_59: -6517783380156659961
+      level-up-sheet (1)_6: -5839038711506154787
+      level-up-sheet (1)_7: -2225910786819816694
+      level-up-sheet (1)_8: 4820365011160901162
+      level-up-sheet (1)_9: -8172864160707218030
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

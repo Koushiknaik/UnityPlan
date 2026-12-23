@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 185f774cd6a3c9c46bdc51f899f50028
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8302107395993235168
+    second: Gold Virtual Joystick UI Components_0
+  - first:
+      213: 7198376317640164166
+    second: Gold Virtual Joystick UI Components_1
+  - first:
+      213: 6529588489291399554
+    second: Gold Virtual Joystick UI Components_2
+  - first:
+      213: -6518290174880597129
+    second: Gold Virtual Joystick UI Components_3
+  - first:
+      213: -4500368619830721512
+    second: Gold Virtual Joystick UI Components_4
+  - first:
+      213: -141139536629456999
+    second: Gold Virtual Joystick UI Components_5
+  - first:
+      213: -2020052323265576199
+    second: Gold Virtual Joystick UI Components_6
+  - first:
+      213: 6124068915432803677
+    second: Gold Virtual Joystick UI Components_7
+  - first:
+      213: 8968653749459776332
+    second: Gold Virtual Joystick UI Components_8
+  - first:
+      213: -3169637470193346125
+    second: Gold Virtual Joystick UI Components_9
+  - first:
+      213: 6452078187950389489
+    second: Gold Virtual Joystick UI Components_10
+  - first:
+      213: -4264373204876339294
+    second: Gold Virtual Joystick UI Components_11
+  - first:
+      213: -9128872176461444760
+    second: Gold Virtual Joystick UI Components_12
+  - first:
+      213: 3523029444340213934
+    second: Gold Virtual Joystick UI Components_13
+  - first:
+      213: 8368491937989789193
+    second: Gold Virtual Joystick UI Components_14
+  - first:
+      213: -2462791676259176811
+    second: Gold Virtual Joystick UI Components_15
+  - first:
+      213: 741729845097419370
+    second: Gold Virtual Joystick UI Components_16
+  - first:
+      213: 8816259838888840112
+    second: Gold Virtual Joystick UI Components_17
+  - first:
+      213: 6323458204858121527
+    second: Gold Virtual Joystick UI Components_18
+  - first:
+      213: -5830122015656165220
+    second: Gold Virtual Joystick UI Components_19
+  - first:
+      213: 2618115387555467365
+    second: Gold Virtual Joystick UI Components_20
+  - first:
+      213: 3447392822863574115
+    second: Gold Virtual Joystick UI Components_21
+  - first:
+      213: 5673732976872922170
+    second: Gold Virtual Joystick UI Components_22
+  - first:
+      213: 3226658419364333648
+    second: Gold Virtual Joystick UI Components_23
+  - first:
+      213: -4435271790975971286
+    second: Gold Virtual Joystick UI Components_24
+  - first:
+      213: -2622815319463296881
+    second: Gold Virtual Joystick UI Components_25
+  - first:
+      213: -5623690391661344904
+    second: Gold Virtual Joystick UI Components_26
+  - first:
+      213: 5218098953086375695
+    second: Gold Virtual Joystick UI Components_27
+  - first:
+      213: -2884745294538125879
+    second: Gold Virtual Joystick UI Components_28
+  - first:
+      213: 7399812648786427083
+    second: Gold Virtual Joystick UI Components_29
+  - first:
+      213: 4222167105927161532
+    second: Gold Virtual Joystick UI Components_30
+  - first:
+      213: -5980117349107376464
+    second: Gold Virtual Joystick UI Components_31
+  - first:
+      213: -7855051484700861642
+    second: Gold Virtual Joystick UI Components_32
+  - first:
+      213: -4607000363641614351
+    second: Gold Virtual Joystick UI Components_33
+  - first:
+      213: -1756075868076819082
+    second: Gold Virtual Joystick UI Components_34
+  - first:
+      213: -3413073253283241946
+    second: Gold Virtual Joystick UI Components_35
+  - first:
+      213: -4236009105911723462
+    second: Gold Virtual Joystick UI Components_36
+  - first:
+      213: 4879036456763267723
+    second: Gold Virtual Joystick UI Components_37
+  - first:
+      213: 6271175975101324167
+    second: Gold Virtual Joystick UI Components_38
+  - first:
+      213: -4722682278525191518
+    second: Gold Virtual Joystick UI Components_39
+  - first:
+      213: 6142142388626020448
+    second: Gold Virtual Joystick UI Components_40
+  - first:
+      213: -5085424133166696778
+    second: Gold Virtual Joystick UI Components_41
+  - first:
+      213: -4731078481422325278
+    second: Gold Virtual Joystick UI Components_42
+  - first:
+      213: 1034997802845783690
+    second: Gold Virtual Joystick UI Components_43
+  - first:
+      213: 798499762488556130
+    second: Gold Virtual Joystick UI Components_44
+  - first:
+      213: -8582713925207134137
+    second: Gold Virtual Joystick UI Components_45
+  - first:
+      213: 1720166558727841600
+    second: Gold Virtual Joystick UI Components_46
+  - first:
+      213: 4457231910060840533
+    second: Gold Virtual Joystick UI Components_47
+  - first:
+      213: -1368923713938451111
+    second: Gold Virtual Joystick UI Components_48
+  - first:
+      213: 2069014694916101293
+    second: Gold Virtual Joystick UI Components_49
+  - first:
+      213: -1177557598425498665
+    second: Gold Virtual Joystick UI Components_50
+  - first:
+      213: 1902695688379704082
+    second: Gold Virtual Joystick UI Components_51
+  - first:
+      213: -5295993438921360208
+    second: Gold Virtual Joystick UI Components_52
+  - first:
+      213: -3808630163949924990
+    second: Gold Virtual Joystick UI Components_53
+  - first:
+      213: -4770790923613813765
+    second: Gold Virtual Joystick UI Components_54
+  - first:
+      213: 6776724818863747899
+    second: Gold Virtual Joystick UI Components_55
+  - first:
+      213: -3349799163346090881
+    second: Gold Virtual Joystick UI Components_56
+  - first:
+      213: 83855853160784123
+    second: Gold Virtual Joystick UI Components_57
+  - first:
+      213: 7276885575559893331
+    second: Gold Virtual Joystick UI Components_58
+  - first:
+      213: 5505779915713561254
+    second: Gold Virtual Joystick UI Components_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gold Virtual Joystick UI Components_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 120
+        width: 664
+        height: 652
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0211eae4f4df8cc80800000000000000
+      internalID: -8302107395993235168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Virtual Joystick UI Components_1
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 311
+        width: 257
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643c68c4f15c5e360800000000000000
+      internalID: 7198376317640164166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1c4b27c29c4bb5848a55bd7bcde3cf9f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gold Virtual Joystick UI Components_0: -8302107395993235168
+      Gold Virtual Joystick UI Components_1: 7198376317640164166
+      Gold Virtual Joystick UI Components_10: 6452078187950389489
+      Gold Virtual Joystick UI Components_11: -4264373204876339294
+      Gold Virtual Joystick UI Components_12: -9128872176461444760
+      Gold Virtual Joystick UI Components_13: 3523029444340213934
+      Gold Virtual Joystick UI Components_14: 8368491937989789193
+      Gold Virtual Joystick UI Components_15: -2462791676259176811
+      Gold Virtual Joystick UI Components_16: 741729845097419370
+      Gold Virtual Joystick UI Components_17: 8816259838888840112
+      Gold Virtual Joystick UI Components_18: 6323458204858121527
+      Gold Virtual Joystick UI Components_19: -5830122015656165220
+      Gold Virtual Joystick UI Components_2: 6529588489291399554
+      Gold Virtual Joystick UI Components_20: 2618115387555467365
+      Gold Virtual Joystick UI Components_21: 3447392822863574115
+      Gold Virtual Joystick UI Components_22: 5673732976872922170
+      Gold Virtual Joystick UI Components_23: 3226658419364333648
+      Gold Virtual Joystick UI Components_24: -4435271790975971286
+      Gold Virtual Joystick UI Components_25: -2622815319463296881
+      Gold Virtual Joystick UI Components_26: -5623690391661344904
+      Gold Virtual Joystick UI Components_27: 5218098953086375695
+      Gold Virtual Joystick UI Components_28: -2884745294538125879
+      Gold Virtual Joystick UI Components_29: 7399812648786427083
+      Gold Virtual Joystick UI Components_3: -6518290174880597129
+      Gold Virtual Joystick UI Components_30: 4222167105927161532
+      Gold Virtual Joystick UI Components_31: -5980117349107376464
+      Gold Virtual Joystick UI Components_32: -7855051484700861642
+      Gold Virtual Joystick UI Components_33: -4607000363641614351
+      Gold Virtual Joystick UI Components_34: -1756075868076819082
+      Gold Virtual Joystick UI Components_35: -3413073253283241946
+      Gold Virtual Joystick UI Components_36: -4236009105911723462
+      Gold Virtual Joystick UI Components_37: 4879036456763267723
+      Gold Virtual Joystick UI Components_38: 6271175975101324167
+      Gold Virtual Joystick UI Components_39: -4722682278525191518
+      Gold Virtual Joystick UI Components_4: -4500368619830721512
+      Gold Virtual Joystick UI Components_40: 6142142388626020448
+      Gold Virtual Joystick UI Components_41: -5085424133166696778
+      Gold Virtual Joystick UI Components_42: -4731078481422325278
+      Gold Virtual Joystick UI Components_43: 1034997802845783690
+      Gold Virtual Joystick UI Components_44: 798499762488556130
+      Gold Virtual Joystick UI Components_45: -8582713925207134137
+      Gold Virtual Joystick UI Components_46: 1720166558727841600
+      Gold Virtual Joystick UI Components_47: 4457231910060840533
+      Gold Virtual Joystick UI Components_48: -1368923713938451111
+      Gold Virtual Joystick UI Components_49: 2069014694916101293
+      Gold Virtual Joystick UI Components_5: -141139536629456999
+      Gold Virtual Joystick UI Components_50: -1177557598425498665
+      Gold Virtual Joystick UI Components_51: 1902695688379704082
+      Gold Virtual Joystick UI Components_52: -5295993438921360208
+      Gold Virtual Joystick UI Components_53: -3808630163949924990
+      Gold Virtual Joystick UI Components_54: -4770790923613813765
+      Gold Virtual Joystick UI Components_55: 6776724818863747899
+      Gold Virtual Joystick UI Components_56: -3349799163346090881
+      Gold Virtual Joystick UI Components_57: 83855853160784123
+      Gold Virtual Joystick UI Components_58: 7276885575559893331
+      Gold Virtual Joystick UI Components_59: 5505779915713561254
+      Gold Virtual Joystick UI Components_6: -2020052323265576199
+      Gold Virtual Joystick UI Components_7: 6124068915432803677
+      Gold Virtual Joystick UI Components_8: 8968653749459776332
+      Gold Virtual Joystick UI Components_9: -3169637470193346125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

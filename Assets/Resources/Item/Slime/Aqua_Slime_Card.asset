@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e68c82532143c409856a23888d7e2a, type: 3}
+  m_Name: Aqua_Slime_Card
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Aqua Slime Card
+  description: A Captured Green Slime
+  icon: {fileID: 843667140499310978, guid: b9d09a211f62c3d488b28f54f3c4a555, type: 3}
+  itemID: card_aqua_slime_Item
+  stackable: 1
+  maxStack: 99
+  groundPickupPrefab: {fileID: 3007387528738078327, guid: 02c804b729d8f4544bfd3912b538a456, type: 3}
+  monsterData: {fileID: 11400000, guid: 128d15c6d3c257942ad465481d4c1100, type: 2}
+  reconstructionTime: 10
+  recoveryType: 0
+  recoveryTarget: 2
+  recoveryPercent: 20
+  itemType: 2
+  canUse: 0
+  canDiscard: 1
+  rarity: 0

@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8956597560833275680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
+  m_Name: GroundThrow - Presentation
+  m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
+  animationName: Attack
+  castDuration: 2
+  impactProgress: 0.5
+  castVFX: {fileID: 0}
+  castVFXDuration: 2
+  hitVFX: {fileID: 0}
+  hitVFXDuration: 0.6
+  expireVFX: {fileID: 0}
+  castSound: {fileID: 0}
+  hitSound: {fileID: 0}
+  expireSound: {fileID: 0}
+--- !u!114 &-6310557947171302625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a3c64e249d9ea468de062604354c55, type: 3}
+  m_Name: GroundThrow - Damage Effect
+  m_EditorClassIdentifier: Assembly-CSharp::DamageSkillEffectData
+  scale: 0
+  baseAmount: 140
+  amountPerLevel: 15
+  useSkillElement: 1
+  element: 3
+  canCrit: 1
+  ignoreDefense: 0
+--- !u!114 &-1534979511796250152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58a5ff2a5d0de7244a8bb9eb910717d6, type: 3}
+  m_Name: GroundThrow - Projectile Delivery
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileSkillDeliveryData
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  rotateTowardsDirection: 1
+  projectilePrefab: {fileID: 266526223247036260, guid: 0e56539b4772d7d418831cebeac56444, type: 3}
+  speed: 7
+  travelDistance: 6
+  hitRadius: 0.3
+  spawnOffset: {x: -0.2, y: 0.5}
+  trajectory: 0
+  turnSpeed: 360
+  arcHeight: 1
+  returnSpeedMultiplier: 1
+  projectileCount: 1
+  spreadAngle: 0
+  hitPolicy: 0
+  stopOnObstacles: 1
+  maxDistinctTargets: 1
+  maxHitsPerTarget: 1
+  perTargetHitInterval: 0.25
+  maxRedirects: 2
+  redirectRange: 3
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86a79b795ce1b646962e915f91d57bd, type: 3}
+  m_Name: GroundThrow
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterSkillData
+  skillID: golem_ground_throw
+  skillName: Ground Throw
+  skillIcon: {fileID: 21300000, guid: 8a2334ee4c034d242bf31d227c486958, type: 3}
+  allowAutomaticCast: 1
+  autoSkillPriority: 1
+  autoOnlyDuringCombat: 1
+  autoMaxTargetHealthPercent: 100
+  autoMinimumTargets: 1
+  autoRepeatMultiplier: 0.55
+  description: Throw the part of its body to the Eney
+  useModularRuntime: 1
+  targetingProfile: {fileID: 6105945386398922381}
+  deliveryProfile: {fileID: -1534979511796250152}
+  effectProfiles:
+  - effect: {fileID: -6310557947171302625}
+    trigger: 1
+    recipient: 0
+    radius: 2
+    includeCaster: 1
+  presentationProfile: {fileID: -8956597560833275680}
+  skillType: 0
+  element: 3
+  skillEffect: 0
+  attackStyle: 2
+  targetType: 0
+  attackRange: 6
+  cooldown: 6
+  areaRadius: 0
+  basePowerPercent: 110
+  powerIncreasePerLevel: 15
+  maxSkillLevel: 5
+  animationName: Attack
+  impactProgress: 0.5
+  castDuration: 2
+  lungeDistance: 2
+  lungeStopDistance: 0.65
+  skillVFX: {fileID: 0}
+  projectilePrefab: {fileID: 5121112591503688361, guid: 6a21f7cb1bdb5a4458afe3b989ce4480, type: 3}
+  projectileSpeed: 8
+  projectileTravelDistance: 6
+  healBasePercent: 20
+  healPercentPerLevel: 5
+  autoHealThresholdPercent: 50
+  hitVFX: {fileID: 0}
+  hitEffectDuration: 0.6
+  effectDuration: 2
+  baseUpgradeCost: 1000
+--- !u!114 &852123147163139599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2d7484a576b82344b9711367a7334c9, type: 3}
+  m_Name: GroundThrow - Status Effect
+  m_EditorClassIdentifier: Assembly-CSharp::StatusSkillEffectData
+  statusID: 
+  kind: 0
+  magnitude: 20
+  magnitudePerLevel: 5
+  duration: 5
+  tickInterval: 1
+  stackRule: 0
+  maxStacks: 1
+  statusIcon: {fileID: 0}
+  persistentVFX: {fileID: 0}
+--- !u!114 &6105945386398922381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
+  m_Name: GroundThrow - Targeting
+  m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
+  aimMode: 1
+  targetTeam: 0
+  priority: 1
+  castRange: 6
+  requiresLineOfSight: 1
+  includeCaster: 0
+  allowCastWithoutTarget: 1

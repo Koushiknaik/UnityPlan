@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e68c82532143c409856a23888d7e2a, type: 3}
+  m_Name: Slime Crystall
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Slime Crystall
+  description: 'Harden Form of slime Gel '
+  icon: {fileID: -8391333806842768518, guid: 9f8899359c7078a4facae067bc6177d4, type: 3}
+  itemID: Slime_Crystal_Skill
+  stackable: 1
+  maxStack: 99
+  monsterData: {fileID: 0}
+  reconstructionTime: 120
+  recoveryType: 0
+  recoveryTarget: 2
+  recoveryPercent: 20
+  itemType: 1
+  canUse: 0
+  canDiscard: 1
+  rarity: 2

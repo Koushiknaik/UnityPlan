@@ -1,0 +1,199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-5819230435420597179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58a5ff2a5d0de7244a8bb9eb910717d6, type: 3}
+  m_Name: Healing Droplet - Projectile Delivery
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileSkillDeliveryData
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  rotateTowardsDirection: 1
+  projectilePrefab: {fileID: 266526223247036260, guid: ebf3600c3a3a6f24e8919786f638e207, type: 3}
+  speed: 6
+  travelDistance: 8
+  hitRadius: 0.25
+  spawnOffset: {x: 0, y: 0}
+  trajectory: 1
+  turnSpeed: 720
+  arcHeight: 1
+  returnSpeedMultiplier: 1
+  projectileCount: 1
+  spreadAngle: 0
+  hitPolicy: 0
+  stopOnObstacles: 1
+  maxDistinctTargets: 1
+  maxHitsPerTarget: 1
+  perTargetHitInterval: 0.25
+  maxRedirects: 2
+  redirectRange: 3
+--- !u!114 &-5616587584731775870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
+  m_Name: Healing Droplet - Targeting
+  m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
+  aimMode: 1
+  targetTeam: 1
+  priority: 2
+  castRange: 6
+  requiresLineOfSight: 1
+  includeCaster: 0
+  allowCastWithoutTarget: 0
+--- !u!114 &-5356233517425123239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab78c1cf957f8e4cab26aae27c553a8, type: 3}
+  m_Name: Healing Droplet - Heal Effect
+  m_EditorClassIdentifier: Assembly-CSharp::HealSkillEffectData
+  scale: 0
+  baseAmount: 20
+  amountPerLevel: 5
+  autoHealThresholdPercent: 60
+--- !u!114 &-4893625337934498458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
+  m_Name: Healing Droplet - Presentation
+  m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
+  animationName: Attack
+  castDuration: 0.8
+  impactProgress: 0.5
+  castVFX: {fileID: 0}
+  castVFXDuration: 3
+  hitVFX: {fileID: 5125098061410142299, guid: 1c21c0376dc8ecb4a852157b1a24e503, type: 3}
+  hitVFXDuration: 1.5
+  expireVFX: {fileID: 0}
+  castSound: {fileID: 0}
+  hitSound: {fileID: 0}
+  expireSound: {fileID: 0}
+--- !u!114 &-1886159546153925859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab78c1cf957f8e4cab26aae27c553a8, type: 3}
+  m_Name: Healing Droplet - Area Heal
+  m_EditorClassIdentifier: Assembly-CSharp::HealSkillEffectData
+  scale: 3
+  baseAmount: 5
+  amountPerLevel: 1
+  autoHealThresholdPercent: 60
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86a79b795ce1b646962e915f91d57bd, type: 3}
+  m_Name: Healing Droplet
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterSkillData
+  skillID: healing_droplet
+  skillName: Healing Droplet
+  skillIcon: {fileID: 21300000, guid: 52eeff113d5c9294892bbe18339384e4, type: 3}
+  allowAutomaticCast: 1
+  autoSkillPriority: 2
+  autoOnlyDuringCombat: 0
+  autoMaxTargetHealthPercent: 60
+  autoMinimumTargets: 1
+  autoRepeatMultiplier: 0.8
+  description: Releases a regenerative droplet that seeks an injured ally and restores their health.
+  useModularRuntime: 1
+  targetingProfile: {fileID: -5616587584731775870}
+  deliveryProfile: {fileID: -5819230435420597179}
+  effectProfiles:
+  - effect: {fileID: 3326730056486789360}
+    trigger: 1
+    recipient: 0
+    radius: 2
+    includeCaster: 1
+  presentationProfile: {fileID: -4893625337934498458}
+  skillType: 0
+  element: 2
+  skillEffect: 0
+  attackStyle: 0
+  targetType: 0
+  attackRange: 2
+  cooldown: 12
+  areaRadius: 2
+  basePowerPercent: 100
+  powerIncreasePerLevel: 10
+  maxSkillLevel: 5
+  animationName: 
+  impactProgress: 0.5
+  castDuration: 0.8
+  lungeDistance: 2
+  lungeStopDistance: 0.65
+  skillVFX: {fileID: 0}
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 8
+  projectileTravelDistance: 6
+  healBasePercent: 20
+  healPercentPerLevel: 5
+  autoHealThresholdPercent: 50
+  hitVFX: {fileID: 0}
+  hitEffectDuration: 0.6
+  effectDuration: 3
+  baseUpgradeCost: 1000
+--- !u!114 &3326730056486789360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3391bb20a63a4547b2371bb2869ac2b, type: 3}
+  m_Name: Healing Droplet - Spawn Area Effect
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnAreaSkillEffectData
+  targetTeam: 0
+  includeCaster: 1
+  maxTargetsPerPulse: 0
+  radius: 2
+  duration: 5
+  tickInterval: 1
+  pulseImmediately: 1
+  maxActiveAreasPerCaster: 1
+  requireClearPath: 0
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  pulseEffects:
+  - {fileID: -1886159546153925859}
+  zoneVFX: {fileID: 5125098061410142299, guid: 1c21c0376dc8ecb4a852157b1a24e503, type: 3}
+  visualOffset: {x: 0, y: 0, z: 0}
+  expireVFX: {fileID: 0}
+  expireVFXDuration: 0.6

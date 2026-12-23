@@ -8,14 +8,14 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Player
   - Water
   - UI
   - Enemy
-  - 
-  - 
-  - 
-  - 
+  - Objects
+  - Interactable
+  - Companion
+  - Minimap
   - 
   - 
   - 
@@ -46,6 +46,9 @@ TagManager:
     locked: 0
   - name: Actor
     uniqueID: 2152795975
+    locked: 0
+  - name: UI
+    uniqueID: 4268154649
     locked: 0
   m_RenderingLayers:
   - Default

@@ -1,0 +1,394 @@
+fileFormatVersion: 2
+guid: 698a669314936ba489eca94446abba36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4907219928148865086
+    second: Ornate RPG Health Bar Assets_0
+  - first:
+      213: -7167560091852686676
+    second: Ornate RPG Health Bar Assets_1
+  - first:
+      213: -7175391748990978801
+    second: Ornate RPG Health Bar Assets_2
+  - first:
+      213: 219595366314048463
+    second: Ornate RPG Health Bar Assets_3
+  - first:
+      213: -528192389069721697
+    second: Ornate RPG Health Bar Assets_4
+  - first:
+      213: 266060089623770943
+    second: Ornate RPG Health Bar Assets_5
+  - first:
+      213: -3109154024009253669
+    second: Ornate RPG Health Bar Assets_6
+  - first:
+      213: -2707661551293974550
+    second: Ornate RPG Health Bar Assets_7
+  - first:
+      213: -8936677037784118548
+    second: Ornate RPG Health Bar Assets_8
+  - first:
+      213: -2892167197503335105
+    second: Ornate RPG Health Bar Assets_9
+  - first:
+      213: -7272151205896923380
+    second: Ornate RPG Health Bar Assets_10
+  - first:
+      213: 3876805052420045780
+    second: Ornate RPG Health Bar Assets_11
+  - first:
+      213: -2461553280997620628
+    second: Ornate RPG Health Bar Assets_12
+  - first:
+      213: -976279460556994157
+    second: Ornate RPG Health Bar Assets_13
+  - first:
+      213: -4248924287740841749
+    second: Ornate RPG Health Bar Assets_14
+  - first:
+      213: -6580833238422143609
+    second: Ornate RPG Health Bar Assets_15
+  - first:
+      213: -6773687950563050878
+    second: Ornate RPG Health Bar Assets_16
+  - first:
+      213: -7702716773404626934
+    second: Ornate RPG Health Bar Assets_17
+  - first:
+      213: 7639970992090217447
+    second: Ornate RPG Health Bar Assets_18
+  - first:
+      213: 6786706922355892063
+    second: Ornate RPG Health Bar Assets_19
+  - first:
+      213: 555842110467906528
+    second: Ornate RPG Health Bar Assets_20
+  - first:
+      213: 8665024845937246067
+    second: Ornate RPG Health Bar Assets_21
+  - first:
+      213: -4861032751158501971
+    second: Ornate RPG Health Bar Assets_22
+  - first:
+      213: 3317444517773095429
+    second: Ornate RPG Health Bar Assets_23
+  - first:
+      213: 7641152633131743683
+    second: Ornate RPG Health Bar Assets_24
+  - first:
+      213: 3320099962275147741
+    second: Ornate RPG Health Bar Assets_25
+  - first:
+      213: 3941407155458304157
+    second: Ornate RPG Health Bar Assets_26
+  - first:
+      213: -7537850136583644148
+    second: Ornate RPG Health Bar Assets_27
+  - first:
+      213: -7131655208738548279
+    second: Ornate RPG Health Bar Assets_28
+  - first:
+      213: -4393641796721777132
+    second: Ornate RPG Health Bar Assets_29
+  - first:
+      213: 8970196323744691117
+    second: Ornate RPG Health Bar Assets_30
+  - first:
+      213: -1250513249096290285
+    second: Ornate RPG Health Bar Assets_31
+  - first:
+      213: 2469216553770111035
+    second: Ornate RPG Health Bar Assets_32
+  - first:
+      213: 1405434938278389961
+    second: Ornate RPG Health Bar Assets_33
+  - first:
+      213: 4763237883311184704
+    second: Ornate RPG Health Bar Assets_34
+  - first:
+      213: -5311965427375874401
+    second: Ornate RPG Health Bar Assets_35
+  - first:
+      213: -5144520839661696060
+    second: Ornate RPG Health Bar Assets_36
+  - first:
+      213: -7198505322735488453
+    second: Ornate RPG Health Bar Assets_37
+  - first:
+      213: 8508141455472207966
+    second: Ornate RPG Health Bar Assets_38
+  - first:
+      213: 3853268257395646788
+    second: Ornate RPG Health Bar Assets_39
+  - first:
+      213: 5331554675765812146
+    second: Ornate RPG Health Bar Assets_40
+  - first:
+      213: 2348090111945091703
+    second: Ornate RPG Health Bar Assets_41
+  - first:
+      213: 2982198521517735734
+    second: Ornate RPG Health Bar Assets_42
+  - first:
+      213: -3439251763121815234
+    second: Ornate RPG Health Bar Assets_43
+  - first:
+      213: -6487697894467643593
+    second: Ornate RPG Health Bar Assets_44
+  - first:
+      213: 3558776407952077517
+    second: Ornate RPG Health Bar Assets_45
+  - first:
+      213: -8196699632468031726
+    second: Ornate RPG Health Bar Assets_46
+  - first:
+      213: -7110257044648565385
+    second: Ornate RPG Health Bar Assets_47
+  - first:
+      213: 7212202326797021835
+    second: Ornate RPG Health Bar Assets_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ornate RPG Health Bar Assets_0
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 390
+        width: 1373
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 60, y: 0, z: 167, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf08f3997d06ebb0800000000000000
+      internalID: -4907219928148865086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate RPG Health Bar Assets_1
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 148
+        width: 1530
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caabad26216b78c90800000000000000
+      internalID: -7167560091852686676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate RPG Health Bar Assets_38
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 114
+        width: 300
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e582230639df21670800000000000000
+      internalID: 8508141455472207966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ornate RPG Health Bar Assets_0: -4907219928148865086
+      Ornate RPG Health Bar Assets_1: -7167560091852686676
+      Ornate RPG Health Bar Assets_10: -7272151205896923380
+      Ornate RPG Health Bar Assets_11: 3876805052420045780
+      Ornate RPG Health Bar Assets_12: -2461553280997620628
+      Ornate RPG Health Bar Assets_13: -976279460556994157
+      Ornate RPG Health Bar Assets_14: -4248924287740841749
+      Ornate RPG Health Bar Assets_15: -6580833238422143609
+      Ornate RPG Health Bar Assets_16: -6773687950563050878
+      Ornate RPG Health Bar Assets_17: -7702716773404626934
+      Ornate RPG Health Bar Assets_18: 7639970992090217447
+      Ornate RPG Health Bar Assets_19: 6786706922355892063
+      Ornate RPG Health Bar Assets_2: -7175391748990978801
+      Ornate RPG Health Bar Assets_20: 555842110467906528
+      Ornate RPG Health Bar Assets_21: 8665024845937246067
+      Ornate RPG Health Bar Assets_22: -4861032751158501971
+      Ornate RPG Health Bar Assets_23: 3317444517773095429
+      Ornate RPG Health Bar Assets_24: 7641152633131743683
+      Ornate RPG Health Bar Assets_25: 3320099962275147741
+      Ornate RPG Health Bar Assets_26: 3941407155458304157
+      Ornate RPG Health Bar Assets_27: -7537850136583644148
+      Ornate RPG Health Bar Assets_28: -7131655208738548279
+      Ornate RPG Health Bar Assets_29: -4393641796721777132
+      Ornate RPG Health Bar Assets_3: 219595366314048463
+      Ornate RPG Health Bar Assets_30: 8970196323744691117
+      Ornate RPG Health Bar Assets_31: -1250513249096290285
+      Ornate RPG Health Bar Assets_32: 2469216553770111035
+      Ornate RPG Health Bar Assets_33: 1405434938278389961
+      Ornate RPG Health Bar Assets_34: 4763237883311184704
+      Ornate RPG Health Bar Assets_35: -5311965427375874401
+      Ornate RPG Health Bar Assets_36: -5144520839661696060
+      Ornate RPG Health Bar Assets_37: -7198505322735488453
+      Ornate RPG Health Bar Assets_38: 8508141455472207966
+      Ornate RPG Health Bar Assets_39: 3853268257395646788
+      Ornate RPG Health Bar Assets_4: -528192389069721697
+      Ornate RPG Health Bar Assets_40: 5331554675765812146
+      Ornate RPG Health Bar Assets_41: 2348090111945091703
+      Ornate RPG Health Bar Assets_42: 2982198521517735734
+      Ornate RPG Health Bar Assets_43: -3439251763121815234
+      Ornate RPG Health Bar Assets_44: -6487697894467643593
+      Ornate RPG Health Bar Assets_45: 3558776407952077517
+      Ornate RPG Health Bar Assets_46: -8196699632468031726
+      Ornate RPG Health Bar Assets_47: -7110257044648565385
+      Ornate RPG Health Bar Assets_48: 7212202326797021835
+      Ornate RPG Health Bar Assets_5: 266060089623770943
+      Ornate RPG Health Bar Assets_6: -3109154024009253669
+      Ornate RPG Health Bar Assets_7: -2707661551293974550
+      Ornate RPG Health Bar Assets_8: -8936677037784118548
+      Ornate RPG Health Bar Assets_9: -2892167197503335105
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

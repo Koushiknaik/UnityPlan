@@ -1,0 +1,1614 @@
+fileFormatVersion: 2
+guid: 042f9434420e8994a866f1786a02b2a7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3963376598850399402
+    second: northeast_0
+  - first:
+      213: -34461595953916495
+    second: northeast_1
+  - first:
+      213: -1788771298125224386
+    second: northeast_2
+  - first:
+      213: -8440644754425347176
+    second: northeast_3
+  - first:
+      213: -697614058085119966
+    second: northeast_4
+  - first:
+      213: -4369149061794341213
+    second: northeast_5
+  - first:
+      213: -1734969102458267126
+    second: northeast_6
+  - first:
+      213: -7649646038937834206
+    second: northeast_7
+  - first:
+      213: 894591967008979971
+    second: northeast_8
+  - first:
+      213: -8671563109765823946
+    second: northeast_9
+  - first:
+      213: -2171904969374685233
+    second: northeast_10
+  - first:
+      213: -7766863518483602009
+    second: northeast_11
+  - first:
+      213: 807258750938586165
+    second: northeast_12
+  - first:
+      213: 7805159808877346693
+    second: northeast_13
+  - first:
+      213: 431877004203636210
+    second: northeast_14
+  - first:
+      213: -7057416569177719482
+    second: northeast_15
+  - first:
+      213: 4894661751074931846
+    second: northeast_16
+  - first:
+      213: 4172286353017709468
+    second: northeast_17
+  - first:
+      213: 7370710141515645238
+    second: northeast_18
+  - first:
+      213: 7181143868766384890
+    second: northeast_19
+  - first:
+      213: 2830087002496511821
+    second: northeast_20
+  - first:
+      213: 5635387243131385680
+    second: northeast_21
+  - first:
+      213: 1520140220086432162
+    second: northeast_22
+  - first:
+      213: 8553191246769244928
+    second: northeast_23
+  - first:
+      213: -6761789521683494355
+    second: northeast_24
+  - first:
+      213: -3748827966565552241
+    second: northeast_25
+  - first:
+      213: 288031458058036356
+    second: northeast_26
+  - first:
+      213: 913967758586502334
+    second: northeast_27
+  - first:
+      213: -8996031080938065935
+    second: northeast_28
+  - first:
+      213: -8378965561874030706
+    second: northeast_29
+  - first:
+      213: -7530183696982619662
+    second: northeast_30
+  - first:
+      213: -4037462734824917510
+    second: northeast_31
+  - first:
+      213: -8488010304135006782
+    second: northeast_32
+  - first:
+      213: -8453930857740714351
+    second: northeast_33
+  - first:
+      213: -3951169745058377028
+    second: northeast_34
+  - first:
+      213: 4811414372461970462
+    second: northeast_35
+  - first:
+      213: -2037348774635383078
+    second: northeast_36
+  - first:
+      213: 2006462593572309375
+    second: northeast_37
+  - first:
+      213: -2735626290645294655
+    second: northeast_38
+  - first:
+      213: 3231120043925174742
+    second: northeast_39
+  - first:
+      213: 4729631342415288880
+    second: northeast_40
+  - first:
+      213: 53896430694777041
+    second: northeast_41
+  - first:
+      213: -6630720226735885605
+    second: northeast_42
+  - first:
+      213: -3245531740587727105
+    second: northeast_43
+  - first:
+      213: 3562183695397245958
+    second: northeast_44
+  - first:
+      213: -8089533739830574073
+    second: northeast_45
+  - first:
+      213: 708809531061154605
+    second: northeast_46
+  - first:
+      213: 5184844160474392008
+    second: northeast_47
+  - first:
+      213: 2769676024421481096
+    second: northeast_48
+  - first:
+      213: 7944058221691033754
+    second: northeast_49
+  - first:
+      213: 7197693160879411829
+    second: northeast_50
+  - first:
+      213: 5527525565592336126
+    second: northeast_51
+  - first:
+      213: -8627314486951844944
+    second: northeast_52
+  - first:
+      213: 5958780532919681087
+    second: northeast_53
+  - first:
+      213: -1819733605817351492
+    second: northeast_54
+  - first:
+      213: 3257167622728722340
+    second: northeast_55
+  - first:
+      213: 3549037165534171086
+    second: northeast_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 155
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: northeast_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1548
+        width: 101
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6531d627bf14ff8c0800000000000000
+      internalID: -3963376598850399402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1549
+        width: 101
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b516ce6c51958ff0800000000000000
+      internalID: -34461595953916495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_2
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1548
+        width: 101
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36e4de4bf10d27e0800000000000000
+      internalID: -1788771298125224386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_3
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1548
+        width: 101
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8938639f05eccda80800000000000000
+      internalID: -8440644754425347176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_4
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1548
+        width: 101
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2288485d5b39156f0800000000000000
+      internalID: -697614058085119966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_5
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1549
+        width: 102
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae5409b31aad53c0800000000000000
+      internalID: -4369149061794341213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_6
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1550
+        width: 107
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a52b72bc62ce7e0800000000000000
+      internalID: -1734969102458267126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_7
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 1551
+        width: 112
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22de2a7057ff6d590800000000000000
+      internalID: -7649646038937834206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_8
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1295
+        width: 114
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cfc7c77aa3a6c00800000000000000
+      internalID: 894591967008979971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_9
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1295
+        width: 112
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632c60bab4b68a780800000000000000
+      internalID: -8671563109765823946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_10
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1475
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7248600f7dbd1e0800000000000000
+      internalID: -2171904969374685233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_11
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1295
+        width: 142
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a528d1d7ce863490800000000000000
+      internalID: -7766863518483602009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_12
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1295
+        width: 145
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c15839e85f33b00800000000000000
+      internalID: 807258750938586165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_13
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 1295
+        width: 150
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f3a4f1e7f715c60800000000000000
+      internalID: 7805159808877346693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_14
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 1295
+        width: 149
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5b73ed8d55ef500800000000000000
+      internalID: 431877004203636210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_15
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 1295
+        width: 149
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64db43aa5050f0e90800000000000000
+      internalID: -7057416569177719482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_16
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 1295
+        width: 148
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6844388fde45de340800000000000000
+      internalID: 4894661751074931846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_17
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1039
+        width: 147
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93a4d41550f6e930800000000000000
+      internalID: 4172286353017709468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_18
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1039
+        width: 148
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631c86f62d50a4660800000000000000
+      internalID: 7370710141515645238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_19
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1039
+        width: 150
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af27bc22d4c88a360800000000000000
+      internalID: 7181143868766384890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_20
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 1039
+        width: 149
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f2143622d764720800000000000000
+      internalID: 2830087002496511821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_21
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 1039
+        width: 145
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0573d9e07dae43e40800000000000000
+      internalID: 5635387243131385680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_22
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 1039
+        width: 140
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a13903e97f981510800000000000000
+      internalID: 1520140220086432162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_23
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 1039
+        width: 122
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b49a74f1a03b670800000000000000
+      internalID: 8553191246769244928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_24
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 1038
+        width: 111
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ac81a614c4922a0800000000000000
+      internalID: -6761789521683494355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_25
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 782
+        width: 108
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f6fc893dc79fbc0800000000000000
+      internalID: -3748827966565552241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_26
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 781
+        width: 107
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484efa5c51b4ff300800000000000000
+      internalID: 288031458058036356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_27
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 779
+        width: 110
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc55b285d01fac00800000000000000
+      internalID: 913967758586502334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_28
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 778
+        width: 125
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff2058156da72380800000000000000
+      internalID: -8996031080938065935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_29
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 778
+        width: 143
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f5443173fe7bb80800000000000000
+      internalID: -8378965561874030706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_30
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 778
+        width: 143
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9c9eff2d96f7790800000000000000
+      internalID: -7530183696982619662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_31
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 777
+        width: 140
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af532e8b80d08f7c0800000000000000
+      internalID: -4037462734824917510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_32
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 777
+        width: 140
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c57d2c8997843a80800000000000000
+      internalID: -8488010304135006782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_33
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 521
+        width: 140
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19eb6acfcaa9daa80800000000000000
+      internalID: -8453930857740714351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_34
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 521
+        width: 139
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb256821d00aa29c0800000000000000
+      internalID: -3951169745058377028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_35
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 521
+        width: 134
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e140ec931e395c240800000000000000
+      internalID: 4811414372461970462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_36
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 521
+        width: 132
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6d7447512e9b3e0800000000000000
+      internalID: -2037348774635383078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_37
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 521
+        width: 132
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f798cf0291368db10800000000000000
+      internalID: 2006462593572309375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_38
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 521
+        width: 132
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c12ed3f16a190ad0800000000000000
+      internalID: -2735626290645294655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_39
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 521
+        width: 131
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9fdcc8f8e37dc20800000000000000
+      internalID: 3231120043925174742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_40
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 521
+        width: 131
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a9733b5a603a140800000000000000
+      internalID: 4729631342415288880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_41
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 265
+        width: 128
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d04936a48a7fb000800000000000000
+      internalID: 53896430694777041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_42
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 266
+        width: 126
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2f868b513faf3a0800000000000000
+      internalID: -6630720226735885605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_43
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 266
+        width: 118
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff66307d31e85f2d0800000000000000
+      internalID: -3245531740587727105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_44
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 266
+        width: 114
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60457dc923b6f6130800000000000000
+      internalID: 3562183695397245958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_45
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 267
+        width: 106
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7048cde7ce33cbf80800000000000000
+      internalID: -8089533739830574073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_46
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 267
+        width: 103
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23bf48538236d900800000000000000
+      internalID: 708809531061154605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_47
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 267
+        width: 102
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5a5d02b4444f740800000000000000
+      internalID: 5184844160474392008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_48
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 267
+        width: 102
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88afe8a7baddf6620800000000000000
+      internalID: 2769676024421481096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_49
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 11
+        width: 104
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a985aeafcd6fe3e60800000000000000
+      internalID: 7944058221691033754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_50
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 12
+        width: 105
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572d9787bc753e360800000000000000
+      internalID: 7197693160879411829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_51
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 12
+        width: 106
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef675004737b5bc40800000000000000
+      internalID: 5527525565592336126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_52
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 12
+        width: 108
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b367affe2f954880800000000000000
+      internalID: -8627314486951844944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_53
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 12
+        width: 112
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30c03fd257d1b250800000000000000
+      internalID: 5958780532919681087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_54
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 13
+        width: 113
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb28a674de10fb6e0800000000000000
+      internalID: -1819733605817351492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_55
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 12
+        width: 114
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a726a612b8c33d20800000000000000
+      internalID: 3257167622728722340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: northeast_56
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 13
+        width: 113
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfc25a9f76b04130800000000000000
+      internalID: 3549037165534171086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      northeast_0: -3963376598850399402
+      northeast_1: -34461595953916495
+      northeast_10: -2171904969374685233
+      northeast_11: -7766863518483602009
+      northeast_12: 807258750938586165
+      northeast_13: 7805159808877346693
+      northeast_14: 431877004203636210
+      northeast_15: -7057416569177719482
+      northeast_16: 4894661751074931846
+      northeast_17: 4172286353017709468
+      northeast_18: 7370710141515645238
+      northeast_19: 7181143868766384890
+      northeast_2: -1788771298125224386
+      northeast_20: 2830087002496511821
+      northeast_21: 5635387243131385680
+      northeast_22: 1520140220086432162
+      northeast_23: 8553191246769244928
+      northeast_24: -6761789521683494355
+      northeast_25: -3748827966565552241
+      northeast_26: 288031458058036356
+      northeast_27: 913967758586502334
+      northeast_28: -8996031080938065935
+      northeast_29: -8378965561874030706
+      northeast_3: -8440644754425347176
+      northeast_30: -7530183696982619662
+      northeast_31: -4037462734824917510
+      northeast_32: -8488010304135006782
+      northeast_33: -8453930857740714351
+      northeast_34: -3951169745058377028
+      northeast_35: 4811414372461970462
+      northeast_36: -2037348774635383078
+      northeast_37: 2006462593572309375
+      northeast_38: -2735626290645294655
+      northeast_39: 3231120043925174742
+      northeast_4: -697614058085119966
+      northeast_40: 4729631342415288880
+      northeast_41: 53896430694777041
+      northeast_42: -6630720226735885605
+      northeast_43: -3245531740587727105
+      northeast_44: 3562183695397245958
+      northeast_45: -8089533739830574073
+      northeast_46: 708809531061154605
+      northeast_47: 5184844160474392008
+      northeast_48: 2769676024421481096
+      northeast_49: 7944058221691033754
+      northeast_5: -4369149061794341213
+      northeast_50: 7197693160879411829
+      northeast_51: 5527525565592336126
+      northeast_52: -8627314486951844944
+      northeast_53: 5958780532919681087
+      northeast_54: -1819733605817351492
+      northeast_55: 3257167622728722340
+      northeast_56: 3549037165534171086
+      northeast_6: -1734969102458267126
+      northeast_7: -7649646038937834206
+      northeast_8: 894591967008979971
+      northeast_9: -8671563109765823946
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

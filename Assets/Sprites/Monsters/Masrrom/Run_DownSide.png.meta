@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 24635ae6568213849b3a875faed682be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 43021688978823206
+    second: 97-iso_run_southwest-v1_0
+  - first:
+      213: -54447815751684047
+    second: 97-iso_run_southwest-v1_1
+  - first:
+      213: 7733610161471509994
+    second: 97-iso_run_southwest-v1_2
+  - first:
+      213: 607505929807909410
+    second: 97-iso_run_southwest-v1_3
+  - first:
+      213: -5740343336168286689
+    second: 97-iso_run_southwest-v1_4
+  - first:
+      213: -8641324533874450878
+    second: 97-iso_run_southwest-v1_5
+  - first:
+      213: -3340305388867724035
+    second: 97-iso_run_southwest-v1_6
+  - first:
+      213: 3651084913530747925
+    second: 97-iso_run_southwest-v1_7
+  - first:
+      213: -4023046830706173683
+    second: 97-iso_run_southwest-v1_8
+  - first:
+      213: -4374629351660996329
+    second: 97-iso_run_southwest-v1_9
+  - first:
+      213: -4109936492015469971
+    second: 97-iso_run_southwest-v1_10
+  - first:
+      213: 5863620990438040332
+    second: 97-iso_run_southwest-v1_11
+  - first:
+      213: 7122886181389731169
+    second: 97-iso_run_southwest-v1_12
+  - first:
+      213: -8762740133130822136
+    second: 97-iso_run_southwest-v1_13
+  - first:
+      213: 4073335973475025197
+    second: 97-iso_run_southwest-v1_14
+  - first:
+      213: -453842831341947571
+    second: 97-iso_run_southwest-v1_15
+  - first:
+      213: 1322220810749615616
+    second: 97-iso_run_southwest-v1_16
+  - first:
+      213: -1727496691011423862
+    second: 97-iso_run_southwest-v1_17
+  - first:
+      213: -2252336957081476346
+    second: 97-iso_run_southwest-v1_18
+  - first:
+      213: -6429159110612438822
+    second: 97-iso_run_southwest-v1_19
+  - first:
+      213: 3266126654864072531
+    second: 97-iso_run_southwest-v1_20
+  - first:
+      213: -3986585637538242701
+    second: 97-iso_run_southwest-v1_21
+  - first:
+      213: -6133252951361781063
+    second: 97-iso_run_southwest-v1_22
+  - first:
+      213: -6243616387716565943
+    second: 97-iso_run_southwest-v1_23
+  - first:
+      213: -5590805023041439740
+    second: 97-iso_run_southwest-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1060
+        width: 172
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62858398ff7d89000800000000000000
+      internalID: 43021688978823206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1061
+        width: 171
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130335300009e3ff0800000000000000
+      internalID: -54447815751684047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_2
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1066
+        width: 168
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae55cd9a77d435b60800000000000000
+      internalID: 7733610161471509994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_3
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1069
+        width: 164
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222d429ac6b4e6800800000000000000
+      internalID: 607505929807909410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1071
+        width: 167
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1698ee36243650b0800000000000000
+      internalID: -5740343336168286689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_5
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 809
+        width: 170
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e9b81ce19d31880800000000000000
+      internalID: -8641324533874450878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_6
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 807
+        width: 172
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc573f42f9d4a1d0800000000000000
+      internalID: -3340305388867724035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_7
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 810
+        width: 169
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cb9c372624ba230800000000000000
+      internalID: 3651084913530747925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_8
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 814
+        width: 163
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d095ff4f8344b28c0800000000000000
+      internalID: -4023046830706173683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 809
+        width: 167
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719bf3e48c13a43c0800000000000000
+      internalID: -4374629351660996329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_10
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 552
+        width: 169
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ab000398296f6c0800000000000000
+      internalID: -4109936492015469971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_11
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 550
+        width: 170
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0365985934cf5150800000000000000
+      internalID: 5863620990438040332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_12
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 555
+        width: 166
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16506494e3399d260800000000000000
+      internalID: 7122886181389731169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_13
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 557
+        width: 164
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e9da1a64e746680800000000000000
+      internalID: -8762740133130822136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 558
+        width: 167
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d218cc58c75678830800000000000000
+      internalID: 4073335973475025197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_15
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 297
+        width: 172
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4571067950a3b9f0800000000000000
+      internalID: -453842831341947571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_16
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 295
+        width: 172
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e1c5b62d8795210800000000000000
+      internalID: 1322220810749615616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_17
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 296
+        width: 168
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81f99589e2b608e0800000000000000
+      internalID: -1727496691011423862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_18
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 300
+        width: 165
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603acae88771eb0e0800000000000000
+      internalID: -2252336957081476346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 297
+        width: 168
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0ba7f1ad907c6a0800000000000000
+      internalID: -6429159110612438822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_20
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 38
+        width: 171
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f9b9e43ec935d20800000000000000
+      internalID: 3266126654864072531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_21
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 41
+        width: 169
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fdbd70c7dcca8c0800000000000000
+      internalID: -3986585637538242701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_22
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 45
+        width: 165
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b20774afee42eaa0800000000000000
+      internalID: -6133252951361781063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_23
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 49
+        width: 164
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944b858b9f73a59a0800000000000000
+      internalID: -6243616387716565943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 97-iso_run_southwest-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 40
+        width: 170
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4083521f3787962b0800000000000000
+      internalID: -5590805023041439740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      97-iso_run_southwest-v1_0: 43021688978823206
+      97-iso_run_southwest-v1_1: -54447815751684047
+      97-iso_run_southwest-v1_10: -4109936492015469971
+      97-iso_run_southwest-v1_11: 5863620990438040332
+      97-iso_run_southwest-v1_12: 7122886181389731169
+      97-iso_run_southwest-v1_13: -8762740133130822136
+      97-iso_run_southwest-v1_14: 4073335973475025197
+      97-iso_run_southwest-v1_15: -453842831341947571
+      97-iso_run_southwest-v1_16: 1322220810749615616
+      97-iso_run_southwest-v1_17: -1727496691011423862
+      97-iso_run_southwest-v1_18: -2252336957081476346
+      97-iso_run_southwest-v1_19: -6429159110612438822
+      97-iso_run_southwest-v1_2: 7733610161471509994
+      97-iso_run_southwest-v1_20: 3266126654864072531
+      97-iso_run_southwest-v1_21: -3986585637538242701
+      97-iso_run_southwest-v1_22: -6133252951361781063
+      97-iso_run_southwest-v1_23: -6243616387716565943
+      97-iso_run_southwest-v1_24: -5590805023041439740
+      97-iso_run_southwest-v1_3: 607505929807909410
+      97-iso_run_southwest-v1_4: -5740343336168286689
+      97-iso_run_southwest-v1_5: -8641324533874450878
+      97-iso_run_southwest-v1_6: -3340305388867724035
+      97-iso_run_southwest-v1_7: 3651084913530747925
+      97-iso_run_southwest-v1_8: -4023046830706173683
+      97-iso_run_southwest-v1_9: -4374629351660996329
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

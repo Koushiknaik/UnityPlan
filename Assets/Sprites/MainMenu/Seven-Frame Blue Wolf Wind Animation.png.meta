@@ -1,0 +1,579 @@
+fileFormatVersion: 2
+guid: 4237521f17416424481478b91d7c9665
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3164603123598269965
+    second: Seven-Frame Blue Wolf Wind Animation_0
+  - first:
+      213: 6775425823983293620
+    second: Seven-Frame Blue Wolf Wind Animation_1
+  - first:
+      213: -7787067259219182
+    second: Seven-Frame Blue Wolf Wind Animation_2
+  - first:
+      213: -1616882772257727090
+    second: Seven-Frame Blue Wolf Wind Animation_3
+  - first:
+      213: -7355963403122703684
+    second: Seven-Frame Blue Wolf Wind Animation_4
+  - first:
+      213: -7292846389611576372
+    second: Seven-Frame Blue Wolf Wind Animation_5
+  - first:
+      213: 8640925221937557556
+    second: Seven-Frame Blue Wolf Wind Animation_6
+  - first:
+      213: 1021378850579318563
+    second: Seven-Frame Blue Wolf Wind Animation_7
+  - first:
+      213: -6642290953359989619
+    second: Seven-Frame Blue Wolf Wind Animation_8
+  - first:
+      213: 4150987118892010982
+    second: Seven-Frame Blue Wolf Wind Animation_9
+  - first:
+      213: 7243459724084343657
+    second: Seven-Frame Blue Wolf Wind Animation_10
+  - first:
+      213: 4610199332328716675
+    second: Seven-Frame Blue Wolf Wind Animation_11
+  - first:
+      213: -225448063810076588
+    second: Seven-Frame Blue Wolf Wind Animation_12
+  - first:
+      213: -5488444246920077039
+    second: Seven-Frame Blue Wolf Wind Animation_13
+  - first:
+      213: -3791983784204017612
+    second: Seven-Frame Blue Wolf Wind Animation_14
+  - first:
+      213: 4333372838353803385
+    second: Seven-Frame Blue Wolf Wind Animation_15
+  - first:
+      213: 570834249307974381
+    second: Seven-Frame Blue Wolf Wind Animation_16
+  - first:
+      213: -1073496138823044152
+    second: Seven-Frame Blue Wolf Wind Animation_17
+  - first:
+      213: 7639759245717601032
+    second: Seven-Frame Blue Wolf Wind Animation_18
+  - first:
+      213: 9206296358666082399
+    second: Seven-Frame Blue Wolf Wind Animation_19
+  - first:
+      213: 6761047057873914701
+    second: Seven-Frame Blue Wolf Wind Animation_20
+  - first:
+      213: 5102742749984716848
+    second: Seven-Frame Blue Wolf Wind Animation_21
+  - first:
+      213: -8423033917935751621
+    second: Seven-Frame Blue Wolf Wind Animation_22
+  - first:
+      213: -2830830273545378327
+    second: Seven-Frame Blue Wolf Wind Animation_23
+  - first:
+      213: 2667127633246767323
+    second: Seven-Frame Blue Wolf Wind Animation_24
+  - first:
+      213: -9067943357323480529
+    second: Seven-Frame Blue Wolf Wind Animation_25
+  - first:
+      213: 38046953546943684
+    second: Seven-Frame Blue Wolf Wind Animation_26
+  - first:
+      213: 5770786820083328102
+    second: Seven-Frame Blue Wolf Wind Animation_27
+  - first:
+      213: -7505225835891538570
+    second: Seven-Frame Blue Wolf Wind Animation_28
+  - first:
+      213: 4878238536885444929
+    second: Seven-Frame Blue Wolf Wind Animation_29
+  - first:
+      213: 3911115247677240722
+    second: Seven-Frame Blue Wolf Wind Animation_30
+  - first:
+      213: -5921753229118280501
+    second: Seven-Frame Blue Wolf Wind Animation_31
+  - first:
+      213: 1934961192924784907
+    second: Seven-Frame Blue Wolf Wind Animation_32
+  - first:
+      213: -3243231408089376977
+    second: Seven-Frame Blue Wolf Wind Animation_33
+  - first:
+      213: 1217433494022827349
+    second: Seven-Frame Blue Wolf Wind Animation_34
+  - first:
+      213: -3345957065775652370
+    second: Seven-Frame Blue Wolf Wind Animation_35
+  - first:
+      213: -1917494236158036425
+    second: Seven-Frame Blue Wolf Wind Animation_36
+  - first:
+      213: 3668668314904632731
+    second: Seven-Frame Blue Wolf Wind Animation_37
+  - first:
+      213: 4811800426776964351
+    second: Seven-Frame Blue Wolf Wind Animation_38
+  - first:
+      213: -6498174769148511895
+    second: Seven-Frame Blue Wolf Wind Animation_39
+  - first:
+      213: 561978179119153121
+    second: Seven-Frame Blue Wolf Wind Animation_40
+  - first:
+      213: -7327877577059864887
+    second: Seven-Frame Blue Wolf Wind Animation_41
+  - first:
+      213: -8367958546323927936
+    second: Seven-Frame Blue Wolf Wind Animation_42
+  - first:
+      213: -719549303261613477
+    second: Seven-Frame Blue Wolf Wind Animation_43
+  - first:
+      213: -7823547947171837972
+    second: Seven-Frame Blue Wolf Wind Animation_44
+  - first:
+      213: -4200327295959020152
+    second: Seven-Frame Blue Wolf Wind Animation_45
+  - first:
+      213: 1435062009783602110
+    second: Seven-Frame Blue Wolf Wind Animation_46
+  - first:
+      213: 5793249092372706371
+    second: Seven-Frame Blue Wolf Wind Animation_47
+  - first:
+      213: 8586626335075499363
+    second: Seven-Frame Blue Wolf Wind Animation_48
+  - first:
+      213: 8738529505664565934
+    second: Seven-Frame Blue Wolf Wind Animation_49
+  - first:
+      213: 1203974241818929467
+    second: Seven-Frame Blue Wolf Wind Animation_50
+  - first:
+      213: 4612632149626776430
+    second: Seven-Frame Blue Wolf Wind Animation_51
+  - first:
+      213: -1804175492639758497
+    second: Seven-Frame Blue Wolf Wind Animation_52
+  - first:
+      213: 5805292120447452857
+    second: Seven-Frame Blue Wolf Wind Animation_53
+  - first:
+      213: 875744132292523294
+    second: Seven-Frame Blue Wolf Wind Animation_54
+  - first:
+      213: 2530048665734309749
+    second: Seven-Frame Blue Wolf Wind Animation_55
+  - first:
+      213: 5648912350752852843
+    second: Seven-Frame Blue Wolf Wind Animation_56
+  - first:
+      213: 5129365090121172257
+    second: Seven-Frame Blue Wolf Wind Animation_57
+  - first:
+      213: -1971479506757884485
+    second: Seven-Frame Blue Wolf Wind Animation_58
+  - first:
+      213: 875604601539581106
+    second: Seven-Frame Blue Wolf Wind Animation_59
+  - first:
+      213: -7023609567054367818
+    second: Seven-Frame Blue Wolf Wind Animation_60
+  - first:
+      213: -5476868151427105196
+    second: Seven-Frame Blue Wolf Wind Animation_61
+  - first:
+      213: 3250606021103811925
+    second: Seven-Frame Blue Wolf Wind Animation_62
+  - first:
+      213: 1926969892510616418
+    second: Seven-Frame Blue Wolf Wind Animation_63
+  - first:
+      213: 3122811823350374533
+    second: Seven-Frame Blue Wolf Wind Animation_64
+  - first:
+      213: -891742808759609240
+    second: Seven-Frame Blue Wolf Wind Animation_65
+  - first:
+      213: 5234868242687125564
+    second: Seven-Frame Blue Wolf Wind Animation_66
+  - first:
+      213: -8267882781227875281
+    second: Seven-Frame Blue Wolf Wind Animation_67
+  - first:
+      213: 909647973253554532
+    second: Seven-Frame Blue Wolf Wind Animation_68
+  - first:
+      213: 6721520064017438422
+    second: Seven-Frame Blue Wolf Wind Animation_69
+  - first:
+      213: 2911012007959285418
+    second: Seven-Frame Blue Wolf Wind Animation_70
+  - first:
+      213: 6829509272508910336
+    second: Seven-Frame Blue Wolf Wind Animation_71
+  - first:
+      213: 4889509978529606776
+    second: Seven-Frame Blue Wolf Wind Animation_72
+  - first:
+      213: -5814091711865065258
+    second: Seven-Frame Blue Wolf Wind Animation_73
+  - first:
+      213: 1302082996467144976
+    second: Seven-Frame Blue Wolf Wind Animation_74
+  - first:
+      213: 7522303986979161662
+    second: Seven-Frame Blue Wolf Wind Animation_75
+  - first:
+      213: -5508708897456850488
+    second: Seven-Frame Blue Wolf Wind Animation_76
+  - first:
+      213: -9041215320768278683
+    second: Seven-Frame Blue Wolf Wind Animation_77
+  - first:
+      213: 5081830703648556292
+    second: Seven-Frame Blue Wolf Wind Animation_78
+  - first:
+      213: -6150179887802090546
+    second: Seven-Frame Blue Wolf Wind Animation_79
+  - first:
+      213: 7276568278015007625
+    second: Seven-Frame Blue Wolf Wind Animation_80
+  - first:
+      213: -7728841805025927220
+    second: Seven-Frame Blue Wolf Wind Animation_81
+  - first:
+      213: -3976388272605031000
+    second: Seven-Frame Blue Wolf Wind Animation_82
+  - first:
+      213: -4935624987157213362
+    second: Seven-Frame Blue Wolf Wind Animation_83
+  - first:
+      213: 4120271294224599859
+    second: Seven-Frame Blue Wolf Wind Animation_84
+  - first:
+      213: -4872016055159042646
+    second: Seven-Frame Blue Wolf Wind Animation_85
+  - first:
+      213: 8281532382472068347
+    second: Seven-Frame Blue Wolf Wind Animation_86
+  - first:
+      213: -7435468427686439583
+    second: Seven-Frame Blue Wolf Wind Animation_87
+  - first:
+      213: -1087550211872956797
+    second: Seven-Frame Blue Wolf Wind Animation_88
+  - first:
+      213: -8211830870392501710
+    second: Seven-Frame Blue Wolf Wind Animation_89
+  - first:
+      213: -7296823330835461706
+    second: Seven-Frame Blue Wolf Wind Animation_90
+  - first:
+      213: 6845253479239057292
+    second: Seven-Frame Blue Wolf Wind Animation_91
+  - first:
+      213: -1440222375075561017
+    second: Seven-Frame Blue Wolf Wind Animation_92
+  - first:
+      213: -8193508797524297632
+    second: Seven-Frame Blue Wolf Wind Animation_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Seven-Frame Blue Wolf Wind Animation_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 683
+        width: 512
+        height: 341
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cdc15981800e594db1177d9fa85ceb9
+      internalID: -3164603123598269965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seven-Frame Blue Wolf Wind Animation_1
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 683
+        width: 513
+        height: 341
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba4d218f0e1e4346a667fd299795092
+      internalID: 6775425823983293620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seven-Frame Blue Wolf Wind Animation_2
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 683
+        width: 487
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5974430f69405fd47b532f324521098f
+      internalID: -7787067259219182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seven-Frame Blue Wolf Wind Animation_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 512
+        height: 341
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a62e4a84768e294fb8fc4a6c761dcda
+      internalID: -1616882772257727090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seven-Frame Blue Wolf Wind Animation_4
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 342
+        width: 513
+        height: 341
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2ab44f01c5151843a44938d92baf0a1
+      internalID: -7355963403122703684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seven-Frame Blue Wolf Wind Animation_5
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 342
+        width: 487
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f23b3742b0dfa4485fbe9ec6bc5b10
+      internalID: -7292846389611576372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seven-Frame Blue Wolf Wind Animation_6
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 0
+        width: 513
+        height: 341
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5205d5ce31934a844a77c78821797d62
+      internalID: 8640925221937557556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e383bb519f27d824a92a4c791b618d6c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":341.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Seven-Frame Blue Wolf Wind Animation_0: -3164603123598269965
+      Seven-Frame Blue Wolf Wind Animation_1: 6775425823983293620
+      Seven-Frame Blue Wolf Wind Animation_2: -7787067259219182
+      Seven-Frame Blue Wolf Wind Animation_3: -1616882772257727090
+      Seven-Frame Blue Wolf Wind Animation_4: -7355963403122703684
+      Seven-Frame Blue Wolf Wind Animation_5: -7292846389611576372
+      Seven-Frame Blue Wolf Wind Animation_6: 8640925221937557556
+      Seven-Frame Blue Wolf Wind Animation_7: 1021378850579318563
+      Seven-Frame Blue Wolf Wind Animation_8: -6642290953359989619
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

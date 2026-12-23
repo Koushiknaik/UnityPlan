@@ -1,0 +1,770 @@
+fileFormatVersion: 2
+guid: 82a89e702621c9e408f6fa16e9b28168
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6280762361069545393
+    second: LevelUp_VFX_Soft_Edges_256_0
+  - first:
+      213: 6160658001986469101
+    second: LevelUp_VFX_Soft_Edges_256_1
+  - first:
+      213: 3296009849991186414
+    second: LevelUp_VFX_Soft_Edges_256_2
+  - first:
+      213: -6431392376386057434
+    second: LevelUp_VFX_Soft_Edges_256_3
+  - first:
+      213: -1339456826512460478
+    second: LevelUp_VFX_Soft_Edges_256_4
+  - first:
+      213: 3971700007307874592
+    second: LevelUp_VFX_Soft_Edges_256_5
+  - first:
+      213: -3552446002414041185
+    second: LevelUp_VFX_Soft_Edges_256_6
+  - first:
+      213: -2204383276809624987
+    second: LevelUp_VFX_Soft_Edges_256_7
+  - first:
+      213: 149981079735915917
+    second: LevelUp_VFX_Soft_Edges_256_8
+  - first:
+      213: -1647329636534407462
+    second: LevelUp_VFX_Soft_Edges_256_9
+  - first:
+      213: -5837762181244232290
+    second: LevelUp_VFX_Soft_Edges_256_10
+  - first:
+      213: -7566466843839660834
+    second: LevelUp_VFX_Soft_Edges_256_11
+  - first:
+      213: -5287241601497417511
+    second: LevelUp_VFX_Soft_Edges_256_12
+  - first:
+      213: 2157232096558238948
+    second: LevelUp_VFX_Soft_Edges_256_13
+  - first:
+      213: 392847218513420968
+    second: LevelUp_VFX_Soft_Edges_256_14
+  - first:
+      213: -3187391459277738378
+    second: LevelUp_VFX_Soft_Edges_256_15
+  - first:
+      213: -150391871978390939
+    second: LevelUp_VFX_Soft_Edges_256_16
+  - first:
+      213: -1352106044164567061
+    second: LevelUp_VFX_Soft_Edges_256_17
+  - first:
+      213: 2938502196953037062
+    second: LevelUp_VFX_Soft_Edges_256_18
+  - first:
+      213: -6574941849943816177
+    second: LevelUp_VFX_Soft_Edges_256_19
+  - first:
+      213: -3335362591681778534
+    second: LevelUp_VFX_Soft_Edges_256_20
+  - first:
+      213: -8883298594677941409
+    second: LevelUp_VFX_Soft_Edges_256_21
+  - first:
+      213: 1778047543408176923
+    second: LevelUp_VFX_Soft_Edges_256_22
+  - first:
+      213: -265612540709155955
+    second: LevelUp_VFX_Soft_Edges_256_23
+  - first:
+      213: 3380181151494653933
+    second: LevelUp_VFX_Soft_Edges_256_24
+  - first:
+      213: -8039019145888046124
+    second: LevelUp_VFX_Soft_Edges_256_25
+  - first:
+      213: -418196140574597709
+    second: LevelUp_VFX_Soft_Edges_256_26
+  - first:
+      213: -2885682552721244405
+    second: LevelUp_VFX_Soft_Edges_256_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7a13a2710c92750800000000000000
+      internalID: 6280762361069545393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec321fefcd0f7550800000000000000
+      internalID: 6160658001986469101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7c9ecde77cdbd20800000000000000
+      internalID: 3296009849991186414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b8a5a65ba1fb6a0800000000000000
+      internalID: -6431392376386057434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245b0cfec1b496de0800000000000000
+      internalID: -1339456826512460478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021900a1d105e1730800000000000000
+      internalID: 3971700007307874592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97ca56be2d23bec0800000000000000
+      internalID: -3552446002414041185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56263fcc6157861e0800000000000000
+      internalID: -2204383276809624987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8550b45ff6d41200800000000000000
+      internalID: 149981079735915917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adea46a6c628329e0800000000000000
+      internalID: -1647329636534407462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d5ab7d93a1cfea0800000000000000
+      internalID: -5837762181244232290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_11
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc7a209e728ef690800000000000000
+      internalID: -7566466843839660834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d83415c6c1ff96b0800000000000000
+      internalID: -5287241601497417511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eccc6d892700fd10800000000000000
+      internalID: 2157232096558238948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a22e7eb67ca37500800000000000000
+      internalID: 392847218513420968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ee2a5fa5c14c3d0800000000000000
+      internalID: -3187391459277738378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_16
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a3f95a363b9edf0800000000000000
+      internalID: -150391871978390939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_17
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef89e277ba5c3de0800000000000000
+      internalID: -1352106044164567061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6093715ed28a7c820800000000000000
+      internalID: 2938502196953037062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08cf37193d11c4a0800000000000000
+      internalID: -6574941849943816177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c6ea5f46966b1d0800000000000000
+      internalID: -3335362591681778534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_21
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b9e7e6efe28b480800000000000000
+      internalID: -8883298594677941409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_22
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fa99af1d4eca810800000000000000
+      internalID: 1778047543408176923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_VFX_Soft_Edges_256_23
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b442f2dca505cf0800000000000000
+      internalID: -265612540709155955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8ed357d1d005bd343a596b3206467ba7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LevelUp_VFX_Soft_Edges_256_0: 6280762361069545393
+      LevelUp_VFX_Soft_Edges_256_1: 6160658001986469101
+      LevelUp_VFX_Soft_Edges_256_10: -5837762181244232290
+      LevelUp_VFX_Soft_Edges_256_11: -7566466843839660834
+      LevelUp_VFX_Soft_Edges_256_12: -5287241601497417511
+      LevelUp_VFX_Soft_Edges_256_13: 2157232096558238948
+      LevelUp_VFX_Soft_Edges_256_14: 392847218513420968
+      LevelUp_VFX_Soft_Edges_256_15: -3187391459277738378
+      LevelUp_VFX_Soft_Edges_256_16: -150391871978390939
+      LevelUp_VFX_Soft_Edges_256_17: -1352106044164567061
+      LevelUp_VFX_Soft_Edges_256_18: 2938502196953037062
+      LevelUp_VFX_Soft_Edges_256_19: -6574941849943816177
+      LevelUp_VFX_Soft_Edges_256_2: 3296009849991186414
+      LevelUp_VFX_Soft_Edges_256_20: -3335362591681778534
+      LevelUp_VFX_Soft_Edges_256_21: -8883298594677941409
+      LevelUp_VFX_Soft_Edges_256_22: 1778047543408176923
+      LevelUp_VFX_Soft_Edges_256_23: -265612540709155955
+      LevelUp_VFX_Soft_Edges_256_3: -6431392376386057434
+      LevelUp_VFX_Soft_Edges_256_4: -1339456826512460478
+      LevelUp_VFX_Soft_Edges_256_5: 3971700007307874592
+      LevelUp_VFX_Soft_Edges_256_6: -3552446002414041185
+      LevelUp_VFX_Soft_Edges_256_7: -2204383276809624987
+      LevelUp_VFX_Soft_Edges_256_8: 149981079735915917
+      LevelUp_VFX_Soft_Edges_256_9: -1647329636534407462
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

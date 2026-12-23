@@ -1,0 +1,454 @@
+fileFormatVersion: 2
+guid: d1de0d6b709dcc940aac6e1db4dd8129
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3105461968314732294
+    second: Transparent Hollow Gold Progress Panel_0
+  - first:
+      213: 7820886683833938381
+    second: Transparent Hollow Gold Progress Panel_1
+  - first:
+      213: -7402775089324446136
+    second: Transparent Hollow Gold Progress Panel_2
+  - first:
+      213: -52518498124737516
+    second: Transparent Hollow Gold Progress Panel_3
+  - first:
+      213: 8575780504992907456
+    second: Transparent Hollow Gold Progress Panel_4
+  - first:
+      213: 4981656269572526889
+    second: Transparent Hollow Gold Progress Panel_5
+  - first:
+      213: -8554448665801158348
+    second: Transparent Hollow Gold Progress Panel_6
+  - first:
+      213: -1784269041642624389
+    second: Transparent Hollow Gold Progress Panel_7
+  - first:
+      213: -7476806414877279631
+    second: Transparent Hollow Gold Progress Panel_8
+  - first:
+      213: 1450101516440988607
+    second: Transparent Hollow Gold Progress Panel_9
+  - first:
+      213: -1423760473986473824
+    second: Transparent Hollow Gold Progress Panel_10
+  - first:
+      213: -477007959669456901
+    second: Transparent Hollow Gold Progress Panel_11
+  - first:
+      213: 1926048127110131761
+    second: Transparent Hollow Gold Progress Panel_12
+  - first:
+      213: -1980052398367173698
+    second: Transparent Hollow Gold Progress Panel_13
+  - first:
+      213: -8382644920480945835
+    second: Transparent Hollow Gold Progress Panel_14
+  - first:
+      213: -552514841496747809
+    second: Transparent Hollow Gold Progress Panel_15
+  - first:
+      213: -4636669072726708503
+    second: Transparent Hollow Gold Progress Panel_16
+  - first:
+      213: 3882448787347431668
+    second: Transparent Hollow Gold Progress Panel_17
+  - first:
+      213: 3365367861186394696
+    second: Transparent Hollow Gold Progress Panel_18
+  - first:
+      213: 5064160741606176864
+    second: Transparent Hollow Gold Progress Panel_19
+  - first:
+      213: 1157920103058660015
+    second: Transparent Hollow Gold Progress Panel_20
+  - first:
+      213: -4073521563780078950
+    second: Transparent Hollow Gold Progress Panel_21
+  - first:
+      213: -6754081522676746631
+    second: Transparent Hollow Gold Progress Panel_22
+  - first:
+      213: -794259540719953232
+    second: Transparent Hollow Gold Progress Panel_23
+  - first:
+      213: 5168530076364697391
+    second: Transparent Hollow Gold Progress Panel_24
+  - first:
+      213: 4205446257639986697
+    second: Transparent Hollow Gold Progress Panel_25
+  - first:
+      213: 8637527023497080631
+    second: Transparent Hollow Gold Progress Panel_26
+  - first:
+      213: -8698549943327039030
+    second: Transparent Hollow Gold Progress Panel_27
+  - first:
+      213: 1177441078051696975
+    second: Transparent Hollow Gold Progress Panel_28
+  - first:
+      213: 6028229529839886705
+    second: Transparent Hollow Gold Progress Panel_29
+  - first:
+      213: 3591545155243182216
+    second: Transparent Hollow Gold Progress Panel_30
+  - first:
+      213: -1565206258660302972
+    second: Transparent Hollow Gold Progress Panel_31
+  - first:
+      213: -5025638509113130090
+    second: Transparent Hollow Gold Progress Panel_32
+  - first:
+      213: 1657395216182961589
+    second: Transparent Hollow Gold Progress Panel_33
+  - first:
+      213: -5751806546114597545
+    second: Transparent Hollow Gold Progress Panel_34
+  - first:
+      213: -1962131792517959793
+    second: Transparent Hollow Gold Progress Panel_35
+  - first:
+      213: 1706671464681433282
+    second: Transparent Hollow Gold Progress Panel_36
+  - first:
+      213: 2443510199960622245
+    second: Transparent Hollow Gold Progress Panel_37
+  - first:
+      213: 4977272754387100947
+    second: Transparent Hollow Gold Progress Panel_38
+  - first:
+      213: -3239848128467025857
+    second: Transparent Hollow Gold Progress Panel_39
+  - first:
+      213: -1791574596723351621
+    second: Transparent Hollow Gold Progress Panel_40
+  - first:
+      213: -2510408234065830674
+    second: Transparent Hollow Gold Progress Panel_41
+  - first:
+      213: 5549338700182649864
+    second: Transparent Hollow Gold Progress Panel_42
+  - first:
+      213: -2703133516751111223
+    second: Transparent Hollow Gold Progress Panel_43
+  - first:
+      213: -5821738425016034033
+    second: Transparent Hollow Gold Progress Panel_44
+  - first:
+      213: 6162055359508124315
+    second: Transparent Hollow Gold Progress Panel_45
+  - first:
+      213: 8422235647895436812
+    second: Transparent Hollow Gold Progress Panel_46
+  - first:
+      213: -3286228346760618259
+    second: Transparent Hollow Gold Progress Panel_47
+  - first:
+      213: 9000675454714281335
+    second: Transparent Hollow Gold Progress Panel_48
+  - first:
+      213: -791251277193071310
+    second: Transparent Hollow Gold Progress Panel_49
+  - first:
+      213: -3959739985280987171
+    second: Transparent Hollow Gold Progress Panel_50
+  - first:
+      213: -1588197629011611525
+    second: Transparent Hollow Gold Progress Panel_51
+  - first:
+      213: 2332731973032808576
+    second: Transparent Hollow Gold Progress Panel_52
+  - first:
+      213: 3656220321908447301
+    second: Transparent Hollow Gold Progress Panel_53
+  - first:
+      213: -5986345905984164793
+    second: Transparent Hollow Gold Progress Panel_54
+  - first:
+      213: 657715041849662395
+    second: Transparent Hollow Gold Progress Panel_55
+  - first:
+      213: 4533132352041006415
+    second: Transparent Hollow Gold Progress Panel_56
+  - first:
+      213: -2239152834729241376
+    second: Transparent Hollow Gold Progress Panel_57
+  - first:
+      213: -578152156190857662
+    second: Transparent Hollow Gold Progress Panel_58
+  - first:
+      213: -6172839621376255194
+    second: Transparent Hollow Gold Progress Panel_59
+  - first:
+      213: 210224153764024514
+    second: Transparent Hollow Gold Progress Panel_60
+  - first:
+      213: -5837622724915654886
+    second: Transparent Hollow Gold Progress Panel_61
+  - first:
+      213: 1183106348609779968
+    second: Transparent Hollow Gold Progress Panel_62
+  - first:
+      213: 2280572486296936018
+    second: Transparent Hollow Gold Progress Panel_63
+  - first:
+      213: -147985253081204164
+    second: Transparent Hollow Gold Progress Panel_64
+  - first:
+      213: -6761128048761158197
+    second: Transparent Hollow Gold Progress Panel_65
+  - first:
+      213: 4756134169330751432
+    second: Transparent Hollow Gold Progress Panel_66
+  - first:
+      213: -1567667789010705958
+    second: Transparent Hollow Gold Progress Panel_67
+  - first:
+      213: -3548398941344794835
+    second: Transparent Hollow Gold Progress Panel_68
+  - first:
+      213: -730471210488526607
+    second: Transparent Hollow Gold Progress Panel_69
+  - first:
+      213: -2867388453041101325
+    second: Transparent Hollow Gold Progress Panel_70
+  - first:
+      213: -546746017149609332
+    second: Transparent Hollow Gold Progress Panel_71
+  - first:
+      213: 1218195245269726564
+    second: Transparent Hollow Gold Progress Panel_72
+  - first:
+      213: 856835877934585216
+    second: Transparent Hollow Gold Progress Panel_73
+  - first:
+      213: -7337173069557100399
+    second: Transparent Hollow Gold Progress Panel_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Transparent Hollow Gold Progress Panel_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 187
+        width: 2138
+        height: 382
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 448, y: 0, z: 447, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f82ece431d81b20800000000000000
+      internalID: 3105461968314732294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 295b107e3c33e254aaabc9a8f44ba561
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Transparent Hollow Gold Progress Panel_0: 3105461968314732294
+      Transparent Hollow Gold Progress Panel_1: 7820886683833938381
+      Transparent Hollow Gold Progress Panel_10: -1423760473986473824
+      Transparent Hollow Gold Progress Panel_11: -477007959669456901
+      Transparent Hollow Gold Progress Panel_12: 1926048127110131761
+      Transparent Hollow Gold Progress Panel_13: -1980052398367173698
+      Transparent Hollow Gold Progress Panel_14: -8382644920480945835
+      Transparent Hollow Gold Progress Panel_15: -552514841496747809
+      Transparent Hollow Gold Progress Panel_16: -4636669072726708503
+      Transparent Hollow Gold Progress Panel_17: 3882448787347431668
+      Transparent Hollow Gold Progress Panel_18: 3365367861186394696
+      Transparent Hollow Gold Progress Panel_19: 5064160741606176864
+      Transparent Hollow Gold Progress Panel_2: -7402775089324446136
+      Transparent Hollow Gold Progress Panel_20: 1157920103058660015
+      Transparent Hollow Gold Progress Panel_21: -4073521563780078950
+      Transparent Hollow Gold Progress Panel_22: -6754081522676746631
+      Transparent Hollow Gold Progress Panel_23: -794259540719953232
+      Transparent Hollow Gold Progress Panel_24: 5168530076364697391
+      Transparent Hollow Gold Progress Panel_25: 4205446257639986697
+      Transparent Hollow Gold Progress Panel_26: 8637527023497080631
+      Transparent Hollow Gold Progress Panel_27: -8698549943327039030
+      Transparent Hollow Gold Progress Panel_28: 1177441078051696975
+      Transparent Hollow Gold Progress Panel_29: 6028229529839886705
+      Transparent Hollow Gold Progress Panel_3: -52518498124737516
+      Transparent Hollow Gold Progress Panel_30: 3591545155243182216
+      Transparent Hollow Gold Progress Panel_31: -1565206258660302972
+      Transparent Hollow Gold Progress Panel_32: -5025638509113130090
+      Transparent Hollow Gold Progress Panel_33: 1657395216182961589
+      Transparent Hollow Gold Progress Panel_34: -5751806546114597545
+      Transparent Hollow Gold Progress Panel_35: -1962131792517959793
+      Transparent Hollow Gold Progress Panel_36: 1706671464681433282
+      Transparent Hollow Gold Progress Panel_37: 2443510199960622245
+      Transparent Hollow Gold Progress Panel_38: 4977272754387100947
+      Transparent Hollow Gold Progress Panel_39: -3239848128467025857
+      Transparent Hollow Gold Progress Panel_4: 8575780504992907456
+      Transparent Hollow Gold Progress Panel_40: -1791574596723351621
+      Transparent Hollow Gold Progress Panel_41: -2510408234065830674
+      Transparent Hollow Gold Progress Panel_42: 5549338700182649864
+      Transparent Hollow Gold Progress Panel_43: -2703133516751111223
+      Transparent Hollow Gold Progress Panel_44: -5821738425016034033
+      Transparent Hollow Gold Progress Panel_45: 6162055359508124315
+      Transparent Hollow Gold Progress Panel_46: 8422235647895436812
+      Transparent Hollow Gold Progress Panel_47: -3286228346760618259
+      Transparent Hollow Gold Progress Panel_48: 9000675454714281335
+      Transparent Hollow Gold Progress Panel_49: -791251277193071310
+      Transparent Hollow Gold Progress Panel_5: 4981656269572526889
+      Transparent Hollow Gold Progress Panel_50: -3959739985280987171
+      Transparent Hollow Gold Progress Panel_51: -1588197629011611525
+      Transparent Hollow Gold Progress Panel_52: 2332731973032808576
+      Transparent Hollow Gold Progress Panel_53: 3656220321908447301
+      Transparent Hollow Gold Progress Panel_54: -5986345905984164793
+      Transparent Hollow Gold Progress Panel_55: 657715041849662395
+      Transparent Hollow Gold Progress Panel_56: 4533132352041006415
+      Transparent Hollow Gold Progress Panel_57: -2239152834729241376
+      Transparent Hollow Gold Progress Panel_58: -578152156190857662
+      Transparent Hollow Gold Progress Panel_59: -6172839621376255194
+      Transparent Hollow Gold Progress Panel_6: -8554448665801158348
+      Transparent Hollow Gold Progress Panel_60: 210224153764024514
+      Transparent Hollow Gold Progress Panel_61: -5837622724915654886
+      Transparent Hollow Gold Progress Panel_62: 1183106348609779968
+      Transparent Hollow Gold Progress Panel_63: 2280572486296936018
+      Transparent Hollow Gold Progress Panel_64: -147985253081204164
+      Transparent Hollow Gold Progress Panel_65: -6761128048761158197
+      Transparent Hollow Gold Progress Panel_66: 4756134169330751432
+      Transparent Hollow Gold Progress Panel_67: -1567667789010705958
+      Transparent Hollow Gold Progress Panel_68: -3548398941344794835
+      Transparent Hollow Gold Progress Panel_69: -730471210488526607
+      Transparent Hollow Gold Progress Panel_7: -1784269041642624389
+      Transparent Hollow Gold Progress Panel_70: -2867388453041101325
+      Transparent Hollow Gold Progress Panel_71: -546746017149609332
+      Transparent Hollow Gold Progress Panel_72: 1218195245269726564
+      Transparent Hollow Gold Progress Panel_73: 856835877934585216
+      Transparent Hollow Gold Progress Panel_74: -7337173069557100399
+      Transparent Hollow Gold Progress Panel_8: -7476806414877279631
+      Transparent Hollow Gold Progress Panel_9: 1450101516440988607
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

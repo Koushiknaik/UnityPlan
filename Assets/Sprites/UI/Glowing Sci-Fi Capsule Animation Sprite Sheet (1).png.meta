@@ -1,0 +1,342 @@
+fileFormatVersion: 2
+guid: ea4fc30e30a7a554a8db3a87b25bcf76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8227277065132662981
+    second: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_0
+  - first:
+      213: -4681694168984818159
+    second: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_1
+  - first:
+      213: -5477071574398969039
+    second: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_2
+  - first:
+      213: -3576232258675405383
+    second: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_3
+  - first:
+      213: -5270719933700178234
+    second: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_4
+  - first:
+      213: -1352952389542102693
+    second: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_5
+  - first:
+      213: 48949644554905275
+    second: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_6
+  - first:
+      213: -8337441584134668860
+    second: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 604
+        width: 343
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f9c086917d2dd80800000000000000
+      internalID: -8227277065132662981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_1
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 604
+        width: 343
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e64ae35f7470fb0800000000000000
+      internalID: -4681694168984818159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_2
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 604
+        width: 343
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b5f8efb688df3b0800000000000000
+      internalID: -5477071574398969039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_4
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 604
+        width: 347
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd0c5b55bbae5ec0800000000000000
+      internalID: -3576232258675405383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 122
+        width: 343
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cefa315524aad6b0800000000000000
+      internalID: -5270719933700178234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_6
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 122
+        width: 343
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59b35f48f8593de0800000000000000
+      internalID: -1352952389542102693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_8
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 122
+        width: 343
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6a39f3177eda000800000000000000
+      internalID: 48949644554905275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_7
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 122
+        width: 343
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd351a8d057b4c80800000000000000
+      internalID: -8337441584134668860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 78028a8dc160e2f4eb9cbc676be21058
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":384.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_0: -8227277065132662981
+      Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_1: -4681694168984818159
+      Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_2: -5477071574398969039
+      Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_4: -3576232258675405383
+      Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_5: -5270719933700178234
+      Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_6: -1352952389542102693
+      Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_7: -8337441584134668860
+      Glowing Sci-Fi Capsule Animation Sprite Sheet (1)_8: 48949644554905275
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

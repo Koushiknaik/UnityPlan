@@ -1,0 +1,534 @@
+fileFormatVersion: 2
+guid: 99aad0e01ddad584a93cb749f2ef21c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8587854038415450495
+    second: Golden-Bordered Stone Platform Tile_0
+  - first:
+      213: 275082767004656923
+    second: Golden-Bordered Stone Platform Tile_1
+  - first:
+      213: -7765225809996571884
+    second: Golden-Bordered Stone Platform Tile_2
+  - first:
+      213: -6141538452569383928
+    second: Golden-Bordered Stone Platform Tile_3
+  - first:
+      213: 1470593812681185035
+    second: Golden-Bordered Stone Platform Tile_4
+  - first:
+      213: 3531030590684566871
+    second: Golden-Bordered Stone Platform Tile_5
+  - first:
+      213: 8976419021225485895
+    second: Golden-Bordered Stone Platform Tile_6
+  - first:
+      213: 3403525344180633834
+    second: Golden-Bordered Stone Platform Tile_7
+  - first:
+      213: 794068597496600446
+    second: Golden-Bordered Stone Platform Tile_8
+  - first:
+      213: -3660766362648233781
+    second: Golden-Bordered Stone Platform Tile_9
+  - first:
+      213: -4758906725729389598
+    second: Golden-Bordered Stone Platform Tile_10
+  - first:
+      213: -6920692508432878977
+    second: Golden-Bordered Stone Platform Tile_11
+  - first:
+      213: 6311411647092218185
+    second: Golden-Bordered Stone Platform Tile_12
+  - first:
+      213: -6033301035944884718
+    second: Golden-Bordered Stone Platform Tile_13
+  - first:
+      213: 5403662267112323812
+    second: Golden-Bordered Stone Platform Tile_14
+  - first:
+      213: -609890358102746137
+    second: Golden-Bordered Stone Platform Tile_15
+  - first:
+      213: -6201308917574291616
+    second: Golden-Bordered Stone Platform Tile_16
+  - first:
+      213: 4088833816002431610
+    second: Golden-Bordered Stone Platform Tile_17
+  - first:
+      213: -1769634894633563715
+    second: Golden-Bordered Stone Platform Tile_18
+  - first:
+      213: -1876734927915441585
+    second: Golden-Bordered Stone Platform Tile_19
+  - first:
+      213: 7945829513864512199
+    second: Golden-Bordered Stone Platform Tile_20
+  - first:
+      213: -6590524428082845895
+    second: Golden-Bordered Stone Platform Tile_21
+  - first:
+      213: -4892941312660737616
+    second: Golden-Bordered Stone Platform Tile_22
+  - first:
+      213: -7127622218340056903
+    second: Golden-Bordered Stone Platform Tile_23
+  - first:
+      213: 8317548202035352898
+    second: Golden-Bordered Stone Platform Tile_24
+  - first:
+      213: 2678694929594933052
+    second: Golden-Bordered Stone Platform Tile_25
+  - first:
+      213: 724726273056398324
+    second: Golden-Bordered Stone Platform Tile_26
+  - first:
+      213: -6395900763153425835
+    second: Golden-Bordered Stone Platform Tile_27
+  - first:
+      213: 4812207301250412936
+    second: Golden-Bordered Stone Platform Tile_28
+  - first:
+      213: -4592940060807694477
+    second: Golden-Bordered Stone Platform Tile_29
+  - first:
+      213: 8139332194262952601
+    second: Golden-Bordered Stone Platform Tile_30
+  - first:
+      213: -8705179409119177034
+    second: Golden-Bordered Stone Platform Tile_31
+  - first:
+      213: 1592899075642405415
+    second: Golden-Bordered Stone Platform Tile_32
+  - first:
+      213: -8653168696306882252
+    second: Golden-Bordered Stone Platform Tile_33
+  - first:
+      213: -1544853499104098497
+    second: Golden-Bordered Stone Platform Tile_34
+  - first:
+      213: -4609046934643558896
+    second: Golden-Bordered Stone Platform Tile_35
+  - first:
+      213: -7856058533651127537
+    second: Golden-Bordered Stone Platform Tile_36
+  - first:
+      213: 2013472634828617777
+    second: Golden-Bordered Stone Platform Tile_37
+  - first:
+      213: 4278158806953617907
+    second: Golden-Bordered Stone Platform Tile_38
+  - first:
+      213: -6635283756084472206
+    second: Golden-Bordered Stone Platform Tile_39
+  - first:
+      213: 3117583183570467650
+    second: Golden-Bordered Stone Platform Tile_40
+  - first:
+      213: 7253407668169323103
+    second: Golden-Bordered Stone Platform Tile_41
+  - first:
+      213: -9025706258283974975
+    second: Golden-Bordered Stone Platform Tile_42
+  - first:
+      213: -6209229624014652866
+    second: Golden-Bordered Stone Platform Tile_43
+  - first:
+      213: 6544902883924826137
+    second: Golden-Bordered Stone Platform Tile_44
+  - first:
+      213: 8736560145815468464
+    second: Golden-Bordered Stone Platform Tile_45
+  - first:
+      213: -1013957216620739141
+    second: Golden-Bordered Stone Platform Tile_46
+  - first:
+      213: 80314494638498713
+    second: Golden-Bordered Stone Platform Tile_47
+  - first:
+      213: -1338020556237622362
+    second: Golden-Bordered Stone Platform Tile_48
+  - first:
+      213: 1128674503620254161
+    second: Golden-Bordered Stone Platform Tile_49
+  - first:
+      213: -8820109287120806338
+    second: Golden-Bordered Stone Platform Tile_50
+  - first:
+      213: -2859448056727697165
+    second: Golden-Bordered Stone Platform Tile_51
+  - first:
+      213: -6857247607668632638
+    second: Golden-Bordered Stone Platform Tile_52
+  - first:
+      213: -8521428720368990853
+    second: Golden-Bordered Stone Platform Tile_53
+  - first:
+      213: -6529322177140306451
+    second: Golden-Bordered Stone Platform Tile_54
+  - first:
+      213: -2927492615276155249
+    second: Golden-Bordered Stone Platform Tile_55
+  - first:
+      213: -659108527762656072
+    second: Golden-Bordered Stone Platform Tile_56
+  - first:
+      213: -3744200504941514282
+    second: Golden-Bordered Stone Platform Tile_57
+  - first:
+      213: 2915347639011343688
+    second: Golden-Bordered Stone Platform Tile_58
+  - first:
+      213: -3522774193602858267
+    second: Golden-Bordered Stone Platform Tile_59
+  - first:
+      213: -1719627017323803180
+    second: Golden-Bordered Stone Platform Tile_60
+  - first:
+      213: -4370130363498151334
+    second: Golden-Bordered Stone Platform Tile_61
+  - first:
+      213: 5036892040766481792
+    second: Golden-Bordered Stone Platform Tile_62
+  - first:
+      213: 9093598951437127885
+    second: Golden-Bordered Stone Platform Tile_63
+  - first:
+      213: -5185402955765888213
+    second: Golden-Bordered Stone Platform Tile_64
+  - first:
+      213: 2921757356615650219
+    second: Golden-Bordered Stone Platform Tile_65
+  - first:
+      213: -1693951956618281311
+    second: Golden-Bordered Stone Platform Tile_66
+  - first:
+      213: 1306043514312497427
+    second: Golden-Bordered Stone Platform Tile_67
+  - first:
+      213: -3573075593427488331
+    second: Golden-Bordered Stone Platform Tile_68
+  - first:
+      213: -4425375269708588079
+    second: Golden-Bordered Stone Platform Tile_69
+  - first:
+      213: -1586502634800139730
+    second: Golden-Bordered Stone Platform Tile_70
+  - first:
+      213: 2610368887033259681
+    second: Golden-Bordered Stone Platform Tile_71
+  - first:
+      213: -4213138254903233744
+    second: Golden-Bordered Stone Platform Tile_72
+  - first:
+      213: -6815064872595353625
+    second: Golden-Bordered Stone Platform Tile_73
+  - first:
+      213: 5879812376918210631
+    second: Golden-Bordered Stone Platform Tile_74
+  - first:
+      213: -4836567510838662556
+    second: Golden-Bordered Stone Platform Tile_75
+  - first:
+      213: 9027970847391661821
+    second: Golden-Bordered Stone Platform Tile_76
+  - first:
+      213: 2995387418271878774
+    second: Golden-Bordered Stone Platform Tile_77
+  - first:
+      213: -486618229386673226
+    second: Golden-Bordered Stone Platform Tile_78
+  - first:
+      213: -1268563000663880642
+    second: Golden-Bordered Stone Platform Tile_79
+  - first:
+      213: -8704391910783931260
+    second: Golden-Bordered Stone Platform Tile_80
+  - first:
+      213: -5345475409823698203
+    second: Golden-Bordered Stone Platform Tile_81
+  - first:
+      213: -6978202346629781040
+    second: Golden-Bordered Stone Platform Tile_82
+  - first:
+      213: -1485031362331450520
+    second: Golden-Bordered Stone Platform Tile_83
+  - first:
+      213: 9071696197814427874
+    second: Golden-Bordered Stone Platform Tile_84
+  - first:
+      213: 8170830222045797870
+    second: Golden-Bordered Stone Platform Tile_85
+  - first:
+      213: -1500557754891843608
+    second: Golden-Bordered Stone Platform Tile_86
+  - first:
+      213: -6062398987568713559
+    second: Golden-Bordered Stone Platform Tile_87
+  - first:
+      213: -4911372723536502485
+    second: Golden-Bordered Stone Platform Tile_88
+  - first:
+      213: -362361075111904114
+    second: Golden-Bordered Stone Platform Tile_89
+  - first:
+      213: 4101864863389246095
+    second: Golden-Bordered Stone Platform Tile_90
+  - first:
+      213: -5080218434854196930
+    second: Golden-Bordered Stone Platform Tile_91
+  - first:
+      213: 1352836538237867641
+    second: Golden-Bordered Stone Platform Tile_92
+  - first:
+      213: -7001890585188570109
+    second: Golden-Bordered Stone Platform Tile_93
+  - first:
+      213: -2229646770620324702
+    second: Golden-Bordered Stone Platform Tile_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golden-Bordered Stone Platform Tile_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 91
+        width: 2037
+        height: 227
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7128ae5fbf2e2770800000000000000
+      internalID: 8587854038415450495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d5c4311ed09bba94ba6038d7fd9e2198
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Golden-Bordered Stone Platform Tile_0: 8587854038415450495
+      Golden-Bordered Stone Platform Tile_1: 275082767004656923
+      Golden-Bordered Stone Platform Tile_10: -4758906725729389598
+      Golden-Bordered Stone Platform Tile_11: -6920692508432878977
+      Golden-Bordered Stone Platform Tile_12: 6311411647092218185
+      Golden-Bordered Stone Platform Tile_13: -6033301035944884718
+      Golden-Bordered Stone Platform Tile_14: 5403662267112323812
+      Golden-Bordered Stone Platform Tile_15: -609890358102746137
+      Golden-Bordered Stone Platform Tile_16: -6201308917574291616
+      Golden-Bordered Stone Platform Tile_17: 4088833816002431610
+      Golden-Bordered Stone Platform Tile_18: -1769634894633563715
+      Golden-Bordered Stone Platform Tile_19: -1876734927915441585
+      Golden-Bordered Stone Platform Tile_2: -7765225809996571884
+      Golden-Bordered Stone Platform Tile_20: 7945829513864512199
+      Golden-Bordered Stone Platform Tile_21: -6590524428082845895
+      Golden-Bordered Stone Platform Tile_22: -4892941312660737616
+      Golden-Bordered Stone Platform Tile_23: -7127622218340056903
+      Golden-Bordered Stone Platform Tile_24: 8317548202035352898
+      Golden-Bordered Stone Platform Tile_25: 2678694929594933052
+      Golden-Bordered Stone Platform Tile_26: 724726273056398324
+      Golden-Bordered Stone Platform Tile_27: -6395900763153425835
+      Golden-Bordered Stone Platform Tile_28: 4812207301250412936
+      Golden-Bordered Stone Platform Tile_29: -4592940060807694477
+      Golden-Bordered Stone Platform Tile_3: -6141538452569383928
+      Golden-Bordered Stone Platform Tile_30: 8139332194262952601
+      Golden-Bordered Stone Platform Tile_31: -8705179409119177034
+      Golden-Bordered Stone Platform Tile_32: 1592899075642405415
+      Golden-Bordered Stone Platform Tile_33: -8653168696306882252
+      Golden-Bordered Stone Platform Tile_34: -1544853499104098497
+      Golden-Bordered Stone Platform Tile_35: -4609046934643558896
+      Golden-Bordered Stone Platform Tile_36: -7856058533651127537
+      Golden-Bordered Stone Platform Tile_37: 2013472634828617777
+      Golden-Bordered Stone Platform Tile_38: 4278158806953617907
+      Golden-Bordered Stone Platform Tile_39: -6635283756084472206
+      Golden-Bordered Stone Platform Tile_4: 1470593812681185035
+      Golden-Bordered Stone Platform Tile_40: 3117583183570467650
+      Golden-Bordered Stone Platform Tile_41: 7253407668169323103
+      Golden-Bordered Stone Platform Tile_42: -9025706258283974975
+      Golden-Bordered Stone Platform Tile_43: -6209229624014652866
+      Golden-Bordered Stone Platform Tile_44: 6544902883924826137
+      Golden-Bordered Stone Platform Tile_45: 8736560145815468464
+      Golden-Bordered Stone Platform Tile_46: -1013957216620739141
+      Golden-Bordered Stone Platform Tile_47: 80314494638498713
+      Golden-Bordered Stone Platform Tile_48: -1338020556237622362
+      Golden-Bordered Stone Platform Tile_49: 1128674503620254161
+      Golden-Bordered Stone Platform Tile_5: 3531030590684566871
+      Golden-Bordered Stone Platform Tile_50: -8820109287120806338
+      Golden-Bordered Stone Platform Tile_51: -2859448056727697165
+      Golden-Bordered Stone Platform Tile_52: -6857247607668632638
+      Golden-Bordered Stone Platform Tile_53: -8521428720368990853
+      Golden-Bordered Stone Platform Tile_54: -6529322177140306451
+      Golden-Bordered Stone Platform Tile_55: -2927492615276155249
+      Golden-Bordered Stone Platform Tile_56: -659108527762656072
+      Golden-Bordered Stone Platform Tile_57: -3744200504941514282
+      Golden-Bordered Stone Platform Tile_58: 2915347639011343688
+      Golden-Bordered Stone Platform Tile_59: -3522774193602858267
+      Golden-Bordered Stone Platform Tile_6: 8976419021225485895
+      Golden-Bordered Stone Platform Tile_60: -1719627017323803180
+      Golden-Bordered Stone Platform Tile_61: -4370130363498151334
+      Golden-Bordered Stone Platform Tile_62: 5036892040766481792
+      Golden-Bordered Stone Platform Tile_63: 9093598951437127885
+      Golden-Bordered Stone Platform Tile_64: -5185402955765888213
+      Golden-Bordered Stone Platform Tile_65: 2921757356615650219
+      Golden-Bordered Stone Platform Tile_66: -1693951956618281311
+      Golden-Bordered Stone Platform Tile_67: 1306043514312497427
+      Golden-Bordered Stone Platform Tile_68: -3573075593427488331
+      Golden-Bordered Stone Platform Tile_69: -4425375269708588079
+      Golden-Bordered Stone Platform Tile_7: 3403525344180633834
+      Golden-Bordered Stone Platform Tile_70: -1586502634800139730
+      Golden-Bordered Stone Platform Tile_71: 2610368887033259681
+      Golden-Bordered Stone Platform Tile_72: -4213138254903233744
+      Golden-Bordered Stone Platform Tile_73: -6815064872595353625
+      Golden-Bordered Stone Platform Tile_74: 5879812376918210631
+      Golden-Bordered Stone Platform Tile_75: -4836567510838662556
+      Golden-Bordered Stone Platform Tile_76: 9027970847391661821
+      Golden-Bordered Stone Platform Tile_77: 2995387418271878774
+      Golden-Bordered Stone Platform Tile_78: -486618229386673226
+      Golden-Bordered Stone Platform Tile_79: -1268563000663880642
+      Golden-Bordered Stone Platform Tile_8: 794068597496600446
+      Golden-Bordered Stone Platform Tile_80: -8704391910783931260
+      Golden-Bordered Stone Platform Tile_81: -5345475409823698203
+      Golden-Bordered Stone Platform Tile_82: -6978202346629781040
+      Golden-Bordered Stone Platform Tile_83: -1485031362331450520
+      Golden-Bordered Stone Platform Tile_84: 9071696197814427874
+      Golden-Bordered Stone Platform Tile_85: 8170830222045797870
+      Golden-Bordered Stone Platform Tile_86: -1500557754891843608
+      Golden-Bordered Stone Platform Tile_87: -6062398987568713559
+      Golden-Bordered Stone Platform Tile_88: -4911372723536502485
+      Golden-Bordered Stone Platform Tile_89: -362361075111904114
+      Golden-Bordered Stone Platform Tile_9: -3660766362648233781
+      Golden-Bordered Stone Platform Tile_90: 4101864863389246095
+      Golden-Bordered Stone Platform Tile_91: -5080218434854196930
+      Golden-Bordered Stone Platform Tile_92: 1352836538237867641
+      Golden-Bordered Stone Platform Tile_93: -7001890585188570109
+      Golden-Bordered Stone Platform Tile_94: -2229646770620324702
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

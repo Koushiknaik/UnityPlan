@@ -1,0 +1,836 @@
+fileFormatVersion: 2
+guid: b6d0fe4a2dbab0e44a95c12eaceeed73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6862689055779385350
+    second: InventoryHolderImage1_0
+  - first:
+      213: 6870525099395907556
+    second: InventoryHolderImage1_1
+  - first:
+      213: 3031813804208108295
+    second: InventoryHolderImage1_2
+  - first:
+      213: 5835099685375961092
+    second: InventoryHolderImage1_3
+  - first:
+      213: -7874236290105099172
+    second: InventoryHolderImage1_4
+  - first:
+      213: -5905047582919276799
+    second: InventoryHolderImage1_5
+  - first:
+      213: 8420405461958779290
+    second: InventoryHolderImage1_6
+  - first:
+      213: 1610753203934332129
+    second: InventoryHolderImage1_7
+  - first:
+      213: -1506063784882556182
+    second: InventoryHolderImage1_8
+  - first:
+      213: 5441706647178091781
+    second: InventoryHolderImage1_9
+  - first:
+      213: -5115849943932143747
+    second: InventoryHolderImage1_10
+  - first:
+      213: 4111109382910820750
+    second: InventoryHolderImage1_11
+  - first:
+      213: 6252043598567913356
+    second: InventoryHolderImage1_12
+  - first:
+      213: 7096402588463191386
+    second: InventoryHolderImage1_13
+  - first:
+      213: -6534074302828350039
+    second: InventoryHolderImage1_14
+  - first:
+      213: 7839362832951416257
+    second: InventoryHolderImage1_15
+  - first:
+      213: -1671388998631438131
+    second: InventoryHolderImage1_16
+  - first:
+      213: 6335524050828339049
+    second: InventoryHolderImage1_17
+  - first:
+      213: 7710036578652385066
+    second: InventoryHolderImage1_18
+  - first:
+      213: -4822534313151586462
+    second: InventoryHolderImage1_19
+  - first:
+      213: -5752620641614822644
+    second: InventoryHolderImage1_20
+  - first:
+      213: 8967160718041211030
+    second: InventoryHolderImage1_21
+  - first:
+      213: 5242403605841386121
+    second: InventoryHolderImage1_22
+  - first:
+      213: 4506960856702716099
+    second: InventoryHolderImage1_23
+  - first:
+      213: 7769685768189178256
+    second: InventoryHolderImage1_24
+  - first:
+      213: 5563057679286968407
+    second: InventoryHolderImage1_25
+  - first:
+      213: 4612708077865215901
+    second: InventoryHolderImage1_26
+  - first:
+      213: -2220439463297413621
+    second: InventoryHolderImage1_27
+  - first:
+      213: 564166594819424926
+    second: InventoryHolderImage1_28
+  - first:
+      213: 1313272230657742793
+    second: InventoryHolderImage1_29
+  - first:
+      213: -855250853586757570
+    second: InventoryHolderImage1_30
+  - first:
+      213: 8878136829490531399
+    second: InventoryHolderImage1_31
+  - first:
+      213: 7369225928621027723
+    second: InventoryHolderImage1_32
+  - first:
+      213: -421060842182095025
+    second: InventoryHolderImage1_33
+  - first:
+      213: 2938181086877072642
+    second: InventoryHolderImage1_34
+  - first:
+      213: -4629176428273393402
+    second: InventoryHolderImage1_35
+  - first:
+      213: -7582305775526634724
+    second: InventoryHolderImage1_36
+  - first:
+      213: 712291538855099384
+    second: InventoryHolderImage1_37
+  - first:
+      213: 8466104645032279138
+    second: InventoryHolderImage1_38
+  - first:
+      213: -146971325576711754
+    second: InventoryHolderImage1_39
+  - first:
+      213: 5458449516953695853
+    second: InventoryHolderImage1_40
+  - first:
+      213: 6014293615111517599
+    second: InventoryHolderImage1_41
+  - first:
+      213: 3821580324409493730
+    second: InventoryHolderImage1_42
+  - first:
+      213: -6069884539561781839
+    second: InventoryHolderImage1_43
+  - first:
+      213: 4077024525332195719
+    second: InventoryHolderImage1_44
+  - first:
+      213: -3407992414499275696
+    second: InventoryHolderImage1_45
+  - first:
+      213: -4498421618901852795
+    second: InventoryHolderImage1_46
+  - first:
+      213: 8324468717402316600
+    second: InventoryHolderImage1_47
+  - first:
+      213: 5109780625964610951
+    second: InventoryHolderImage1_48
+  - first:
+      213: -2694809250883299038
+    second: InventoryHolderImage1_49
+  - first:
+      213: 2791772191198676917
+    second: InventoryHolderImage1_50
+  - first:
+      213: -2827685044972718615
+    second: InventoryHolderImage1_51
+  - first:
+      213: -3118904301828572487
+    second: InventoryHolderImage1_52
+  - first:
+      213: 2321177577501964219
+    second: InventoryHolderImage1_53
+  - first:
+      213: 6651398381929744038
+    second: InventoryHolderImage1_54
+  - first:
+      213: 7184674562209310257
+    second: InventoryHolderImage1_55
+  - first:
+      213: 5412403750878559841
+    second: InventoryHolderImage1_56
+  - first:
+      213: 2398895428671258879
+    second: InventoryHolderImage1_57
+  - first:
+      213: -2680822572134298243
+    second: InventoryHolderImage1_58
+  - first:
+      213: 819124243287759014
+    second: InventoryHolderImage1_59
+  - first:
+      213: -6149252875298948985
+    second: InventoryHolderImage1_60
+  - first:
+      213: -3367568169788096047
+    second: InventoryHolderImage1_61
+  - first:
+      213: 5339284474780967473
+    second: InventoryHolderImage1_62
+  - first:
+      213: -3831957703950343505
+    second: InventoryHolderImage1_63
+  - first:
+      213: 6030859072263104998
+    second: InventoryHolderImage1_64
+  - first:
+      213: 1302537742718469554
+    second: InventoryHolderImage1_65
+  - first:
+      213: 4880426045765358398
+    second: InventoryHolderImage1_66
+  - first:
+      213: -3764860470509367933
+    second: InventoryHolderImage1_67
+  - first:
+      213: 4105161429082810721
+    second: InventoryHolderImage1_68
+  - first:
+      213: 5513851027025978718
+    second: InventoryHolderImage1_69
+  - first:
+      213: -3791795188065154141
+    second: InventoryHolderImage1_70
+  - first:
+      213: -4357126192523909582
+    second: InventoryHolderImage1_71
+  - first:
+      213: 2014305901883451206
+    second: InventoryHolderImage1_72
+  - first:
+      213: 7230709670322799543
+    second: InventoryHolderImage1_73
+  - first:
+      213: 4170108999475038913
+    second: InventoryHolderImage1_74
+  - first:
+      213: 3324715236775999119
+    second: InventoryHolderImage1_75
+  - first:
+      213: -4805160679827504238
+    second: InventoryHolderImage1_76
+  - first:
+      213: -2560293877281642393
+    second: InventoryHolderImage1_77
+  - first:
+      213: -8532447807585012256
+    second: InventoryHolderImage1_78
+  - first:
+      213: 6177985072908869171
+    second: InventoryHolderImage1_79
+  - first:
+      213: -6311545818192501849
+    second: InventoryHolderImage1_80
+  - first:
+      213: -8986357736326137791
+    second: InventoryHolderImage1_81
+  - first:
+      213: -8490935150602908847
+    second: InventoryHolderImage1_82
+  - first:
+      213: 2422099754474125681
+    second: InventoryHolderImage1_83
+  - first:
+      213: 7541322271172403001
+    second: InventoryHolderImage1_84
+  - first:
+      213: -3222808485294236267
+    second: InventoryHolderImage1_85
+  - first:
+      213: 6395866799544842405
+    second: InventoryHolderImage1_86
+  - first:
+      213: -372236472844023546
+    second: InventoryHolderImage1_87
+  - first:
+      213: 8953844834227868009
+    second: InventoryHolderImage1_88
+  - first:
+      213: 5178623934948198644
+    second: InventoryHolderImage1_89
+  - first:
+      213: 46662971636777344
+    second: InventoryHolderImage1_90
+  - first:
+      213: 4678833138132710010
+    second: InventoryHolderImage1_91
+  - first:
+      213: 2768197425336592380
+    second: InventoryHolderImage1_92
+  - first:
+      213: -2406690094992658425
+    second: InventoryHolderImage1_93
+  - first:
+      213: -8397173135265557792
+    second: InventoryHolderImage1_94
+  - first:
+      213: 7887894235216192571
+    second: InventoryHolderImage1_95
+  - first:
+      213: 2701521405408407597
+    second: InventoryHolderImage1_96
+  - first:
+      213: 2013456612372535921
+    second: InventoryHolderImage1_97
+  - first:
+      213: -4623391364518102471
+    second: InventoryHolderImage1_98
+  - first:
+      213: -3753954251706976142
+    second: InventoryHolderImage1_99
+  - first:
+      213: 616150373318485637
+    second: InventoryHolderImage1_100
+  - first:
+      213: 4215077863225321990
+    second: InventoryHolderImage1_101
+  - first:
+      213: -3927680199590782435
+    second: InventoryHolderImage1_102
+  - first:
+      213: 1433047788122079775
+    second: InventoryHolderImage1_103
+  - first:
+      213: -8228270517393524129
+    second: InventoryHolderImage1_104
+  - first:
+      213: 7648032824785823582
+    second: InventoryHolderImage1_105
+  - first:
+      213: -3086152283570295256
+    second: InventoryHolderImage1_106
+  - first:
+      213: 8331120631225184783
+    second: InventoryHolderImage1_107
+  - first:
+      213: -4733041238170860649
+    second: InventoryHolderImage1_108
+  - first:
+      213: 5909000375297577416
+    second: InventoryHolderImage1_109
+  - first:
+      213: -70763370598508074
+    second: InventoryHolderImage1_110
+  - first:
+      213: -4651074546981360444
+    second: InventoryHolderImage1_111
+  - first:
+      213: 5830415120766726689
+    second: InventoryHolderImage1_112
+  - first:
+      213: -532303908389600639
+    second: InventoryHolderImage1_113
+  - first:
+      213: 4321742195977317401
+    second: InventoryHolderImage1_114
+  - first:
+      213: 4971754828583114417
+    second: InventoryHolderImage1_115
+  - first:
+      213: -4913381634134640805
+    second: InventoryHolderImage1_116
+  - first:
+      213: -2743469664284146066
+    second: InventoryHolderImage1_117
+  - first:
+      213: 3313561187530747654
+    second: InventoryHolderImage1_118
+  - first:
+      213: -6132482818474245624
+    second: InventoryHolderImage1_119
+  - first:
+      213: -1007316470310947326
+    second: InventoryHolderImage1_120
+  - first:
+      213: -2413293048839883551
+    second: InventoryHolderImage1_121
+  - first:
+      213: -8870017151596202955
+    second: InventoryHolderImage1_122
+  - first:
+      213: 7524494729711352528
+    second: InventoryHolderImage1_123
+  - first:
+      213: 1626887703217593237
+    second: InventoryHolderImage1_124
+  - first:
+      213: 159569516295979775
+    second: InventoryHolderImage1_125
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InventoryHolderImage1_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 879
+        width: 94
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600f0bd065b2d3f50800000000000000
+      internalID: 6862689055779385350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_1
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 875
+        width: 96
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e86427ed2c748549bfdb4f728270663
+      internalID: 6870525099395907556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_2
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 873
+        width: 104
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f0221899b07220468c809db4cffcdf8
+      internalID: 3031813804208108295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_3
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 874
+        width: 112
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5958e497aae0cb49a652d06f09d4a8c
+      internalID: 5835099685375961092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_4
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 745
+        width: 119
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35dda586a2d87f84eafac5d4b92b315b
+      internalID: -7874236290105099172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_5
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 734
+        width: 122
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c7b06fc25ecf6a45be460f701ea732f
+      internalID: -5905047582919276799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_6
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 742
+        width: 103
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 879fd526d2fe708469eb8322edf2a432
+      internalID: 8420405461958779290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_7
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 511
+        width: 561
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cceb0e585290da408d2fd0add00b967
+      internalID: 1610753203934332129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 318
+        width: 561
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd8292965e7b9b40932f21dc5d4b96e
+      internalID: -1506063784882556182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_9
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 1528
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53879f0ec98d6a34caa285466bdfe80a
+      internalID: 5441706647178091781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_10
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 340
+        width: 471
+        height: 509
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8d33499b69398f498850daa9e3badde
+      internalID: -5115849943932143747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 731
+        width: 132
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9772a04e16a9f44a7b018b2cd229a6
+      internalID: 1534192364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_12
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 874
+        width: 122
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85826046eda3c4e4797133a2b9396c5e
+      internalID: -1332660802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryHolderImage1_13
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 873
+        width: 207
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc4ad083e29a9e48a4c34e233b23380
+      internalID: -515784825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c015579b3c83e1242b7e538809e9835b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1000.0,"y":1000.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      InventoryHolderImage1_0: 6862689055779385350
+      InventoryHolderImage1_1: 6870525099395907556
+      InventoryHolderImage1_10: -5115849943932143747
+      InventoryHolderImage1_11: 1534192364
+      InventoryHolderImage1_12: -1332660802
+      InventoryHolderImage1_13: -515784825
+      InventoryHolderImage1_2: 3031813804208108295
+      InventoryHolderImage1_3: 5835099685375961092
+      InventoryHolderImage1_4: -7874236290105099172
+      InventoryHolderImage1_5: -5905047582919276799
+      InventoryHolderImage1_6: 8420405461958779290
+      InventoryHolderImage1_7: 1610753203934332129
+      InventoryHolderImage1_8: -1506063784882556182
+      InventoryHolderImage1_9: 5441706647178091781
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

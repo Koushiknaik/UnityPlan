@@ -1,0 +1,1588 @@
+fileFormatVersion: 2
+guid: 64f2237bdc31e194f8f615888055b6a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5628658212626326732
+    second: southeast_0
+  - first:
+      213: -7771463279944198774
+    second: southeast_1
+  - first:
+      213: 1106723606736488434
+    second: southeast_2
+  - first:
+      213: 8343215930444430610
+    second: southeast_3
+  - first:
+      213: 855647282683855113
+    second: southeast_4
+  - first:
+      213: 8639011355956611807
+    second: southeast_5
+  - first:
+      213: -6552542286368604767
+    second: southeast_6
+  - first:
+      213: 3498863573774788867
+    second: southeast_7
+  - first:
+      213: -3337340448756673326
+    second: southeast_8
+  - first:
+      213: 1721939399336144819
+    second: southeast_9
+  - first:
+      213: -3412565908970437365
+    second: southeast_10
+  - first:
+      213: 1198575594809240298
+    second: southeast_11
+  - first:
+      213: -6980044257282731207
+    second: southeast_12
+  - first:
+      213: -7207976973834520131
+    second: southeast_13
+  - first:
+      213: -6133495090185728488
+    second: southeast_14
+  - first:
+      213: -4048561497455461630
+    second: southeast_15
+  - first:
+      213: 2353622221064100635
+    second: southeast_16
+  - first:
+      213: -5453925506664875883
+    second: southeast_17
+  - first:
+      213: -8139357591131319093
+    second: southeast_18
+  - first:
+      213: -3240020712601513330
+    second: southeast_19
+  - first:
+      213: -7907533962255273263
+    second: southeast_20
+  - first:
+      213: -1050710219836040653
+    second: southeast_21
+  - first:
+      213: -6579549521459806454
+    second: southeast_22
+  - first:
+      213: 4533567491603429515
+    second: southeast_23
+  - first:
+      213: -6327765801776288367
+    second: southeast_24
+  - first:
+      213: -4605099740895198582
+    second: southeast_25
+  - first:
+      213: 6288306520989827073
+    second: southeast_26
+  - first:
+      213: -7360013021356709081
+    second: southeast_27
+  - first:
+      213: 3350931144204990189
+    second: southeast_28
+  - first:
+      213: -6166021974946165197
+    second: southeast_29
+  - first:
+      213: 4451883446620384974
+    second: southeast_30
+  - first:
+      213: 6026082423858642116
+    second: southeast_31
+  - first:
+      213: 453150220078467045
+    second: southeast_32
+  - first:
+      213: 6208879575948806851
+    second: southeast_33
+  - first:
+      213: 3936583892172350433
+    second: southeast_34
+  - first:
+      213: 4871243495164462552
+    second: southeast_35
+  - first:
+      213: -6489324817657331726
+    second: southeast_36
+  - first:
+      213: -5873561200660162883
+    second: southeast_37
+  - first:
+      213: -1722235234151501198
+    second: southeast_38
+  - first:
+      213: -561169340975266555
+    second: southeast_39
+  - first:
+      213: 8510718170538954485
+    second: southeast_40
+  - first:
+      213: -3878606374962805133
+    second: southeast_41
+  - first:
+      213: -467324834055045825
+    second: southeast_42
+  - first:
+      213: -2612494010051419076
+    second: southeast_43
+  - first:
+      213: -4940789863243294343
+    second: southeast_44
+  - first:
+      213: -3012061582864513985
+    second: southeast_45
+  - first:
+      213: -3380233498559733995
+    second: southeast_46
+  - first:
+      213: -575004693201343726
+    second: southeast_47
+  - first:
+      213: 6261873260901402198
+    second: southeast_48
+  - first:
+      213: 7057877352750874367
+    second: southeast_49
+  - first:
+      213: 2454478552184315042
+    second: southeast_50
+  - first:
+      213: 8386498899111725550
+    second: southeast_51
+  - first:
+      213: -8955403407235515754
+    second: southeast_52
+  - first:
+      213: 8583755674990339968
+    second: southeast_53
+  - first:
+      213: -4950739351918751935
+    second: southeast_54
+  - first:
+      213: 1737605714710004175
+    second: southeast_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 155
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: southeast_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1549
+        width: 108
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b92527d2df2e1b0800000000000000
+      internalID: -5628658212626326732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_1
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1550
+        width: 108
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a851fe56257362490800000000000000
+      internalID: -7771463279944198774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_2
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1550
+        width: 108
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f74114b14fdb5f00800000000000000
+      internalID: 1106723606736488434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_3
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1550
+        width: 108
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d358a3fae09c370800000000000000
+      internalID: 8343215930444430610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_4
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1550
+        width: 108
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90146619baedfdb00800000000000000
+      internalID: 855647282683855113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_5
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1550
+        width: 108
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda0c5a8e0fe3e770800000000000000
+      internalID: 8639011355956611807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_6
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1549
+        width: 109
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1adf545e181b015a0800000000000000
+      internalID: -6552542286368604767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_7
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1549
+        width: 108
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3096660f1e57e8030800000000000000
+      internalID: 3498863573774788867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_8
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1293
+        width: 116
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4d0593b826fa1d0800000000000000
+      internalID: -3337340448756673326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_9
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1293
+        width: 126
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf2e2ea2ce85e710800000000000000
+      internalID: 1721939399336144819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_10
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1293
+        width: 143
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b058537e26124a0d0800000000000000
+      internalID: -3412565908970437365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_11
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1293
+        width: 145
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeaae05372232a010800000000000000
+      internalID: 1198575594809240298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_12
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1293
+        width: 148
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9335828dab6e12f90800000000000000
+      internalID: -6980044257282731207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_13
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1294
+        width: 150
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9f56db12f18fb90800000000000000
+      internalID: -7207976973834520131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_14
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 1293
+        width: 152
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e80ed46b271eaa0800000000000000
+      internalID: -6133495090185728488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_15
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 1294
+        width: 152
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bf7dca4ce90d7c0800000000000000
+      internalID: -4048561497455461630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_16
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1038
+        width: 151
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bddf5a0feb9a020800000000000000
+      internalID: 2353622221064100635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_17
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1037
+        width: 147
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5983cc7d5a3cf44b0800000000000000
+      internalID: -5453925506664875883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_18
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1037
+        width: 143
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc41db025613b0f80800000000000000
+      internalID: -8139357591131319093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_19
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1037
+        width: 136
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e829a7804522903d0800000000000000
+      internalID: -3240020712601513330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_20
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1037
+        width: 133
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2ff6ad1cbc24290800000000000000
+      internalID: -7907533962255273263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_21
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 1038
+        width: 132
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33adcc83f902b61f0800000000000000
+      internalID: -1050710219836040653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_22
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 1037
+        width: 128
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ffb47f19eb0b4a0800000000000000
+      internalID: -6579549521459806454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_23
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 1037
+        width: 124
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88f74e1d977aee30800000000000000
+      internalID: 4533567491603429515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_24
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 782
+        width: 119
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d624b77824f28a0800000000000000
+      internalID: -6327765801776288367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_25
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 782
+        width: 108
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82c2bc3f266710c0800000000000000
+      internalID: -4605099740895198582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_26
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 782
+        width: 111
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1000f56c67d844750800000000000000
+      internalID: 6288306520989827073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_27
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 783
+        width: 116
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ba8cfe62bfbd990800000000000000
+      internalID: -7360013021356709081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_28
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 783
+        width: 149
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6b1252f16e08e20800000000000000
+      internalID: 3350931144204990189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_29
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 783
+        width: 156
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ec41acea3ed6aa0800000000000000
+      internalID: -6166021974946165197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_30
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 783
+        width: 159
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eceef39586448cd30800000000000000
+      internalID: 4451883446620384974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_31
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 783
+        width: 159
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccb1557902f0a350800000000000000
+      internalID: 6026082423858642116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_32
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 527
+        width: 158
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7caa969b9e94600800000000000000
+      internalID: 453150220078467045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_33
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 527
+        width: 158
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca4b99041f5a2650800000000000000
+      internalID: 6208879575948806851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_34
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 527
+        width: 156
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e32579613e81a630800000000000000
+      internalID: 3936583892172350433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_35
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 527
+        width: 156
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5c5bf56222a9340800000000000000
+      internalID: 4871243495164462552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_36
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 527
+        width: 157
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff7863d57941f5a0800000000000000
+      internalID: -6489324817657331726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_37
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 527
+        width: 156
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6522c153bec7ea0800000000000000
+      internalID: -5873561200660162883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_38
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 527
+        width: 156
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272fcb8ed246918e0800000000000000
+      internalID: -1722235234151501198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_39
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 527
+        width: 152
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505445425735638f0800000000000000
+      internalID: -561169340975266555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_40
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 271
+        width: 149
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fecf6a95152c1670800000000000000
+      internalID: 8510718170538954485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_41
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 271
+        width: 144
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376c6cc3d0c6c2ac0800000000000000
+      internalID: -3878606374962805133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_42
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 270
+        width: 134
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d3e671a8ab389f0800000000000000
+      internalID: -467324834055045825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_43
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 270
+        width: 126
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34ac091a8e8ebbd0800000000000000
+      internalID: -2612494010051419076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_44
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 270
+        width: 115
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979588bfbc9ce6bb0800000000000000
+      internalID: -4940789863243294343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_45
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 270
+        width: 111
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3482cfe2f10336d0800000000000000
+      internalID: -3012061582864513985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_46
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 269
+        width: 112
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f9874da8ff611d0800000000000000
+      internalID: -3380233498559733995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_47
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 269
+        width: 110
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b2d8d274c2508f0800000000000000
+      internalID: -575004693201343726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_48
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 14
+        width: 110
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6568b80dd84a6e650800000000000000
+      internalID: 6261873260901402198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_49
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 14
+        width: 109
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe7dfede0e92f160800000000000000
+      internalID: 7057877352750874367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_50
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 13
+        width: 110
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acd2c32d3f001220800000000000000
+      internalID: 2454478552184315042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_51
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 13
+        width: 113
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee942cea054d26470800000000000000
+      internalID: 8386498899111725550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_52
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 14
+        width: 117
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a77638c0408b380800000000000000
+      internalID: -8955403407235515754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_53
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 14
+        width: 120
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087ea86ce40af1770800000000000000
+      internalID: 8583755674990339968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_54
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 13
+        width: 124
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fc5512ac07b4bb0800000000000000
+      internalID: -4950739351918751935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: southeast_55
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 14
+        width: 127
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc18af8f0373d1810800000000000000
+      internalID: 1737605714710004175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      southeast_0: -5628658212626326732
+      southeast_1: -7771463279944198774
+      southeast_10: -3412565908970437365
+      southeast_11: 1198575594809240298
+      southeast_12: -6980044257282731207
+      southeast_13: -7207976973834520131
+      southeast_14: -6133495090185728488
+      southeast_15: -4048561497455461630
+      southeast_16: 2353622221064100635
+      southeast_17: -5453925506664875883
+      southeast_18: -8139357591131319093
+      southeast_19: -3240020712601513330
+      southeast_2: 1106723606736488434
+      southeast_20: -7907533962255273263
+      southeast_21: -1050710219836040653
+      southeast_22: -6579549521459806454
+      southeast_23: 4533567491603429515
+      southeast_24: -6327765801776288367
+      southeast_25: -4605099740895198582
+      southeast_26: 6288306520989827073
+      southeast_27: -7360013021356709081
+      southeast_28: 3350931144204990189
+      southeast_29: -6166021974946165197
+      southeast_3: 8343215930444430610
+      southeast_30: 4451883446620384974
+      southeast_31: 6026082423858642116
+      southeast_32: 453150220078467045
+      southeast_33: 6208879575948806851
+      southeast_34: 3936583892172350433
+      southeast_35: 4871243495164462552
+      southeast_36: -6489324817657331726
+      southeast_37: -5873561200660162883
+      southeast_38: -1722235234151501198
+      southeast_39: -561169340975266555
+      southeast_4: 855647282683855113
+      southeast_40: 8510718170538954485
+      southeast_41: -3878606374962805133
+      southeast_42: -467324834055045825
+      southeast_43: -2612494010051419076
+      southeast_44: -4940789863243294343
+      southeast_45: -3012061582864513985
+      southeast_46: -3380233498559733995
+      southeast_47: -575004693201343726
+      southeast_48: 6261873260901402198
+      southeast_49: 7057877352750874367
+      southeast_5: 8639011355956611807
+      southeast_50: 2454478552184315042
+      southeast_51: 8386498899111725550
+      southeast_52: -8955403407235515754
+      southeast_53: 8583755674990339968
+      southeast_54: -4950739351918751935
+      southeast_55: 1737605714710004175
+      southeast_6: -6552542286368604767
+      southeast_7: 3498863573774788867
+      southeast_8: -3337340448756673326
+      southeast_9: 1721939399336144819
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

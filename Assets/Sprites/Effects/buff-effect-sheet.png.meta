@@ -1,0 +1,1262 @@
+fileFormatVersion: 2
+guid: b44d573bac970064785e3519ca5a8011
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2566449933448006268
+    second: buff-effect-sheet_0
+  - first:
+      213: 9026863823989859097
+    second: buff-effect-sheet_1
+  - first:
+      213: 453410468151399952
+    second: buff-effect-sheet_2
+  - first:
+      213: -8125490259445535277
+    second: buff-effect-sheet_3
+  - first:
+      213: -4844958962028633900
+    second: buff-effect-sheet_4
+  - first:
+      213: -67784339033473740
+    second: buff-effect-sheet_5
+  - first:
+      213: -9138738591136181465
+    second: buff-effect-sheet_6
+  - first:
+      213: -8272889679043036454
+    second: buff-effect-sheet_7
+  - first:
+      213: 8206881468896564411
+    second: buff-effect-sheet_8
+  - first:
+      213: -239831306394935259
+    second: buff-effect-sheet_9
+  - first:
+      213: 2111069827005942782
+    second: buff-effect-sheet_10
+  - first:
+      213: 1284338047477699120
+    second: buff-effect-sheet_11
+  - first:
+      213: -9079599119918240070
+    second: buff-effect-sheet_12
+  - first:
+      213: 1485280285595358115
+    second: buff-effect-sheet_13
+  - first:
+      213: 4241569554080299860
+    second: buff-effect-sheet_14
+  - first:
+      213: 5270640504231927702
+    second: buff-effect-sheet_15
+  - first:
+      213: 804531917609953122
+    second: buff-effect-sheet_16
+  - first:
+      213: 2928294399897838109
+    second: buff-effect-sheet_17
+  - first:
+      213: -7090392008188221723
+    second: buff-effect-sheet_18
+  - first:
+      213: 1718386547314178985
+    second: buff-effect-sheet_19
+  - first:
+      213: -4905896430838497379
+    second: buff-effect-sheet_20
+  - first:
+      213: 7981471325552292977
+    second: buff-effect-sheet_21
+  - first:
+      213: 8870753231048927695
+    second: buff-effect-sheet_22
+  - first:
+      213: 1021881536538151356
+    second: buff-effect-sheet_23
+  - first:
+      213: -4941130410414367415
+    second: buff-effect-sheet_24
+  - first:
+      213: -3822975362290403261
+    second: buff-effect-sheet_25
+  - first:
+      213: -6986107565809602372
+    second: buff-effect-sheet_26
+  - first:
+      213: 6628757673403380176
+    second: buff-effect-sheet_27
+  - first:
+      213: 6108440520749776768
+    second: buff-effect-sheet_28
+  - first:
+      213: -590330992038911416
+    second: buff-effect-sheet_29
+  - first:
+      213: -6523095319801549206
+    second: buff-effect-sheet_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: buff-effect-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2178
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485b1071263226cd0800000000000000
+      internalID: -2566449933448006268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 2178
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9136db052dcd54d70800000000000000
+      internalID: 9026863823989859097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2178
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0169b932b66da4600800000000000000
+      internalID: 453410468151399952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 2178
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd2ad3e8a57c3f80800000000000000
+      internalID: -8125490259445535277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 2178
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d020f46e7f33ccb0800000000000000
+      internalID: -4844958962028633900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 2178
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d3396b08e2f0ff0800000000000000
+      internalID: -67784339033473740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 2178
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7239c24abadac2180800000000000000
+      internalID: -9138738591136181465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1815
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adaf4a62baac03d80800000000000000
+      internalID: -8272889679043036454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1815
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4d05bc633b4e170800000000000000
+      internalID: 8206881468896564411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1815
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520ef4092b2fbacf0800000000000000
+      internalID: -239831306394935259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1815
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb0cbe92d60c4d10800000000000000
+      internalID: 2111069827005942782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1815
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0325d6346a2e2d110800000000000000
+      internalID: 1284338047477699120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1815
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abee25ac4b8cef180800000000000000
+      internalID: -9079599119918240070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1815
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a35dc6ec86cc9410800000000000000
+      internalID: 1485280285595358115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1452
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b711169051dda30800000000000000
+      internalID: 4241569554080299860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1452
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f97811d93152940800000000000000
+      internalID: 5270640504231927702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1452
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267ea9734854a2b00800000000000000
+      internalID: 804531917609953122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1452
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d122dafed3463a820800000000000000
+      internalID: 2928294399897838109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1452
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e62ca9f80ed99d90800000000000000
+      internalID: -7090392008188221723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1452
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abb87bd57fe8d710800000000000000
+      internalID: 1718386547314178985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1452
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fb30f4031caebb0800000000000000
+      internalID: -4905896430838497379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1089
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174b28802e1e3ce60800000000000000
+      internalID: 7981471325552292977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1089
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9e1da701f3b1b70800000000000000
+      internalID: 8870753231048927695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1089
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb903e3e7d37e2e00800000000000000
+      internalID: 1021881536538151356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1089
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d1f5a22149d6bb0800000000000000
+      internalID: -4941130410414367415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1089
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3483c99b92012fac0800000000000000
+      internalID: -3822975362290403261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1089
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0ff31de2c5c0f90800000000000000
+      internalID: -6986107565809602372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1089
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d17a59bbf31efb50800000000000000
+      internalID: 6628757673403380176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 726
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f74ea2a4a85c450800000000000000
+      internalID: 6108440520749776768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 726
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842ed972719bec7f0800000000000000
+      internalID: -590330992038911416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 726
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e27331e5f4975a0800000000000000
+      internalID: -6523095319801549206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 726
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 617fe43ec76d2224a946f504f989ce46
+      internalID: -937752961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 726
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 065ba0649cdaf924f8295784ba2649f7
+      internalID: 1453874169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 726
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 522840861b24a86488c6b35df3dc3f93
+      internalID: -740052729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 726
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77546949d2699bc4087c412424dc6dd5
+      internalID: -808028844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d400f54a19f84f840a8ca469636ba1ca
+      internalID: -1080602386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 363
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd17d84bbfbdd944e932d8340e03ca15
+      internalID: -1271412716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 363
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3a53575fe6e0a44cb49582fcbb2ee09
+      internalID: 1002868198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_38
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 363
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9b293332ce6f248ab2fc66fcaab040
+      internalID: 1489792981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 363
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a3a283f56737c34098b5ca3fc6344f2
+      internalID: 1403607377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_40
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 363
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daf2066bb2df3104283e0135d5288b2e
+      internalID: -1415170491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 363
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ea1129f3845f1b4baa82a8771d26c0e
+      internalID: -913709587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 879e485b4f42bf14ca333b2edcba1405
+      internalID: 1801909469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_43
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b78345ba7dd3c6649ba67d4316b90fcd
+      internalID: -1099399972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff-effect-sheet_44
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 0
+        width: 296
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 818cfc9a3ecde004ebb4a87e8b5e4930
+      internalID: -1305667691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c71e5e8068d291246a704b69cf3de842
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":296.0,"y":363.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.3499999940395355},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      buff-effect-sheet_0: -2566449933448006268
+      buff-effect-sheet_1: 9026863823989859097
+      buff-effect-sheet_10: 2111069827005942782
+      buff-effect-sheet_11: 1284338047477699120
+      buff-effect-sheet_12: -9079599119918240070
+      buff-effect-sheet_13: 1485280285595358115
+      buff-effect-sheet_14: 4241569554080299860
+      buff-effect-sheet_15: 5270640504231927702
+      buff-effect-sheet_16: 804531917609953122
+      buff-effect-sheet_17: 2928294399897838109
+      buff-effect-sheet_18: -7090392008188221723
+      buff-effect-sheet_19: 1718386547314178985
+      buff-effect-sheet_2: 453410468151399952
+      buff-effect-sheet_20: -4905896430838497379
+      buff-effect-sheet_21: 7981471325552292977
+      buff-effect-sheet_22: 8870753231048927695
+      buff-effect-sheet_23: 1021881536538151356
+      buff-effect-sheet_24: -4941130410414367415
+      buff-effect-sheet_25: -3822975362290403261
+      buff-effect-sheet_26: -6986107565809602372
+      buff-effect-sheet_27: 6628757673403380176
+      buff-effect-sheet_28: 6108440520749776768
+      buff-effect-sheet_29: -590330992038911416
+      buff-effect-sheet_3: -8125490259445535277
+      buff-effect-sheet_30: -6523095319801549206
+      buff-effect-sheet_31: -937752961
+      buff-effect-sheet_32: 1453874169
+      buff-effect-sheet_33: -740052729
+      buff-effect-sheet_34: -808028844
+      buff-effect-sheet_35: -1080602386
+      buff-effect-sheet_36: -1271412716
+      buff-effect-sheet_37: 1002868198
+      buff-effect-sheet_38: 1489792981
+      buff-effect-sheet_39: 1403607377
+      buff-effect-sheet_4: -4844958962028633900
+      buff-effect-sheet_40: -1415170491
+      buff-effect-sheet_41: -913709587
+      buff-effect-sheet_42: 1801909469
+      buff-effect-sheet_43: -1099399972
+      buff-effect-sheet_44: -1305667691
+      buff-effect-sheet_5: -67784339033473740
+      buff-effect-sheet_6: -9138738591136181465
+      buff-effect-sheet_7: -8272889679043036454
+      buff-effect-sheet_8: 8206881468896564411
+      buff-effect-sheet_9: -239831306394935259
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

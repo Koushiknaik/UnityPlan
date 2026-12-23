@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 7bb5ec96b2996f74bb5a264f22713275
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6169291131407722585
+    second: Glossy Blue Slime Island Guardian_0
+  - first:
+      213: -282688859863527112
+    second: Glossy Blue Slime Island Guardian_1
+  - first:
+      213: 2979729116588936832
+    second: Glossy Blue Slime Island Guardian_2
+  - first:
+      213: -8748164261146506133
+    second: Glossy Blue Slime Island Guardian_3
+  - first:
+      213: -2016103138459148354
+    second: Glossy Blue Slime Island Guardian_4
+  - first:
+      213: 3179869946308393246
+    second: Glossy Blue Slime Island Guardian_5
+  - first:
+      213: 2087087131286804462
+    second: Glossy Blue Slime Island Guardian_6
+  - first:
+      213: -3127583540586122241
+    second: Glossy Blue Slime Island Guardian_7
+  - first:
+      213: -8566310199462978614
+    second: Glossy Blue Slime Island Guardian_8
+  - first:
+      213: 6598644080060677725
+    second: Glossy Blue Slime Island Guardian_9
+  - first:
+      213: 3614117634600287540
+    second: Glossy Blue Slime Island Guardian_10
+  - first:
+      213: -6975168767340371248
+    second: Glossy Blue Slime Island Guardian_11
+  - first:
+      213: -3235553207081602244
+    second: Glossy Blue Slime Island Guardian_12
+  - first:
+      213: -7303991925761837189
+    second: Glossy Blue Slime Island Guardian_13
+  - first:
+      213: -423594458110609315
+    second: Glossy Blue Slime Island Guardian_14
+  - first:
+      213: 60171205871320084
+    second: Glossy Blue Slime Island Guardian_15
+  - first:
+      213: 1003893234291977897
+    second: Glossy Blue Slime Island Guardian_16
+  - first:
+      213: 8258356246233860818
+    second: Glossy Blue Slime Island Guardian_17
+  - first:
+      213: 2471203600621972944
+    second: Glossy Blue Slime Island Guardian_18
+  - first:
+      213: -1705938571664848278
+    second: Glossy Blue Slime Island Guardian_19
+  - first:
+      213: 2193715818817076881
+    second: Glossy Blue Slime Island Guardian_20
+  - first:
+      213: -3872761534227931411
+    second: Glossy Blue Slime Island Guardian_21
+  - first:
+      213: -3095499392762633356
+    second: Glossy Blue Slime Island Guardian_22
+  - first:
+      213: -4361016647749549216
+    second: Glossy Blue Slime Island Guardian_23
+  - first:
+      213: 3409004965923857066
+    second: Glossy Blue Slime Island Guardian_24
+  - first:
+      213: -2643184349909105727
+    second: Glossy Blue Slime Island Guardian_25
+  - first:
+      213: 2257927153942356991
+    second: Glossy Blue Slime Island Guardian_26
+  - first:
+      213: -1741494773631896330
+    second: Glossy Blue Slime Island Guardian_27
+  - first:
+      213: -5856870750136488686
+    second: Glossy Blue Slime Island Guardian_28
+  - first:
+      213: -8720039726241991836
+    second: Glossy Blue Slime Island Guardian_29
+  - first:
+      213: 7448071307663196875
+    second: Glossy Blue Slime Island Guardian_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1534
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7997cf666426aa0800000000000000
+      internalID: -6169291131407722585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 766
+        width: 61
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831dfddcaffa31cf0800000000000000
+      internalID: -282688859863527112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_2
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 951
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e0c2128df1a5920800000000000000
+      internalID: 2979729116588936832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_3
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 891
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c489944f6489680800000000000000
+      internalID: -8748164261146506133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_4
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 705
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf979990ec5504e0800000000000000
+      internalID: -2016103138459148354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 667
+        width: 5
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19f6a55eda212c20800000000000000
+      internalID: 3179869946308393246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 647
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee793a320b2d6fc10800000000000000
+      internalID: 2087087131286804462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 594
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3710a27579894d0800000000000000
+      internalID: -3127583540586122241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 551
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb1435824a5e1980800000000000000
+      internalID: -8566310199462978614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_9
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 565
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e304764d7139b50800000000000000
+      internalID: 6598644080060677725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_10
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 467
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d33da17dce72230800000000000000
+      internalID: 3614117634600287540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_11
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 429
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2274e46f8333f90800000000000000
+      internalID: -6975168767340371248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_12
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 439
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33760830810913d0800000000000000
+      internalID: -3235553207081602244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_13
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 426
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77f4aeaa0203aa90800000000000000
+      internalID: -7303991925761837189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_14
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 406
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d583e7ba5171f1af0800000000000000
+      internalID: -423594458110609315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_15
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 399
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cbaa79465c5d000800000000000000
+      internalID: 60171205871320084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_16
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 368
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae2466e39b8eed00800000000000000
+      internalID: 1003893234291977897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_17
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 363
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dac56550439b9270800000000000000
+      internalID: 8258356246233860818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_18
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 375
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd2dbee49a7b4220800000000000000
+      internalID: 2471203600621972944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_19
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 375
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a874358e94358e0800000000000000
+      internalID: -1705938571664848278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_20
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 369
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e3fb61ae4a17e10800000000000000
+      internalID: 2193715818817076881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee1c8447ef214ac0800000000000000
+      internalID: -3872761534227931411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_22
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 350
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47322f3f3b39a05d0800000000000000
+      internalID: -3095499392762633356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_23
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 325
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063c25be67e8a73c0800000000000000
+      internalID: -4361016647749549216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_24
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 329
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa22f6f64f73f4f20800000000000000
+      internalID: 3409004965923857066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_25
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 294
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3cbc386d5815bd0800000000000000
+      internalID: -2643184349909105727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_26
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 279
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3617398c4c55f10800000000000000
+      internalID: 2257927153942356991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_27
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 305
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4b87feab7f4d7e0800000000000000
+      internalID: -1741494773631896330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_28
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 303
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d2db2751738bea0800000000000000
+      internalID: -5856870750136488686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_29
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 277
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4633d0ad1123cf680800000000000000
+      internalID: -8720039726241991836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Slime Island Guardian_30
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 231
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc24b0b846ddc5760800000000000000
+      internalID: 7448071307663196875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glossy Blue Slime Island Guardian_0: -6169291131407722585
+      Glossy Blue Slime Island Guardian_1: -282688859863527112
+      Glossy Blue Slime Island Guardian_10: 3614117634600287540
+      Glossy Blue Slime Island Guardian_11: -6975168767340371248
+      Glossy Blue Slime Island Guardian_12: -3235553207081602244
+      Glossy Blue Slime Island Guardian_13: -7303991925761837189
+      Glossy Blue Slime Island Guardian_14: -423594458110609315
+      Glossy Blue Slime Island Guardian_15: 60171205871320084
+      Glossy Blue Slime Island Guardian_16: 1003893234291977897
+      Glossy Blue Slime Island Guardian_17: 8258356246233860818
+      Glossy Blue Slime Island Guardian_18: 2471203600621972944
+      Glossy Blue Slime Island Guardian_19: -1705938571664848278
+      Glossy Blue Slime Island Guardian_2: 2979729116588936832
+      Glossy Blue Slime Island Guardian_20: 2193715818817076881
+      Glossy Blue Slime Island Guardian_21: -3872761534227931411
+      Glossy Blue Slime Island Guardian_22: -3095499392762633356
+      Glossy Blue Slime Island Guardian_23: -4361016647749549216
+      Glossy Blue Slime Island Guardian_24: 3409004965923857066
+      Glossy Blue Slime Island Guardian_25: -2643184349909105727
+      Glossy Blue Slime Island Guardian_26: 2257927153942356991
+      Glossy Blue Slime Island Guardian_27: -1741494773631896330
+      Glossy Blue Slime Island Guardian_28: -5856870750136488686
+      Glossy Blue Slime Island Guardian_29: -8720039726241991836
+      Glossy Blue Slime Island Guardian_3: -8748164261146506133
+      Glossy Blue Slime Island Guardian_30: 7448071307663196875
+      Glossy Blue Slime Island Guardian_4: -2016103138459148354
+      Glossy Blue Slime Island Guardian_5: 3179869946308393246
+      Glossy Blue Slime Island Guardian_6: 2087087131286804462
+      Glossy Blue Slime Island Guardian_7: -3127583540586122241
+      Glossy Blue Slime Island Guardian_8: -8566310199462978614
+      Glossy Blue Slime Island Guardian_9: 6598644080060677725
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,448 @@
+fileFormatVersion: 2
+guid: bb32cc70f31ea864aa937fdf9ad6c0f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4015018084891222867
+    second: Game Map Legend Icon Sheet_0
+  - first:
+      213: 1552664794041727607
+    second: Game Map Legend Icon Sheet_1
+  - first:
+      213: 3120957190926098325
+    second: Game Map Legend Icon Sheet_2
+  - first:
+      213: 1814192457950643448
+    second: Game Map Legend Icon Sheet_3
+  - first:
+      213: -3025419805724647959
+    second: Game Map Legend Icon Sheet_4
+  - first:
+      213: -3287860773409756204
+    second: Game Map Legend Icon Sheet_5
+  - first:
+      213: -3121819800760601798
+    second: Game Map Legend Icon Sheet_6
+  - first:
+      213: 7279851287886890095
+    second: Game Map Legend Icon Sheet_7
+  - first:
+      213: 1979058549422296512
+    second: Game Map Legend Icon Sheet_8
+  - first:
+      213: -6036466692585872848
+    second: Game Map Legend Icon Sheet_9
+  - first:
+      213: 6941002809324678857
+    second: Game Map Legend Icon Sheet_10
+  - first:
+      213: -5146938181335192861
+    second: Game Map Legend Icon Sheet_11
+  - first:
+      213: -8350759626596318012
+    second: Game Map Legend Icon Sheet_12
+  - first:
+      213: -467985211417707852
+    second: Game Map Legend Icon Sheet_13
+  - first:
+      213: 2761472099753099868
+    second: Game Map Legend Icon Sheet_14
+  - first:
+      213: -8231848547723913879
+    second: Game Map Legend Icon Sheet_15
+  - first:
+      213: -4267549071912870885
+    second: Game Map Legend Icon Sheet_16
+  - first:
+      213: -6561005059337121757
+    second: Game Map Legend Icon Sheet_17
+  - first:
+      213: 4103139852070435599
+    second: Game Map Legend Icon Sheet_18
+  - first:
+      213: 3218443357733882042
+    second: Game Map Legend Icon Sheet_19
+  - first:
+      213: -1050968263726341527
+    second: Game Map Legend Icon Sheet_20
+  - first:
+      213: 148365449274372339
+    second: Game Map Legend Icon Sheet_21
+  - first:
+      213: 6871824243813368641
+    second: Game Map Legend Icon Sheet_22
+  - first:
+      213: 7536578274790111878
+    second: Game Map Legend Icon Sheet_23
+  - first:
+      213: -5662500152631905200
+    second: Game Map Legend Icon Sheet_24
+  - first:
+      213: 978316850152201670
+    second: Game Map Legend Icon Sheet_25
+  - first:
+      213: -6304012309426032921
+    second: Game Map Legend Icon Sheet_26
+  - first:
+      213: 5743258228561310864
+    second: Game Map Legend Icon Sheet_27
+  - first:
+      213: 7187646214134482779
+    second: Game Map Legend Icon Sheet_28
+  - first:
+      213: 5090661448496106315
+    second: Game Map Legend Icon Sheet_29
+  - first:
+      213: 4614214070657081685
+    second: Game Map Legend Icon Sheet_30
+  - first:
+      213: -455140053892658315
+    second: Game Map Legend Icon Sheet_31
+  - first:
+      213: 201398865204807603
+    second: Game Map Legend Icon Sheet_32
+  - first:
+      213: 3599463218542718608
+    second: Game Map Legend Icon Sheet_33
+  - first:
+      213: -1194302254717192772
+    second: Game Map Legend Icon Sheet_34
+  - first:
+      213: 3292585359548870096
+    second: Game Map Legend Icon Sheet_35
+  - first:
+      213: 6842107376045707859
+    second: Game Map Legend Icon Sheet_36
+  - first:
+      213: -9032554926380618087
+    second: Game Map Legend Icon Sheet_37
+  - first:
+      213: -7863372517523753334
+    second: Game Map Legend Icon Sheet_38
+  - first:
+      213: 4908770811204552276
+    second: Game Map Legend Icon Sheet_39
+  - first:
+      213: -7599731162122888456
+    second: Game Map Legend Icon Sheet_40
+  - first:
+      213: 7002362467774651956
+    second: Game Map Legend Icon Sheet_41
+  - first:
+      213: 5367607790007015211
+    second: Game Map Legend Icon Sheet_42
+  - first:
+      213: -1147747071748453740
+    second: Game Map Legend Icon Sheet_43
+  - first:
+      213: 7521368073342865692
+    second: Game Map Legend Icon Sheet_44
+  - first:
+      213: 4531811086929122192
+    second: Game Map Legend Icon Sheet_45
+  - first:
+      213: -5411922433911894321
+    second: Game Map Legend Icon Sheet_46
+  - first:
+      213: -1946122513258606748
+    second: Game Map Legend Icon Sheet_47
+  - first:
+      213: -7788778978923414855
+    second: Game Map Legend Icon Sheet_48
+  - first:
+      213: -4376113996908172674
+    second: Game Map Legend Icon Sheet_49
+  - first:
+      213: -6558833139438519997
+    second: Game Map Legend Icon Sheet_50
+  - first:
+      213: 5424746629839095633
+    second: Game Map Legend Icon Sheet_51
+  - first:
+      213: -6348565402208366607
+    second: Game Map Legend Icon Sheet_52
+  - first:
+      213: 2565816377631413856
+    second: Game Map Legend Icon Sheet_53
+  - first:
+      213: 4282851898387383253
+    second: Game Map Legend Icon Sheet_54
+  - first:
+      213: -7927816106960562286
+    second: Game Map Legend Icon Sheet_55
+  - first:
+      213: -8195351310595154914
+    second: Game Map Legend Icon Sheet_56
+  - first:
+      213: 1119918685302316293
+    second: Game Map Legend Icon Sheet_57
+  - first:
+      213: 6617116789586059411
+    second: Game Map Legend Icon Sheet_58
+  - first:
+      213: 3239918186573746945
+    second: Game Map Legend Icon Sheet_59
+  - first:
+      213: 1200464904571939399
+    second: Game Map Legend Icon Sheet_60
+  - first:
+      213: 7768979495867578845
+    second: Game Map Legend Icon Sheet_61
+  - first:
+      213: -4028234972326136490
+    second: Game Map Legend Icon Sheet_62
+  - first:
+      213: -8408134969859564368
+    second: Game Map Legend Icon Sheet_63
+  - first:
+      213: 2364146388080114958
+    second: Game Map Legend Icon Sheet_64
+  - first:
+      213: 5194691004081351273
+    second: Game Map Legend Icon Sheet_65
+  - first:
+      213: 9156518850757210403
+    second: Game Map Legend Icon Sheet_66
+  - first:
+      213: 8123902579749194866
+    second: Game Map Legend Icon Sheet_67
+  - first:
+      213: -5249497166360358941
+    second: Game Map Legend Icon Sheet_68
+  - first:
+      213: 694973108352133395
+    second: Game Map Legend Icon Sheet_69
+  - first:
+      213: -3878264636743755813
+    second: Game Map Legend Icon Sheet_70
+  - first:
+      213: 4822761952861542507
+    second: Game Map Legend Icon Sheet_71
+  - first:
+      213: -8479119571605200238
+    second: Game Map Legend Icon Sheet_72
+  - first:
+      213: -3582720580961110318
+    second: Game Map Legend Icon Sheet_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Game Map Legend Icon Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 233
+        width: 175
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353e5bcfca538b730800000000000000
+      internalID: 4015018084891222867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Map Legend Icon Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 239
+        width: 192
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7efbd006c0a44a34bbfdf7bc356d8975
+      internalID: 1552664794041727607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Map Legend Icon Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 233
+        width: 97
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1472c339b6d5f294390e2771959aa551
+      internalID: -1601049088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Map Legend Icon Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 227
+        width: 175
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9334265cdade9ce4ba9e1d6a88bd2463
+      internalID: -2095047761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f935d10612655ea4ab0e604cd7d765c8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1111.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Game Map Legend Icon Sheet_0: 4015018084891222867
+      Game Map Legend Icon Sheet_1: 1552664794041727607
+      Game Map Legend Icon Sheet_2: -1601049088
+      Game Map Legend Icon Sheet_3: -2095047761
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

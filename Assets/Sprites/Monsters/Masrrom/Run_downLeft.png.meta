@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 5d38d39bb61d2654a870a18427865f6b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2386404044551792548
+    second: Tg-iso_run_southeast-v1_0
+  - first:
+      213: -6829590067297995030
+    second: Tg-iso_run_southeast-v1_1
+  - first:
+      213: 7100989541536889928
+    second: Tg-iso_run_southeast-v1_2
+  - first:
+      213: 1186792356510763654
+    second: Tg-iso_run_southeast-v1_3
+  - first:
+      213: 4855098299002448231
+    second: Tg-iso_run_southeast-v1_4
+  - first:
+      213: 266158702016333784
+    second: Tg-iso_run_southeast-v1_5
+  - first:
+      213: -8876502229858457528
+    second: Tg-iso_run_southeast-v1_6
+  - first:
+      213: 1178037010453327467
+    second: Tg-iso_run_southeast-v1_7
+  - first:
+      213: 2378858351375229770
+    second: Tg-iso_run_southeast-v1_8
+  - first:
+      213: -3888154629037464190
+    second: Tg-iso_run_southeast-v1_9
+  - first:
+      213: 2555865327044174388
+    second: Tg-iso_run_southeast-v1_10
+  - first:
+      213: 5166134064944089329
+    second: Tg-iso_run_southeast-v1_11
+  - first:
+      213: 993918250432423515
+    second: Tg-iso_run_southeast-v1_12
+  - first:
+      213: 8937925386400889567
+    second: Tg-iso_run_southeast-v1_13
+  - first:
+      213: -8357635046156454659
+    second: Tg-iso_run_southeast-v1_14
+  - first:
+      213: 6657615305648169386
+    second: Tg-iso_run_southeast-v1_15
+  - first:
+      213: 2747150666530239255
+    second: Tg-iso_run_southeast-v1_16
+  - first:
+      213: -3430651143183362266
+    second: Tg-iso_run_southeast-v1_17
+  - first:
+      213: -4166500540485026925
+    second: Tg-iso_run_southeast-v1_18
+  - first:
+      213: -3359123340362369857
+    second: Tg-iso_run_southeast-v1_19
+  - first:
+      213: 8326404278175651326
+    second: Tg-iso_run_southeast-v1_20
+  - first:
+      213: -7634048586363757197
+    second: Tg-iso_run_southeast-v1_21
+  - first:
+      213: 3614153041415269436
+    second: Tg-iso_run_southeast-v1_22
+  - first:
+      213: -7037835581883387098
+    second: Tg-iso_run_southeast-v1_23
+  - first:
+      213: -1204369373393769422
+    second: Tg-iso_run_southeast-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1052
+        width: 165
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7a016b5d53e1120800000000000000
+      internalID: 2386404044551792548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_1
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1059
+        width: 154
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6ba2db40c6831a0800000000000000
+      internalID: -6829590067297995030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_2
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1070
+        width: 152
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cf1198d58cb8260800000000000000
+      internalID: 7100989541536889928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_3
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 1064
+        width: 168
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a09ff3c55587010800000000000000
+      internalID: 1186792356510763654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1054
+        width: 170
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769e4a5fd26c06340800000000000000
+      internalID: 4855098299002448231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_5
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 805
+        width: 157
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d70097ede591b300800000000000000
+      internalID: 266158702016333784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_6
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 810
+        width: 154
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848e25d604450d480800000000000000
+      internalID: -8876502229858457528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_7
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 805
+        width: 175
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e65546b6a395010800000000000000
+      internalID: 1178037010453327467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_8
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 797
+        width: 177
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4321bc1117630120800000000000000
+      internalID: 2378858351375229770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 801
+        width: 156
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2856e6817ff7a0ac0800000000000000
+      internalID: -3888154629037464190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_10
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 559
+        width: 154
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432a43039f1487320800000000000000
+      internalID: 2555865327044174388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_11
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 553
+        width: 168
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8890b8f8bc1b740800000000000000
+      internalID: 5166134064944089329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_12
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 543
+        width: 171
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b566dccf16b1bcd00800000000000000
+      internalID: 993918250432423515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_13
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 548
+        width: 158
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdafe55a8c3e90c70800000000000000
+      internalID: 8937925386400889567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 555
+        width: 156
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df43d77c437b30c80800000000000000
+      internalID: -8357635046156454659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 293
+        width: 172
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1ec50d8d9946c50800000000000000
+      internalID: 6657615305648169386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_16
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 284
+        width: 179
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7133307e9f6df1620800000000000000
+      internalID: 2747150666530239255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_17
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 288
+        width: 157
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627944e26f0e360d0800000000000000
+      internalID: -3430651143183362266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_18
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 303
+        width: 154
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bbaef55dd9d26c0800000000000000
+      internalID: -4166500540485026925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 297
+        width: 168
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb43afc8e1ff161d0800000000000000
+      internalID: -3359123340362369857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_20
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 32
+        width: 171
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5d3f863945d8370800000000000000
+      internalID: 8326404278175651326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_21
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 37
+        width: 158
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d17b3f1496e0690800000000000000
+      internalID: -7634048586363757197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_22
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 43
+        width: 156
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c6475ea0d082230800000000000000
+      internalID: 3614153041415269436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_23
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 37
+        width: 171
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6237c3a83d5945e90800000000000000
+      internalID: -7037835581883387098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tg-iso_run_southeast-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 33
+        width: 178
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c21889f68394fe0800000000000000
+      internalID: -1204369373393769422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tg-iso_run_southeast-v1_0: 2386404044551792548
+      Tg-iso_run_southeast-v1_1: -6829590067297995030
+      Tg-iso_run_southeast-v1_10: 2555865327044174388
+      Tg-iso_run_southeast-v1_11: 5166134064944089329
+      Tg-iso_run_southeast-v1_12: 993918250432423515
+      Tg-iso_run_southeast-v1_13: 8937925386400889567
+      Tg-iso_run_southeast-v1_14: -8357635046156454659
+      Tg-iso_run_southeast-v1_15: 6657615305648169386
+      Tg-iso_run_southeast-v1_16: 2747150666530239255
+      Tg-iso_run_southeast-v1_17: -3430651143183362266
+      Tg-iso_run_southeast-v1_18: -4166500540485026925
+      Tg-iso_run_southeast-v1_19: -3359123340362369857
+      Tg-iso_run_southeast-v1_2: 7100989541536889928
+      Tg-iso_run_southeast-v1_20: 8326404278175651326
+      Tg-iso_run_southeast-v1_21: -7634048586363757197
+      Tg-iso_run_southeast-v1_22: 3614153041415269436
+      Tg-iso_run_southeast-v1_23: -7037835581883387098
+      Tg-iso_run_southeast-v1_24: -1204369373393769422
+      Tg-iso_run_southeast-v1_3: 1186792356510763654
+      Tg-iso_run_southeast-v1_4: 4855098299002448231
+      Tg-iso_run_southeast-v1_5: 266158702016333784
+      Tg-iso_run_southeast-v1_6: -8876502229858457528
+      Tg-iso_run_southeast-v1_7: 1178037010453327467
+      Tg-iso_run_southeast-v1_8: 2378858351375229770
+      Tg-iso_run_southeast-v1_9: -3888154629037464190
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

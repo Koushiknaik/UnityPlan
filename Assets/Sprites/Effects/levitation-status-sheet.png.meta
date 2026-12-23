@@ -1,0 +1,1667 @@
+fileFormatVersion: 2
+guid: 061239c8cc4942e4aa6949d9cdf514e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6602928334252755906
+    second: levitation-status-sheet_0
+  - first:
+      213: -6235136127212564122
+    second: levitation-status-sheet_1
+  - first:
+      213: 2095327133440933149
+    second: levitation-status-sheet_2
+  - first:
+      213: 5664254902276667284
+    second: levitation-status-sheet_3
+  - first:
+      213: 1881664998659910931
+    second: levitation-status-sheet_4
+  - first:
+      213: 8093629218765353296
+    second: levitation-status-sheet_5
+  - first:
+      213: 7742974293204820140
+    second: levitation-status-sheet_6
+  - first:
+      213: -8688103002956757327
+    second: levitation-status-sheet_7
+  - first:
+      213: 8025886129724819697
+    second: levitation-status-sheet_8
+  - first:
+      213: -5444399073212875327
+    second: levitation-status-sheet_9
+  - first:
+      213: -7216729680547024246
+    second: levitation-status-sheet_10
+  - first:
+      213: 8369963207765715910
+    second: levitation-status-sheet_11
+  - first:
+      213: -8099359721607685471
+    second: levitation-status-sheet_12
+  - first:
+      213: 6572572746110057675
+    second: levitation-status-sheet_13
+  - first:
+      213: -8076370085631745720
+    second: levitation-status-sheet_14
+  - first:
+      213: -4412186594097923798
+    second: levitation-status-sheet_15
+  - first:
+      213: -7213511764378951057
+    second: levitation-status-sheet_16
+  - first:
+      213: 2611250190164541682
+    second: levitation-status-sheet_17
+  - first:
+      213: -8004825229958223801
+    second: levitation-status-sheet_18
+  - first:
+      213: 8686909068464103059
+    second: levitation-status-sheet_19
+  - first:
+      213: -3502489400835020262
+    second: levitation-status-sheet_20
+  - first:
+      213: 980851196509505363
+    second: levitation-status-sheet_21
+  - first:
+      213: -3333730944615323114
+    second: levitation-status-sheet_22
+  - first:
+      213: -3404133098670982918
+    second: levitation-status-sheet_23
+  - first:
+      213: -3394895905212828034
+    second: levitation-status-sheet_24
+  - first:
+      213: 1725774328150784617
+    second: levitation-status-sheet_25
+  - first:
+      213: 738441426333571231
+    second: levitation-status-sheet_26
+  - first:
+      213: -8334053083644163724
+    second: levitation-status-sheet_27
+  - first:
+      213: -8468992640807981918
+    second: levitation-status-sheet_28
+  - first:
+      213: -6409026811746453213
+    second: levitation-status-sheet_29
+  - first:
+      213: -4519680555955829573
+    second: levitation-status-sheet_30
+  - first:
+      213: 8646615962099543969
+    second: levitation-status-sheet_31
+  - first:
+      213: 5161930339667366046
+    second: levitation-status-sheet_32
+  - first:
+      213: 8513317249262118191
+    second: levitation-status-sheet_33
+  - first:
+      213: 3360309076389488401
+    second: levitation-status-sheet_34
+  - first:
+      213: 1936745253844506090
+    second: levitation-status-sheet_35
+  - first:
+      213: -324026502733423646
+    second: levitation-status-sheet_36
+  - first:
+      213: 396319577480834163
+    second: levitation-status-sheet_37
+  - first:
+      213: 4120053166949781713
+    second: levitation-status-sheet_38
+  - first:
+      213: 3901939217426589481
+    second: levitation-status-sheet_39
+  - first:
+      213: -6720160467802178492
+    second: levitation-status-sheet_40
+  - first:
+      213: -6822086777452384434
+    second: levitation-status-sheet_41
+  - first:
+      213: 3952922962211352958
+    second: levitation-status-sheet_42
+  - first:
+      213: -3517021157816708478
+    second: levitation-status-sheet_43
+  - first:
+      213: -4337997439129698293
+    second: levitation-status-sheet_44
+  - first:
+      213: -8068140495230773770
+    second: levitation-status-sheet_45
+  - first:
+      213: 9181625421191117018
+    second: levitation-status-sheet_46
+  - first:
+      213: 541941870148811423
+    second: levitation-status-sheet_47
+  - first:
+      213: -7369247229764464284
+    second: levitation-status-sheet_48
+  - first:
+      213: 160235045091631150
+    second: levitation-status-sheet_49
+  - first:
+      213: -3658300351008943175
+    second: levitation-status-sheet_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: levitation-status-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2912
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34b08fe9afad54a0800000000000000
+      internalID: -6602928334252755906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 2912
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6615a4b3ab85879a0800000000000000
+      internalID: -6235136127212564122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2912
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1dfbf42de8141d10800000000000000
+      internalID: 2095327133440933149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 2912
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4973777b2d97b9e40800000000000000
+      internalID: 5664254902276667284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 2912
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31de867c8540d1a10800000000000000
+      internalID: 1881664998659910931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 2912
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0513b3084e8525070800000000000000
+      internalID: 8093629218765353296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 2912
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0647b7812947b60800000000000000
+      internalID: 7742974293204820140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 2912
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b602c0b958ad6780800000000000000
+      internalID: -8688103002956757327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2496
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edbc70b86935a694abdccfcc0f0bb3ce
+      internalID: 8025886129724819697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 2496
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d355eb908e96649b4d72503fee815e
+      internalID: -5444399073212875327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2496
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16aaac3e01d5d4a4396e150834207de3
+      internalID: -7216729680547024246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 2496
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b7b8baba19d1341896ffcac502ec13
+      internalID: 8369963207765715910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 2496
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a941c74a7962681409c12ded84c89655
+      internalID: -8099359721607685471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 2496
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d6ddd6fa28fb54ab16d23f5f529a85
+      internalID: 6572572746110057675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 2496
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316cb58e0e01a7042bcd76bae80e924c
+      internalID: -8076370085631745720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 2496
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190e0c44975a6f84f94f82be3b513d9c
+      internalID: -4412186594097923798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2080
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6249296ce7209ce40be2e92620839e0b
+      internalID: -7213511764378951057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 2080
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a24b08dfeed4c547bf074b05ef7054a
+      internalID: 2611250190164541682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2080
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ebf14565fa04584a8752d810b38388b
+      internalID: -8004825229958223801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 2080
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87c0540c6941e4b438c909e44535b7de
+      internalID: 8686909068464103059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 2080
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89ceed533f05c754ba43e53e0a9f90d3
+      internalID: -3502489400835020262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 2080
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffdce7ea06ca7c9499a1a0b68a25d3eb
+      internalID: 980851196509505363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 2080
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a3c1a48b6883146b87461c47697656
+      internalID: -3333730944615323114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 2080
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82522ce3728a4984ca0c2183456493cc
+      internalID: -3404133098670982918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1664
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd7c62dd306671442a087b5711813d2c
+      internalID: -3394895905212828034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 1664
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e5e10492fb29d49910d9a5aa0a9448
+      internalID: 1725774328150784617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1664
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f233f8df8101334990a45120de61aef
+      internalID: 738441426333571231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1664
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ab3791169427640b2e3b550fad965e
+      internalID: -8334053083644163724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1664
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a624c3b9209ec64e80cb2027438e716
+      internalID: -8468992640807981918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1664
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09d403e11919aaf4d84884fcb7023867
+      internalID: -6409026811746453213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 1664
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 172aeab94da43fb43af05d82c52d215c
+      internalID: -4519680555955829573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1664
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cd43090357f8b74f8aba6b06a2b5dfd
+      internalID: 8646615962099543969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba3bda64bf4e9542afdb32a1082e191
+      internalID: 5161930339667366046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 1248
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cf666ede58bb4f41b01d8acd04255af
+      internalID: 8513317249262118191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1248
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1307fe9500f3cbe40b438957ad784957
+      internalID: 3360309076389488401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1248
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d97bb922475fb1439b7c4906018f602
+      internalID: 1936745253844506090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1248
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6a16307ff2c98048b114de7935ae5cd
+      internalID: -324026502733423646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1248
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88bd64e25bdfe064bbd35f08f4a5a614
+      internalID: 396319577480834163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 1248
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c1c128c9bcca249a2ea85bac2341fc
+      internalID: 4120053166949781713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1248
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9845ca246ad8f034dbd1f3e0e4e01aaa
+      internalID: 3901939217426589481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcd2dee773b299340b6b97ee9c4a26ec
+      internalID: -6720160467802178492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_41
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 832
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d722e3f497d0a4fa162577614107f9
+      internalID: -6822086777452384434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_42
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 832
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80071f5cc1710964ca7c400512081221
+      internalID: 3952922962211352958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_43
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 832
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be7b4870137f66c4886ea4fca7d31621
+      internalID: -3517021157816708478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_44
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 832
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27cd79a65370b954fa8797564aea5da2
+      internalID: -4337997439129698293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 832
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab69e301793b29341bd6adaea39c8561
+      internalID: -8068140495230773770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 832
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62695f812d5884e4ebe21b0d88bd82de
+      internalID: 9181625421191117018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 832
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28fdc580f59ec9744a621a6d5d258ce7
+      internalID: 541941870148811423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d76b01c491fde24c849fbd5d707e197
+      internalID: -7369247229764464284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_49
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 416
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb468a8830a3393459b906af4c4ff19b
+      internalID: 160235045091631150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_50
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 416
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f45c2f000e6ef47b3b03428fb2d8d3
+      internalID: -3658300351008943175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_51
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 416
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f20cd84f8c1fa42acfe0e24030d082
+      internalID: -1383788297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_52
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 416
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31451840ff8a38e458ab021ca0d31326
+      internalID: -990740733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_53
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 416
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c4a3c0e8c05e8459e8ca410a0a48d4
+      internalID: -2074534862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 416
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74e5c221a8309d6438796fe447bca539
+      internalID: -1451895118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_55
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 416
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 325abde50dac5894eb8312055f25c234
+      internalID: -2131421980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acba85b1122dd1b4e9a9a0f882cf8c96
+      internalID: -850395155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_57
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 0
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0208d659c27887a4b9ae81bfca190b7e
+      internalID: 825048055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_58
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 0
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156524d2d8f03c64f9cfac72be782ed9
+      internalID: 746233192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: levitation-status-sheet_59
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 0
+        width: 236
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d43145b1f4e9f664286f10d3a3d1263f
+      internalID: -1488712122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1af8ce68ca0e86e4db0c10c8420c88f7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":236.0,"y":416.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      levitation-status-sheet_0: -6602928334252755906
+      levitation-status-sheet_1: -6235136127212564122
+      levitation-status-sheet_10: -7216729680547024246
+      levitation-status-sheet_11: 8369963207765715910
+      levitation-status-sheet_12: -8099359721607685471
+      levitation-status-sheet_13: 6572572746110057675
+      levitation-status-sheet_14: -8076370085631745720
+      levitation-status-sheet_15: -4412186594097923798
+      levitation-status-sheet_16: -7213511764378951057
+      levitation-status-sheet_17: 2611250190164541682
+      levitation-status-sheet_18: -8004825229958223801
+      levitation-status-sheet_19: 8686909068464103059
+      levitation-status-sheet_2: 2095327133440933149
+      levitation-status-sheet_20: -3502489400835020262
+      levitation-status-sheet_21: 980851196509505363
+      levitation-status-sheet_22: -3333730944615323114
+      levitation-status-sheet_23: -3404133098670982918
+      levitation-status-sheet_24: -3394895905212828034
+      levitation-status-sheet_25: 1725774328150784617
+      levitation-status-sheet_26: 738441426333571231
+      levitation-status-sheet_27: -8334053083644163724
+      levitation-status-sheet_28: -8468992640807981918
+      levitation-status-sheet_29: -6409026811746453213
+      levitation-status-sheet_3: 5664254902276667284
+      levitation-status-sheet_30: -4519680555955829573
+      levitation-status-sheet_31: 8646615962099543969
+      levitation-status-sheet_32: 5161930339667366046
+      levitation-status-sheet_33: 8513317249262118191
+      levitation-status-sheet_34: 3360309076389488401
+      levitation-status-sheet_35: 1936745253844506090
+      levitation-status-sheet_36: -324026502733423646
+      levitation-status-sheet_37: 396319577480834163
+      levitation-status-sheet_38: 4120053166949781713
+      levitation-status-sheet_39: 3901939217426589481
+      levitation-status-sheet_4: 1881664998659910931
+      levitation-status-sheet_40: -6720160467802178492
+      levitation-status-sheet_41: -6822086777452384434
+      levitation-status-sheet_42: 3952922962211352958
+      levitation-status-sheet_43: -3517021157816708478
+      levitation-status-sheet_44: -4337997439129698293
+      levitation-status-sheet_45: -8068140495230773770
+      levitation-status-sheet_46: 9181625421191117018
+      levitation-status-sheet_47: 541941870148811423
+      levitation-status-sheet_48: -7369247229764464284
+      levitation-status-sheet_49: 160235045091631150
+      levitation-status-sheet_5: 8093629218765353296
+      levitation-status-sheet_50: -3658300351008943175
+      levitation-status-sheet_51: -1383788297
+      levitation-status-sheet_52: -990740733
+      levitation-status-sheet_53: -2074534862
+      levitation-status-sheet_54: -1451895118
+      levitation-status-sheet_55: -2131421980
+      levitation-status-sheet_56: -850395155
+      levitation-status-sheet_57: 825048055
+      levitation-status-sheet_58: 746233192
+      levitation-status-sheet_59: -1488712122
+      levitation-status-sheet_6: 7742974293204820140
+      levitation-status-sheet_7: -8688103002956757327
+      levitation-status-sheet_8: 8025886129724819697
+      levitation-status-sheet_9: -5444399073212875327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

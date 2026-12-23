@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba3e765d00adc694fa5d49cb61fc1ad6, type: 3}
+  m_Name: Slime_Aqual
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  rarity: 1
+  defense: 25
+  monsterID: Slime_Aqua_Monster
+  monsterName: Aqua Slime
+  description: 
+  icon: {fileID: 357006442158401228, guid: ac5a9de26894b8a4f878dfd0f6c2141c, type: 3}
+  monsterPrefab: {fileID: 7003585354298590222, guid: df2a56cad4f019848be3caf9dbef0dc3, type: 3}
+  monsterLevel: 1
+  maxHealth: 150
+  damage: 7
+  walkSpeed: 1.2
+  runSpeed: 1.5
+  moveSpeed: 2
+  detectionRange: 5
+  attackRange: 1
+  attackCooldown: 1
+  attackImpactProgress: 0.5
+  attackPreparationProgress: 0.2
+  lungeStopDistance: 0.65
+  attackStyle: 1
+  lungeDistance: 1
+  patrolRadius: 3
+  patrolWaitTime: 2
+  monsterCardPrefab: {fileID: 3007387528738078327, guid: 02c804b729d8f4544bfd3912b538a456, type: 3}
+  monsterCardItem: {fileID: 11400000, guid: 96e3788d2189e3f449665f10207951c9, type: 2}
+  cardLifetime: 30
+  materialDropTable:
+  - materialItem: {fileID: 11400000, guid: bdc9d1b1215550e4f83bcc1f51bbdbc6, type: 2}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 3
+  - materialItem: {fileID: 11400000, guid: d0ec16ba57d43b740ba8cb63de667e25, type: 2}
+    dropChance: 40
+    minQuantity: 1
+    maxQuantity: 2
+  - materialItem: {fileID: 11400000, guid: c084a9bf2885b434e9fcbe00034c6512, type: 2}
+    dropChance: 15
+    minQuantity: 1
+    maxQuantity: 1
+  displaySprite: {fileID: -4205987409791849935, guid: 94aae6d02bbb3ae4587ccd5d2fb6ff1d, type: 3}
+  element: 0
+  monsterType: Beast
+  growthRank: C
+  speed: 10
+  criticalChance: 9.6
+  criticalDamage: 150
+  maxLevel: 80
+  requiredExperience: 100
+  skillDescription: 
+  learnableSkills:
+  - skillData: {fileID: 11400000, guid: 2914e929e50d65d479ad0fb425baf7e7, type: 2}
+    requiredMonsterLevel: 1
+  - skillData: {fileID: 11400000, guid: 78f40a0a1bbb9dd4399c8c148eeb24b3, type: 2}
+    requiredMonsterLevel: 1
+  - skillData: {fileID: 11400000, guid: be028edf1c8925d4692bf4c0b9b58992, type: 2}
+    requiredMonsterLevel: 1
+  - skillData: {fileID: 11400000, guid: 039453f38ea5f0748aaac349f8233220, type: 2}
+    requiredMonsterLevel: 1
+  - skillData: {fileID: 11400000, guid: 3b1c29a445181654a82c632f5ca89889, type: 2}
+    requiredMonsterLevel: 2
+  companionPrefab: {fileID: 7003585354298590222, guid: df2a56cad4f019848be3caf9dbef0dc3, type: 3}
+  evolutionPaths: []
+  wildStatGrowthPercent: 10

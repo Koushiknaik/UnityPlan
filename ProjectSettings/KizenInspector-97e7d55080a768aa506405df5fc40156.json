@@ -1,0 +1,85 @@
+{
+    "key": "Assembly-CSharp/MonsterCollection",
+    "title": "Monsters",
+    "description": "",
+    "accent": {
+        "r": 0.34451761841773987,
+        "g": 0.9245283007621765,
+        "b": 0.7994279861450195,
+        "a": 1.0
+    },
+    "spacing": 3,
+    "width": 8,
+    "enabled": true,
+    "rows": [
+        {
+            "path": "maxMonsters",
+            "label": "",
+            "tab": "",
+            "group": "",
+            "hint": "",
+            "note": "",
+            "condition": "",
+            "hidden": false,
+            "locked": false,
+            "slider": false,
+            "invert": false,
+            "highlight": false,
+            "min": 0.0,
+            "max": 100.0,
+            "tint": {
+                "r": 0.25,
+                "g": 0.7300000190734863,
+                "b": 0.9399999976158142,
+                "a": 1.0
+            },
+            "space": 0
+        },
+        {
+            "path": "ownedMonsters",
+            "label": "",
+            "tab": "",
+            "group": "",
+            "hint": "",
+            "note": "",
+            "condition": "",
+            "hidden": false,
+            "locked": false,
+            "slider": false,
+            "invert": false,
+            "highlight": false,
+            "min": 0.0,
+            "max": 100.0,
+            "tint": {
+                "r": 0.25,
+                "g": 0.7300000190734863,
+                "b": 0.9399999976158142,
+                "a": 1.0
+            },
+            "space": 0
+        },
+        {
+            "path": "monsterSummoner",
+            "label": "",
+            "tab": "",
+            "group": "",
+            "hint": "",
+            "note": "",
+            "condition": "",
+            "hidden": false,
+            "locked": false,
+            "slider": false,
+            "invert": false,
+            "highlight": false,
+            "min": 0.0,
+            "max": 100.0,
+            "tint": {
+                "r": 0.25,
+                "g": 0.7300000190734863,
+                "b": 0.9399999976158142,
+                "a": 1.0
+            },
+            "space": 0
+        }
+    ]
+}

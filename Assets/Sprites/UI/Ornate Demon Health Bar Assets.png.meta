@@ -1,0 +1,316 @@
+fileFormatVersion: 2
+guid: 1050093d9e113ae44aa73a96a6b4c975
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3232721922547776781
+    second: Ornate Demon Health Bar Assets_0
+  - first:
+      213: -7008269509028433551
+    second: Ornate Demon Health Bar Assets_1
+  - first:
+      213: -7620670073659464354
+    second: Ornate Demon Health Bar Assets_2
+  - first:
+      213: -9114914988558741388
+    second: Ornate Demon Health Bar Assets_3
+  - first:
+      213: -6047980271416348509
+    second: Ornate Demon Health Bar Assets_4
+  - first:
+      213: -8094514425300713770
+    second: Ornate Demon Health Bar Assets_5
+  - first:
+      213: -4265788570360671610
+    second: Ornate Demon Health Bar Assets_6
+  - first:
+      213: -4641680980362355918
+    second: Ornate Demon Health Bar Assets_7
+  - first:
+      213: 1951418020823734441
+    second: Ornate Demon Health Bar Assets_8
+  - first:
+      213: 5010032270768573260
+    second: Ornate Demon Health Bar Assets_9
+  - first:
+      213: -9153102252344429929
+    second: Ornate Demon Health Bar Assets_10
+  - first:
+      213: -6512260869019993762
+    second: Ornate Demon Health Bar Assets_11
+  - first:
+      213: -187548596128235912
+    second: Ornate Demon Health Bar Assets_12
+  - first:
+      213: 7984028184704662066
+    second: Ornate Demon Health Bar Assets_13
+  - first:
+      213: -4071001288586947468
+    second: Ornate Demon Health Bar Assets_14
+  - first:
+      213: -135892116364016421
+    second: Ornate Demon Health Bar Assets_15
+  - first:
+      213: 3512069293427126589
+    second: Ornate Demon Health Bar Assets_16
+  - first:
+      213: -5332243718394483023
+    second: Ornate Demon Health Bar Assets_17
+  - first:
+      213: -6125422684848989460
+    second: Ornate Demon Health Bar Assets_18
+  - first:
+      213: 5615513485952856232
+    second: Ornate Demon Health Bar Assets_19
+  - first:
+      213: -2311905205884022068
+    second: Ornate Demon Health Bar Assets_20
+  - first:
+      213: 5094848606677544960
+    second: Ornate Demon Health Bar Assets_21
+  - first:
+      213: -1309255800758445925
+    second: Ornate Demon Health Bar Assets_22
+  - first:
+      213: 4908244366774939537
+    second: Ornate Demon Health Bar Assets_23
+  - first:
+      213: -3047462095999504330
+    second: Ornate Demon Health Bar Assets_24
+  - first:
+      213: 1430275277956011330
+    second: Ornate Demon Health Bar Assets_25
+  - first:
+      213: -5284646500404389294
+    second: Ornate Demon Health Bar Assets_26
+  - first:
+      213: -9042737484037408889
+    second: Ornate Demon Health Bar Assets_27
+  - first:
+      213: -6987660775809615450
+    second: Ornate Demon Health Bar Assets_28
+  - first:
+      213: 2950707816366446932
+    second: Ornate Demon Health Bar Assets_29
+  - first:
+      213: 691490573034622203
+    second: Ornate Demon Health Bar Assets_30
+  - first:
+      213: 1940850067811453504
+    second: Ornate Demon Health Bar Assets_31
+  - first:
+      213: 8403684825418693160
+    second: Ornate Demon Health Bar Assets_32
+  - first:
+      213: -1001642726522393974
+    second: Ornate Demon Health Bar Assets_33
+  - first:
+      213: 788353136293486067
+    second: Ornate Demon Health Bar Assets_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ornate Demon Health Bar Assets_0
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 39
+        width: 2011
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0df31bf57fecdc20800000000000000
+      internalID: 3232721922547776781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Demon Health Bar Assets_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 254
+        width: 2097
+        height: 470
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171b8205300adbe90800000000000000
+      internalID: -7008269509028433551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4a3a35d2f3314b342b07b082ad7a7840
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ornate Demon Health Bar Assets_0: 3232721922547776781
+      Ornate Demon Health Bar Assets_1: -7008269509028433551
+      Ornate Demon Health Bar Assets_10: -9153102252344429929
+      Ornate Demon Health Bar Assets_11: -6512260869019993762
+      Ornate Demon Health Bar Assets_12: -187548596128235912
+      Ornate Demon Health Bar Assets_13: 7984028184704662066
+      Ornate Demon Health Bar Assets_14: -4071001288586947468
+      Ornate Demon Health Bar Assets_15: -135892116364016421
+      Ornate Demon Health Bar Assets_16: 3512069293427126589
+      Ornate Demon Health Bar Assets_17: -5332243718394483023
+      Ornate Demon Health Bar Assets_18: -6125422684848989460
+      Ornate Demon Health Bar Assets_19: 5615513485952856232
+      Ornate Demon Health Bar Assets_2: -7620670073659464354
+      Ornate Demon Health Bar Assets_20: -2311905205884022068
+      Ornate Demon Health Bar Assets_21: 5094848606677544960
+      Ornate Demon Health Bar Assets_22: -1309255800758445925
+      Ornate Demon Health Bar Assets_23: 4908244366774939537
+      Ornate Demon Health Bar Assets_24: -3047462095999504330
+      Ornate Demon Health Bar Assets_25: 1430275277956011330
+      Ornate Demon Health Bar Assets_26: -5284646500404389294
+      Ornate Demon Health Bar Assets_27: -9042737484037408889
+      Ornate Demon Health Bar Assets_28: -6987660775809615450
+      Ornate Demon Health Bar Assets_29: 2950707816366446932
+      Ornate Demon Health Bar Assets_3: -9114914988558741388
+      Ornate Demon Health Bar Assets_30: 691490573034622203
+      Ornate Demon Health Bar Assets_31: 1940850067811453504
+      Ornate Demon Health Bar Assets_32: 8403684825418693160
+      Ornate Demon Health Bar Assets_33: -1001642726522393974
+      Ornate Demon Health Bar Assets_34: 788353136293486067
+      Ornate Demon Health Bar Assets_4: -6047980271416348509
+      Ornate Demon Health Bar Assets_5: -8094514425300713770
+      Ornate Demon Health Bar Assets_6: -4265788570360671610
+      Ornate Demon Health Bar Assets_7: -4641680980362355918
+      Ornate Demon Health Bar Assets_8: 1951418020823734441
+      Ornate Demon Health Bar Assets_9: 5010032270768573260
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

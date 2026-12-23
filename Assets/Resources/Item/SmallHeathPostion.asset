@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e68c82532143c409856a23888d7e2a, type: 3}
+  m_Name: SmallHeathPostion
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Small Health Potion
+  description: Restores 20% of maximum HP to the player or a living monster.
+  icon: {fileID: -4372545439900675011, guid: e16c7db07214561488308f2e814a14eb, type: 3}
+  itemID: Small_Healt_postion_Item
+  stackable: 1
+  maxStack: 99
+  groundPickupPrefab: {fileID: 271351683529006345, guid: 0dfd0e801604c11448160b098cb8b978, type: 3}
+  monsterData: {fileID: 0}
+  reconstructionTime: 10
+  recoveryType: 1
+  recoveryTarget: 2
+  recoveryPercent: 20
+  itemType: 0
+  canUse: 1
+  canDiscard: 1
+  rarity: 0

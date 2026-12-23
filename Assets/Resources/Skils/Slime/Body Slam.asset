@@ -1,0 +1,166 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6422832905765342821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
+  m_Name: Body Slam - Presentation
+  m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
+  animationName: 
+  castDuration: 0.8
+  impactProgress: 0.5
+  castVFX: {fileID: 0}
+  castVFXDuration: 3
+  hitVFX: {fileID: 0}
+  hitVFXDuration: 0.6
+  expireVFX: {fileID: 0}
+  castSound: {fileID: 0}
+  hitSound: {fileID: 0}
+  expireSound: {fileID: 0}
+--- !u!114 &-6265979488631995650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4828297b2eddee40b5bdc161aa6de4d, type: 3}
+  m_Name: Body Slam - Movement Delivery
+  m_EditorClassIdentifier: Assembly-CSharp::MovementSkillDeliveryData
+  pattern: 0
+  distance: 2
+  stopDistance: 0.65
+  hitRadius: 0.4
+  leapHeight: 1
+  stopOnObstacles: 1
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 128
+--- !u!114 &-4117266799162863336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
+  m_Name: Body Slam - Presentation
+  m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
+  animationName: Attack
+  castDuration: 0.8
+  impactProgress: 0.5
+  castVFX: {fileID: 0}
+  castVFXDuration: 0.5
+  hitVFX: {fileID: 1505677048581242537, guid: 02bd8f3a4f1968c468d0e2f224df57cf, type: 3}
+  hitVFXDuration: 0.6
+  expireVFX: {fileID: 0}
+  castSound: {fileID: 0}
+  hitSound: {fileID: 0}
+  expireSound: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86a79b795ce1b646962e915f91d57bd, type: 3}
+  m_Name: Body Slam
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterSkillData
+  skillID: slime_bodyslam
+  skillName: Body Slam
+  skillIcon: {fileID: -1597355540060518892, guid: 752f49a8fffc7da4a80b307a0e003154, type: 3}
+  allowAutomaticCast: 1
+  autoSkillPriority: 1
+  autoOnlyDuringCombat: 1
+  autoMaxTargetHealthPercent: 100
+  autoMinimumTargets: 1
+  autoRepeatMultiplier: 0.55
+  description: Lunges toward an enemy with its entire body, dealing physical damage before returning to its original position.
+  useModularRuntime: 1
+  targetingProfile: {fileID: 3883149189766393540}
+  deliveryProfile: {fileID: -6265979488631995650}
+  effectProfiles:
+  - effect: {fileID: 2871549652127157649}
+    trigger: 1
+    recipient: 0
+    radius: 2
+    includeCaster: 1
+  presentationProfile: {fileID: -4117266799162863336}
+  skillType: 0
+  element: 0
+  skillEffect: 0
+  attackStyle: 0
+  targetType: 0
+  attackRange: 2
+  cooldown: 4
+  areaRadius: 2
+  basePowerPercent: 100
+  powerIncreasePerLevel: 10
+  maxSkillLevel: 5
+  animationName: 
+  impactProgress: 0.5
+  castDuration: 0.8
+  lungeDistance: 2
+  lungeStopDistance: 0.65
+  skillVFX: {fileID: 0}
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 8
+  projectileTravelDistance: 6
+  healBasePercent: 20
+  healPercentPerLevel: 5
+  autoHealThresholdPercent: 50
+  hitVFX: {fileID: 0}
+  hitEffectDuration: 0.6
+  effectDuration: 3
+  baseUpgradeCost: 1000
+--- !u!114 &2871549652127157649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a3c64e249d9ea468de062604354c55, type: 3}
+  m_Name: Body Slam - Damage Effect
+  m_EditorClassIdentifier: Assembly-CSharp::DamageSkillEffectData
+  scale: 0
+  baseAmount: 120
+  amountPerLevel: 10
+  useSkillElement: 1
+  element: 0
+  canCrit: 1
+  ignoreDefense: 0
+--- !u!114 &3883149189766393540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
+  m_Name: Body Slam - Targeting
+  m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
+  aimMode: 1
+  targetTeam: 0
+  priority: 0
+  castRange: 2.5
+  requiresLineOfSight: 1
+  includeCaster: 0
+  allowCastWithoutTarget: 1

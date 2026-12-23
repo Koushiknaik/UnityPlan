@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 72a31b5e944990742a962be7b2f9c19e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 720668180226384724
+    second: Glossy Neon Green Health Ring_0
+  - first:
+      213: 4399489157055344977
+    second: Glossy Neon Green Health Ring_1
+  - first:
+      213: 7360368878325374524
+    second: Glossy Neon Green Health Ring_2
+  - first:
+      213: -5932189414441929946
+    second: Glossy Neon Green Health Ring_3
+  - first:
+      213: -3921347705296646031
+    second: Glossy Neon Green Health Ring_4
+  - first:
+      213: 9015947389797110178
+    second: Glossy Neon Green Health Ring_5
+  - first:
+      213: 9125908886830914694
+    second: Glossy Neon Green Health Ring_6
+  - first:
+      213: 1793366266031379072
+    second: Glossy Neon Green Health Ring_7
+  - first:
+      213: 1367433763777916554
+    second: Glossy Neon Green Health Ring_8
+  - first:
+      213: -7919745930899917394
+    second: Glossy Neon Green Health Ring_9
+  - first:
+      213: 3975975476682145283
+    second: Glossy Neon Green Health Ring_10
+  - first:
+      213: 7594161111016901554
+    second: Glossy Neon Green Health Ring_11
+  - first:
+      213: -1131697680348966150
+    second: Glossy Neon Green Health Ring_12
+  - first:
+      213: 7048409494558938970
+    second: Glossy Neon Green Health Ring_13
+  - first:
+      213: 2974950030074067299
+    second: Glossy Neon Green Health Ring_14
+  - first:
+      213: 7152858717995345968
+    second: Glossy Neon Green Health Ring_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1245
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453225344e3500a00800000000000000
+      internalID: 720668180226384724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_1
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1189
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151777f24102e0d30800000000000000
+      internalID: 4399489157055344977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_2
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1191
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e9c687f78452660800000000000000
+      internalID: 7360368878325374524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_3
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 907
+        width: 178
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6233bdb5821acada0800000000000000
+      internalID: -5932189414441929946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_4
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 966
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1701009c9039499c0800000000000000
+      internalID: -3921347705296646031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_5
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 815
+        width: 72
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1977ae1641f1d70800000000000000
+      internalID: 9015947389797110178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_6
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 785
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c132c08cdb5ae70800000000000000
+      internalID: 9125908886830914694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_7
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 753
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08218f60e1153e810800000000000000
+      internalID: 1793366266031379072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_8
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 665
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eabdf53c91af210800000000000000
+      internalID: 1367433763777916554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_9
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 505
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea57d555909671290800000000000000
+      internalID: -7919745930899917394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_10
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 451
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ebd4361a08d2730800000000000000
+      internalID: 3975975476682145283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_11
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 397
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb8f3d7b41e36960800000000000000
+      internalID: 7594161111016901554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_12
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 385
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af29aa9a4f66b40f0800000000000000
+      internalID: -1131697680348966150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_13
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 407
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a571daa571bf0d160800000000000000
+      internalID: 7048409494558938970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_14
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 133
+        width: 144
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3693a175a45294920800000000000000
+      internalID: 2974950030074067299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Neon Green Health Ring_15
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 15
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0382ba64b1f044360800000000000000
+      internalID: 7152858717995345968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glossy Neon Green Health Ring_0: 720668180226384724
+      Glossy Neon Green Health Ring_1: 4399489157055344977
+      Glossy Neon Green Health Ring_10: 3975975476682145283
+      Glossy Neon Green Health Ring_11: 7594161111016901554
+      Glossy Neon Green Health Ring_12: -1131697680348966150
+      Glossy Neon Green Health Ring_13: 7048409494558938970
+      Glossy Neon Green Health Ring_14: 2974950030074067299
+      Glossy Neon Green Health Ring_15: 7152858717995345968
+      Glossy Neon Green Health Ring_2: 7360368878325374524
+      Glossy Neon Green Health Ring_3: -5932189414441929946
+      Glossy Neon Green Health Ring_4: -3921347705296646031
+      Glossy Neon Green Health Ring_5: 9015947389797110178
+      Glossy Neon Green Health Ring_6: 9125908886830914694
+      Glossy Neon Green Health Ring_7: 1793366266031379072
+      Glossy Neon Green Health Ring_8: 1367433763777916554
+      Glossy Neon Green Health Ring_9: -7919745930899917394
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

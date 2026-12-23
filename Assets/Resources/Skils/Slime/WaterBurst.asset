@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7173244650374296421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9a129a2561e08e499efe9a9d1a8147a, type: 3}
+  m_Name: WaterBurst - Area Delivery
+  m_EditorClassIdentifier: Assembly-CSharp::AreaSkillDeliveryData
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  shape: 0
+  origin: 0
+  radius: 2.5
+  innerRadius: 0
+  coneAngle: 90
+  length: 4
+  width: 1
+  activation: 0
+  delay: 0
+  duration: 0
+  tickInterval: 0.5
+  followOrigin: 0
+  expandOverTime: 0
+  startRadius: 0
+  maxTargets: 0
+  requireClearPath: 1
+--- !u!114 &-6430716920458719038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a3c64e249d9ea468de062604354c55, type: 3}
+  m_Name: WaterBurst - Damage Effect
+  m_EditorClassIdentifier: Assembly-CSharp::DamageSkillEffectData
+  scale: 0
+  baseAmount: 120
+  amountPerLevel: 15
+  useSkillElement: 1
+  element: 0
+  canCrit: 1
+  ignoreDefense: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86a79b795ce1b646962e915f91d57bd, type: 3}
+  m_Name: WaterBurst
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterSkillData
+  skillID: slime_water_burst
+  skillName: Water Burst
+  skillIcon: {fileID: 21300000, guid: 9427d41b4d54a2748a4e8931a9acadca, type: 3}
+  allowAutomaticCast: 1
+  autoSkillPriority: 1
+  autoOnlyDuringCombat: 1
+  autoMaxTargetHealthPercent: 100
+  autoMinimumTargets: 2
+  autoRepeatMultiplier: 0.55
+  description: Releases a burst of water, dealing damage to all nearby enemies.
+  useModularRuntime: 1
+  targetingProfile: {fileID: 227749125029839387}
+  deliveryProfile: {fileID: -7173244650374296421}
+  effectProfiles:
+  - effect: {fileID: -6430716920458719038}
+    trigger: 1
+    recipient: 0
+    radius: 2
+    includeCaster: 1
+  presentationProfile: {fileID: 7212590361321346471}
+  skillType: 0
+  element: 0
+  skillEffect: 0
+  attackStyle: 0
+  targetType: 0
+  attackRange: 2
+  cooldown: 3
+  areaRadius: 2
+  basePowerPercent: 100
+  powerIncreasePerLevel: 10
+  maxSkillLevel: 5
+  animationName: 
+  impactProgress: 0.5
+  castDuration: 0.8
+  lungeDistance: 2
+  lungeStopDistance: 0.65
+  skillVFX: {fileID: 0}
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 8
+  projectileTravelDistance: 6
+  healBasePercent: 20
+  healPercentPerLevel: 5
+  autoHealThresholdPercent: 50
+  hitVFX: {fileID: 0}
+  hitEffectDuration: 0.6
+  effectDuration: 3
+  baseUpgradeCost: 1000
+--- !u!114 &227749125029839387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
+  m_Name: WaterBurst - Targeting
+  m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
+  aimMode: 1
+  targetTeam: 0
+  priority: 1
+  castRange: 2.5
+  requiresLineOfSight: 1
+  includeCaster: 0
+  allowCastWithoutTarget: 1
+--- !u!114 &7212590361321346471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
+  m_Name: WaterBurst - Presentation
+  m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
+  animationName: Attack
+  castDuration: 0.8
+  impactProgress: 0.5
+  castVFX: {fileID: 0}
+  castVFXDuration: 3
+  hitVFX: {fileID: 8215792213403483688, guid: ac6c4c27ec318f945af363be3dfef111, type: 3}
+  hitVFXDuration: 0.6
+  expireVFX: {fileID: 0}
+  castSound: {fileID: 0}
+  hitSound: {fileID: 0}
+  expireSound: {fileID: 0}

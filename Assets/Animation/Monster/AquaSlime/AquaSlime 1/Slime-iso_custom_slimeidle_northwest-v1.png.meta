@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: a1942961ec3d1b44fbd0b6e92237de58
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6932360990377325310
+    second: Slime-iso_custom_slimeidle_northwest-v1_0
+  - first:
+      213: 4256133619729024953
+    second: Slime-iso_custom_slimeidle_northwest-v1_1
+  - first:
+      213: 6168829435674117133
+    second: Slime-iso_custom_slimeidle_northwest-v1_2
+  - first:
+      213: -183297683508159364
+    second: Slime-iso_custom_slimeidle_northwest-v1_3
+  - first:
+      213: -3458918119701102184
+    second: Slime-iso_custom_slimeidle_northwest-v1_4
+  - first:
+      213: -7199017437693306258
+    second: Slime-iso_custom_slimeidle_northwest-v1_5
+  - first:
+      213: 7156351705098139618
+    second: Slime-iso_custom_slimeidle_northwest-v1_6
+  - first:
+      213: -1134899582778648747
+    second: Slime-iso_custom_slimeidle_northwest-v1_7
+  - first:
+      213: -1576176955046040215
+    second: Slime-iso_custom_slimeidle_northwest-v1_8
+  - first:
+      213: -5357800633377767836
+    second: Slime-iso_custom_slimeidle_northwest-v1_9
+  - first:
+      213: -8498684115867491644
+    second: Slime-iso_custom_slimeidle_northwest-v1_10
+  - first:
+      213: 8712264355663904553
+    second: Slime-iso_custom_slimeidle_northwest-v1_11
+  - first:
+      213: -7875405582786772721
+    second: Slime-iso_custom_slimeidle_northwest-v1_12
+  - first:
+      213: 5721123647435072165
+    second: Slime-iso_custom_slimeidle_northwest-v1_13
+  - first:
+      213: 5056926306038663639
+    second: Slime-iso_custom_slimeidle_northwest-v1_14
+  - first:
+      213: 5982271029223466922
+    second: Slime-iso_custom_slimeidle_northwest-v1_15
+  - first:
+      213: 8407824939621760791
+    second: Slime-iso_custom_slimeidle_northwest-v1_16
+  - first:
+      213: -2113960368737097015
+    second: Slime-iso_custom_slimeidle_northwest-v1_17
+  - first:
+      213: -8677884680477898679
+    second: Slime-iso_custom_slimeidle_northwest-v1_18
+  - first:
+      213: -3322940535585827620
+    second: Slime-iso_custom_slimeidle_northwest-v1_19
+  - first:
+      213: 6722092982019136747
+    second: Slime-iso_custom_slimeidle_northwest-v1_20
+  - first:
+      213: 509554702442139925
+    second: Slime-iso_custom_slimeidle_northwest-v1_21
+  - first:
+      213: -6898884957121459543
+    second: Slime-iso_custom_slimeidle_northwest-v1_22
+  - first:
+      213: -4754194499201434889
+    second: Slime-iso_custom_slimeidle_northwest-v1_23
+  - first:
+      213: 5904305117263526796
+    second: Slime-iso_custom_slimeidle_northwest-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 222
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1068
+        width: 161
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2373e6791b43060800000000000000
+      internalID: 6932360990377325310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1068
+        width: 161
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7cb882af2d01b30800000000000000
+      internalID: 4256133619729024953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_2
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1068
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04445910b51c9550800000000000000
+      internalID: 6168829435674117133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_3
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1067
+        width: 163
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c185e5abbc47df0800000000000000
+      internalID: -183297683508159364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1068
+        width: 165
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891cd08db447fffc0800000000000000
+      internalID: -3458918119701102184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_5
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 811
+        width: 180
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a927e48c3f71c90800000000000000
+      internalID: -7199017437693306258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_6
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 811
+        width: 202
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7b226b5f7705360800000000000000
+      internalID: 7156351705098139618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_7
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 811
+        width: 201
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5575db8a7d60040f0800000000000000
+      internalID: -1134899582778648747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_8
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 814
+        width: 170
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96de25b096b402ae0800000000000000
+      internalID: -1576176955046040215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 815
+        width: 162
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46eb726f5b445a5b0800000000000000
+      internalID: -5357800633377767836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_10
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 559
+        width: 159
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2a67713db9e0a80800000000000000
+      internalID: -8498684115867491644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_11
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 560
+        width: 158
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ff4ac954e28e870800000000000000
+      internalID: 8712264355663904553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 560
+        width: 158
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01cddf1950f4b290800000000000000
+      internalID: -7875405582786772721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_13
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 560
+        width: 158
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2647145a3856f40800000000000000
+      internalID: 5721123647435072165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 560
+        width: 158
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d943cebeafcd2640800000000000000
+      internalID: 5056926306038663639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_15
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 303
+        width: 160
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7a9fe3ecb450350800000000000000
+      internalID: 5982271029223466922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_16
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 300
+        width: 169
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f33db6c389ea470800000000000000
+      internalID: 8407824939621760791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_17
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 299
+        width: 184
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9caeb20be34b9a2e0800000000000000
+      internalID: -2113960368737097015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_18
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 300
+        width: 182
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9488f4a4cd5f19780800000000000000
+      internalID: -8677884680477898679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 300
+        width: 169
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd419a6403b82e1d0800000000000000
+      internalID: -3322940535585827620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 44
+        width: 165
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec9564b3fba94d50800000000000000
+      internalID: 6722092982019136747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_21
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 44
+        width: 164
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51191b85d4d421700800000000000000
+      internalID: 509554702442139925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_22
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 44
+        width: 163
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa4d70feac3240a0800000000000000
+      internalID: -6898884957121459543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_23
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 44
+        width: 162
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa7bf1ba45b50eb0800000000000000
+      internalID: -4754194499201434889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime-iso_custom_slimeidle_northwest-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 44
+        width: 163
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b7308c83e40f150800000000000000
+      internalID: 5904305117263526796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slime-iso_custom_slimeidle_northwest-v1_0: 6932360990377325310
+      Slime-iso_custom_slimeidle_northwest-v1_1: 4256133619729024953
+      Slime-iso_custom_slimeidle_northwest-v1_10: -8498684115867491644
+      Slime-iso_custom_slimeidle_northwest-v1_11: 8712264355663904553
+      Slime-iso_custom_slimeidle_northwest-v1_12: -7875405582786772721
+      Slime-iso_custom_slimeidle_northwest-v1_13: 5721123647435072165
+      Slime-iso_custom_slimeidle_northwest-v1_14: 5056926306038663639
+      Slime-iso_custom_slimeidle_northwest-v1_15: 5982271029223466922
+      Slime-iso_custom_slimeidle_northwest-v1_16: 8407824939621760791
+      Slime-iso_custom_slimeidle_northwest-v1_17: -2113960368737097015
+      Slime-iso_custom_slimeidle_northwest-v1_18: -8677884680477898679
+      Slime-iso_custom_slimeidle_northwest-v1_19: -3322940535585827620
+      Slime-iso_custom_slimeidle_northwest-v1_2: 6168829435674117133
+      Slime-iso_custom_slimeidle_northwest-v1_20: 6722092982019136747
+      Slime-iso_custom_slimeidle_northwest-v1_21: 509554702442139925
+      Slime-iso_custom_slimeidle_northwest-v1_22: -6898884957121459543
+      Slime-iso_custom_slimeidle_northwest-v1_23: -4754194499201434889
+      Slime-iso_custom_slimeidle_northwest-v1_24: 5904305117263526796
+      Slime-iso_custom_slimeidle_northwest-v1_3: -183297683508159364
+      Slime-iso_custom_slimeidle_northwest-v1_4: -3458918119701102184
+      Slime-iso_custom_slimeidle_northwest-v1_5: -7199017437693306258
+      Slime-iso_custom_slimeidle_northwest-v1_6: 7156351705098139618
+      Slime-iso_custom_slimeidle_northwest-v1_7: -1134899582778648747
+      Slime-iso_custom_slimeidle_northwest-v1_8: -1576176955046040215
+      Slime-iso_custom_slimeidle_northwest-v1_9: -5357800633377767836
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

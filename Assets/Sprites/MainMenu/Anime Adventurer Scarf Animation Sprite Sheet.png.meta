@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 284fba33ad564b44bb91d5202f2ca6a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1217791301235282961
+    second: Anime Adventurer Scarf Animation Sprite Sheet_0
+  - first:
+      213: -8322346296927326124
+    second: Anime Adventurer Scarf Animation Sprite Sheet_1
+  - first:
+      213: -7269464578389973146
+    second: Anime Adventurer Scarf Animation Sprite Sheet_2
+  - first:
+      213: -154235109919412657
+    second: Anime Adventurer Scarf Animation Sprite Sheet_3
+  - first:
+      213: -6661052282974307410
+    second: Anime Adventurer Scarf Animation Sprite Sheet_4
+  - first:
+      213: 4194820130966979777
+    second: Anime Adventurer Scarf Animation Sprite Sheet_5
+  - first:
+      213: -1014145679559707421
+    second: Anime Adventurer Scarf Animation Sprite Sheet_6
+  - first:
+      213: -6279426756584302313
+    second: Anime Adventurer Scarf Animation Sprite Sheet_7
+  - first:
+      213: 8081631381782756585
+    second: Anime Adventurer Scarf Animation Sprite Sheet_8
+  - first:
+      213: 7990419028924892836
+    second: Anime Adventurer Scarf Animation Sprite Sheet_9
+  - first:
+      213: 1247226286480397962
+    second: Anime Adventurer Scarf Animation Sprite Sheet_10
+  - first:
+      213: -55466357436382079
+    second: Anime Adventurer Scarf Animation Sprite Sheet_11
+  - first:
+      213: -7113458955545737555
+    second: Anime Adventurer Scarf Animation Sprite Sheet_12
+  - first:
+      213: -7985411970201815788
+    second: Anime Adventurer Scarf Animation Sprite Sheet_13
+  - first:
+      213: -2232478526436670805
+    second: Anime Adventurer Scarf Animation Sprite Sheet_14
+  - first:
+      213: 1328806125707836170
+    second: Anime Adventurer Scarf Animation Sprite Sheet_15
+  - first:
+      213: 4764570820962536026
+    second: Anime Adventurer Scarf Animation Sprite Sheet_16
+  - first:
+      213: -6116110428996444666
+    second: Anime Adventurer Scarf Animation Sprite Sheet_17
+  - first:
+      213: 238391019051259424
+    second: Anime Adventurer Scarf Animation Sprite Sheet_18
+  - first:
+      213: -362533476903726112
+    second: Anime Adventurer Scarf Animation Sprite Sheet_19
+  - first:
+      213: -639979669267484998
+    second: Anime Adventurer Scarf Animation Sprite Sheet_20
+  - first:
+      213: -7309650854673455222
+    second: Anime Adventurer Scarf Animation Sprite Sheet_21
+  - first:
+      213: 7717387059990401634
+    second: Anime Adventurer Scarf Animation Sprite Sheet_22
+  - first:
+      213: -45020560819721535
+    second: Anime Adventurer Scarf Animation Sprite Sheet_23
+  - first:
+      213: 8555081561219292479
+    second: Anime Adventurer Scarf Animation Sprite Sheet_24
+  - first:
+      213: 2522653560671562384
+    second: Anime Adventurer Scarf Animation Sprite Sheet_25
+  - first:
+      213: 8243015526888332577
+    second: Anime Adventurer Scarf Animation Sprite Sheet_26
+  - first:
+      213: -2678137598925346327
+    second: Anime Adventurer Scarf Animation Sprite Sheet_27
+  - first:
+      213: 6234858357163530520
+    second: Anime Adventurer Scarf Animation Sprite Sheet_28
+  - first:
+      213: -8061249617114714782
+    second: Anime Adventurer Scarf Animation Sprite Sheet_29
+  - first:
+      213: 7175112179709440202
+    second: Anime Adventurer Scarf Animation Sprite Sheet_30
+  - first:
+      213: -7133803995405702606
+    second: Anime Adventurer Scarf Animation Sprite Sheet_31
+  - first:
+      213: -6840499852808266241
+    second: Anime Adventurer Scarf Animation Sprite Sheet_32
+  - first:
+      213: 8062192731133555830
+    second: Anime Adventurer Scarf Animation Sprite Sheet_33
+  - first:
+      213: 3804465737003184159
+    second: Anime Adventurer Scarf Animation Sprite Sheet_34
+  - first:
+      213: -6058838550355586501
+    second: Anime Adventurer Scarf Animation Sprite Sheet_35
+  - first:
+      213: -3794574177992206954
+    second: Anime Adventurer Scarf Animation Sprite Sheet_36
+  - first:
+      213: 8588863005157014862
+    second: Anime Adventurer Scarf Animation Sprite Sheet_37
+  - first:
+      213: -273264788628149439
+    second: Anime Adventurer Scarf Animation Sprite Sheet_38
+  - first:
+      213: -5690158217863602361
+    second: Anime Adventurer Scarf Animation Sprite Sheet_39
+  - first:
+      213: 5450368214314233308
+    second: Anime Adventurer Scarf Animation Sprite Sheet_40
+  - first:
+      213: -8918248671355403241
+    second: Anime Adventurer Scarf Animation Sprite Sheet_41
+  - first:
+      213: 7195037112639421440
+    second: Anime Adventurer Scarf Animation Sprite Sheet_42
+  - first:
+      213: -8251833157815707665
+    second: Anime Adventurer Scarf Animation Sprite Sheet_43
+  - first:
+      213: -1310512743585918836
+    second: Anime Adventurer Scarf Animation Sprite Sheet_44
+  - first:
+      213: -1706327429625661675
+    second: Anime Adventurer Scarf Animation Sprite Sheet_45
+  - first:
+      213: -8201976014519253096
+    second: Anime Adventurer Scarf Animation Sprite Sheet_46
+  - first:
+      213: 2217004622658897832
+    second: Anime Adventurer Scarf Animation Sprite Sheet_47
+  - first:
+      213: -904204780157169398
+    second: Anime Adventurer Scarf Animation Sprite Sheet_48
+  - first:
+      213: -3013865695050991704
+    second: Anime Adventurer Scarf Animation Sprite Sheet_49
+  - first:
+      213: 1906942520919283240
+    second: Anime Adventurer Scarf Animation Sprite Sheet_50
+  - first:
+      213: 4028441878211046855
+    second: Anime Adventurer Scarf Animation Sprite Sheet_51
+  - first:
+      213: -2176557198861767008
+    second: Anime Adventurer Scarf Animation Sprite Sheet_52
+  - first:
+      213: -1423088360632466638
+    second: Anime Adventurer Scarf Animation Sprite Sheet_53
+  - first:
+      213: -4062261195409955648
+    second: Anime Adventurer Scarf Animation Sprite Sheet_54
+  - first:
+      213: 286650292698779216
+    second: Anime Adventurer Scarf Animation Sprite Sheet_55
+  - first:
+      213: -293110596853047394
+    second: Anime Adventurer Scarf Animation Sprite Sheet_56
+  - first:
+      213: -196176951427986213
+    second: Anime Adventurer Scarf Animation Sprite Sheet_57
+  - first:
+      213: 9019761444241715911
+    second: Anime Adventurer Scarf Animation Sprite Sheet_58
+  - first:
+      213: -4781188919238810694
+    second: Anime Adventurer Scarf Animation Sprite Sheet_59
+  - first:
+      213: -3086908265575059225
+    second: Anime Adventurer Scarf Animation Sprite Sheet_60
+  - first:
+      213: -4315129855921949156
+    second: Anime Adventurer Scarf Animation Sprite Sheet_61
+  - first:
+      213: 4326862748418902876
+    second: Anime Adventurer Scarf Animation Sprite Sheet_62
+  - first:
+      213: -2247827491606231286
+    second: Anime Adventurer Scarf Animation Sprite Sheet_63
+  - first:
+      213: -3052806640716377720
+    second: Anime Adventurer Scarf Animation Sprite Sheet_64
+  - first:
+      213: -766987939196676442
+    second: Anime Adventurer Scarf Animation Sprite Sheet_65
+  - first:
+      213: -351961326501342472
+    second: Anime Adventurer Scarf Animation Sprite Sheet_66
+  - first:
+      213: -1297497554628122113
+    second: Anime Adventurer Scarf Animation Sprite Sheet_67
+  - first:
+      213: -3343492349104438209
+    second: Anime Adventurer Scarf Animation Sprite Sheet_68
+  - first:
+      213: -3618163808670306982
+    second: Anime Adventurer Scarf Animation Sprite Sheet_69
+  - first:
+      213: 558205505611175903
+    second: Anime Adventurer Scarf Animation Sprite Sheet_70
+  - first:
+      213: -2629297908881509751
+    second: Anime Adventurer Scarf Animation Sprite Sheet_71
+  - first:
+      213: 262050852400395548
+    second: Anime Adventurer Scarf Animation Sprite Sheet_72
+  - first:
+      213: 8951456868586900883
+    second: Anime Adventurer Scarf Animation Sprite Sheet_73
+  - first:
+      213: 3085058577525563309
+    second: Anime Adventurer Scarf Animation Sprite Sheet_74
+  - first:
+      213: -2339565534619897953
+    second: Anime Adventurer Scarf Animation Sprite Sheet_75
+  - first:
+      213: 4857729794668656074
+    second: Anime Adventurer Scarf Animation Sprite Sheet_76
+  - first:
+      213: 3861470341610607861
+    second: Anime Adventurer Scarf Animation Sprite Sheet_77
+  - first:
+      213: 6031806488055305666
+    second: Anime Adventurer Scarf Animation Sprite Sheet_78
+  - first:
+      213: -5042119249554931119
+    second: Anime Adventurer Scarf Animation Sprite Sheet_79
+  - first:
+      213: -7489088013744878471
+    second: Anime Adventurer Scarf Animation Sprite Sheet_80
+  - first:
+      213: -5951881920003582462
+    second: Anime Adventurer Scarf Animation Sprite Sheet_81
+  - first:
+      213: -5426139363515972270
+    second: Anime Adventurer Scarf Animation Sprite Sheet_82
+  - first:
+      213: 4018296715784289236
+    second: Anime Adventurer Scarf Animation Sprite Sheet_83
+  - first:
+      213: 1060787736918853547
+    second: Anime Adventurer Scarf Animation Sprite Sheet_84
+  - first:
+      213: 6289315329566416315
+    second: Anime Adventurer Scarf Animation Sprite Sheet_85
+  - first:
+      213: -6335967014162649050
+    second: Anime Adventurer Scarf Animation Sprite Sheet_86
+  - first:
+      213: -5774174501049102653
+    second: Anime Adventurer Scarf Animation Sprite Sheet_87
+  - first:
+      213: -4802882710750099773
+    second: Anime Adventurer Scarf Animation Sprite Sheet_88
+  - first:
+      213: -5317503853356707170
+    second: Anime Adventurer Scarf Animation Sprite Sheet_89
+  - first:
+      213: -4300462749027383767
+    second: Anime Adventurer Scarf Animation Sprite Sheet_90
+  - first:
+      213: 568929639447550389
+    second: Anime Adventurer Scarf Animation Sprite Sheet_91
+  - first:
+      213: -2325733627998115189
+    second: Anime Adventurer Scarf Animation Sprite Sheet_92
+  - first:
+      213: -2760931824459432744
+    second: Anime Adventurer Scarf Animation Sprite Sheet_93
+  - first:
+      213: 5854868482776658812
+    second: Anime Adventurer Scarf Animation Sprite Sheet_94
+  - first:
+      213: -8045722073750517961
+    second: Anime Adventurer Scarf Animation Sprite Sheet_95
+  - first:
+      213: 2480404957830951724
+    second: Anime Adventurer Scarf Animation Sprite Sheet_96
+  - first:
+      213: 1770734015913436594
+    second: Anime Adventurer Scarf Animation Sprite Sheet_97
+  - first:
+      213: -8333280738835212062
+    second: Anime Adventurer Scarf Animation Sprite Sheet_98
+  - first:
+      213: -6138900012551022909
+    second: Anime Adventurer Scarf Animation Sprite Sheet_99
+  - first:
+      213: 4797893671599179919
+    second: Anime Adventurer Scarf Animation Sprite Sheet_100
+  - first:
+      213: -1514453123043435261
+    second: Anime Adventurer Scarf Animation Sprite Sheet_101
+  - first:
+      213: 3718823174292474264
+    second: Anime Adventurer Scarf Animation Sprite Sheet_102
+  - first:
+      213: 4903942561828981475
+    second: Anime Adventurer Scarf Animation Sprite Sheet_103
+  - first:
+      213: -4481821865486158641
+    second: Anime Adventurer Scarf Animation Sprite Sheet_104
+  - first:
+      213: 3519709745233369803
+    second: Anime Adventurer Scarf Animation Sprite Sheet_105
+  - first:
+      213: 6083015294657364560
+    second: Anime Adventurer Scarf Animation Sprite Sheet_106
+  - first:
+      213: -1872043671632729074
+    second: Anime Adventurer Scarf Animation Sprite Sheet_107
+  - first:
+      213: 870264077578887265
+    second: Anime Adventurer Scarf Animation Sprite Sheet_108
+  - first:
+      213: -2541352667948898516
+    second: Anime Adventurer Scarf Animation Sprite Sheet_109
+  - first:
+      213: 7503321743162981501
+    second: Anime Adventurer Scarf Animation Sprite Sheet_110
+  - first:
+      213: 3383325876292475436
+    second: Anime Adventurer Scarf Animation Sprite Sheet_111
+  - first:
+      213: 4509585306322496229
+    second: Anime Adventurer Scarf Animation Sprite Sheet_112
+  - first:
+      213: 411251153414513331
+    second: Anime Adventurer Scarf Animation Sprite Sheet_113
+  - first:
+      213: 8216125208092871115
+    second: Anime Adventurer Scarf Animation Sprite Sheet_114
+  - first:
+      213: -8056956384595325717
+    second: Anime Adventurer Scarf Animation Sprite Sheet_115
+  - first:
+      213: -5984202076851567316
+    second: Anime Adventurer Scarf Animation Sprite Sheet_116
+  - first:
+      213: 7611922166727459985
+    second: Anime Adventurer Scarf Animation Sprite Sheet_117
+  - first:
+      213: -4418228049342308896
+    second: Anime Adventurer Scarf Animation Sprite Sheet_118
+  - first:
+      213: -7051491831074118661
+    second: Anime Adventurer Scarf Animation Sprite Sheet_119
+  - first:
+      213: -9149070800330762912
+    second: Anime Adventurer Scarf Animation Sprite Sheet_120
+  - first:
+      213: -6524280789634479192
+    second: Anime Adventurer Scarf Animation Sprite Sheet_121
+  - first:
+      213: -8011676606592736105
+    second: Anime Adventurer Scarf Animation Sprite Sheet_122
+  - first:
+      213: 4280924682221570627
+    second: Anime Adventurer Scarf Animation Sprite Sheet_123
+  - first:
+      213: -6128181398181926411
+    second: Anime Adventurer Scarf Animation Sprite Sheet_124
+  - first:
+      213: -6486883488000931585
+    second: Anime Adventurer Scarf Animation Sprite Sheet_125
+  - first:
+      213: 3352459802845092166
+    second: Anime Adventurer Scarf Animation Sprite Sheet_126
+  - first:
+      213: -8350172544370957674
+    second: Anime Adventurer Scarf Animation Sprite Sheet_127
+  - first:
+      213: 2594376086727841479
+    second: Anime Adventurer Scarf Animation Sprite Sheet_128
+  - first:
+      213: -7267123051050284414
+    second: Anime Adventurer Scarf Animation Sprite Sheet_129
+  - first:
+      213: -8358109012931787142
+    second: Anime Adventurer Scarf Animation Sprite Sheet_130
+  - first:
+      213: 4376836574559208066
+    second: Anime Adventurer Scarf Animation Sprite Sheet_131
+  - first:
+      213: -7823382535591588667
+    second: Anime Adventurer Scarf Animation Sprite Sheet_132
+  - first:
+      213: 3968720651958663861
+    second: Anime Adventurer Scarf Animation Sprite Sheet_133
+  - first:
+      213: -4336272046500391272
+    second: Anime Adventurer Scarf Animation Sprite Sheet_134
+  - first:
+      213: 6408754428157605165
+    second: Anime Adventurer Scarf Animation Sprite Sheet_135
+  - first:
+      213: -6070024327991974081
+    second: Anime Adventurer Scarf Animation Sprite Sheet_136
+  - first:
+      213: -1058609339855579543
+    second: Anime Adventurer Scarf Animation Sprite Sheet_137
+  - first:
+      213: 6884514987101041211
+    second: Anime Adventurer Scarf Animation Sprite Sheet_138
+  - first:
+      213: -4082589830705957029
+    second: Anime Adventurer Scarf Animation Sprite Sheet_139
+  - first:
+      213: 532512596741877153
+    second: Anime Adventurer Scarf Animation Sprite Sheet_140
+  - first:
+      213: -2372007154423850149
+    second: Anime Adventurer Scarf Animation Sprite Sheet_141
+  - first:
+      213: -1963168782311170989
+    second: Anime Adventurer Scarf Animation Sprite Sheet_142
+  - first:
+      213: -6015753432830721051
+    second: Anime Adventurer Scarf Animation Sprite Sheet_143
+  - first:
+      213: 1137064529078802261
+    second: Anime Adventurer Scarf Animation Sprite Sheet_144
+  - first:
+      213: 273279816801053390
+    second: Anime Adventurer Scarf Animation Sprite Sheet_145
+  - first:
+      213: -1969278073425169380
+    second: Anime Adventurer Scarf Animation Sprite Sheet_146
+  - first:
+      213: 6682577021842907875
+    second: Anime Adventurer Scarf Animation Sprite Sheet_147
+  - first:
+      213: -3236755562834559336
+    second: Anime Adventurer Scarf Animation Sprite Sheet_148
+  - first:
+      213: 3980560058289238021
+    second: Anime Adventurer Scarf Animation Sprite Sheet_149
+  - first:
+      213: -1307180665371026453
+    second: Anime Adventurer Scarf Animation Sprite Sheet_150
+  - first:
+      213: 7657154618450024957
+    second: Anime Adventurer Scarf Animation Sprite Sheet_151
+  - first:
+      213: -5414814469631245242
+    second: Anime Adventurer Scarf Animation Sprite Sheet_152
+  - first:
+      213: 512754638603875912
+    second: Anime Adventurer Scarf Animation Sprite Sheet_153
+  - first:
+      213: 4177129226458962890
+    second: Anime Adventurer Scarf Animation Sprite Sheet_154
+  - first:
+      213: -5755599805401255873
+    second: Anime Adventurer Scarf Animation Sprite Sheet_155
+  - first:
+      213: 7100908768290366558
+    second: Anime Adventurer Scarf Animation Sprite Sheet_156
+  - first:
+      213: 7346263286852959582
+    second: Anime Adventurer Scarf Animation Sprite Sheet_157
+  - first:
+      213: -8245292259614063404
+    second: Anime Adventurer Scarf Animation Sprite Sheet_158
+  - first:
+      213: 4609823004365232083
+    second: Anime Adventurer Scarf Animation Sprite Sheet_159
+  - first:
+      213: 1440966011176417733
+    second: Anime Adventurer Scarf Animation Sprite Sheet_160
+  - first:
+      213: 4028614346451955089
+    second: Anime Adventurer Scarf Animation Sprite Sheet_161
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb6f4f7349891fe0800000000000000
+      internalID: -1217791301235282961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450fbd9f226118c80800000000000000
+      internalID: -8322346296927326124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667e7c13b7cad1b90800000000000000
+      internalID: -7269464578389973146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e2c551cfb0cddf0800000000000000
+      internalID: -154235109919412657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabf20b8d303f83a0800000000000000
+      internalID: -6661052282974307410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4c1fa1faef63a30800000000000000
+      internalID: 4194820130966979777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4b85ba0e70de1f0800000000000000
+      internalID: -1014145679559707421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71995bc72aefad8a0800000000000000
+      internalID: -6279426756584302313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec7fc46ce8b72070800000000000000
+      internalID: 8081631381782756585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6079195cba3ee60800000000000000
+      internalID: 7990419028924892836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86913013b90f4110800000000000000
+      internalID: 1247226286480397962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184050c44a1fa3ff0800000000000000
+      internalID: -55466357436382079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da60066c4cae74d90800000000000000
+      internalID: -7113458955545737555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415f7f22f1e1e2190800000000000000
+      internalID: -7985411970201815788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba20e0fbb94a401e0800000000000000
+      internalID: -2232478526436670805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anime Adventurer Scarf Animation Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bbd2a812ed07210800000000000000
+      internalID: 1328806125707836170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c494df4f6d34d5946a11b8b3e3b0e148
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Anime Adventurer Scarf Animation Sprite Sheet_0: -1217791301235282961
+      Anime Adventurer Scarf Animation Sprite Sheet_1: -8322346296927326124
+      Anime Adventurer Scarf Animation Sprite Sheet_10: 1247226286480397962
+      Anime Adventurer Scarf Animation Sprite Sheet_11: -55466357436382079
+      Anime Adventurer Scarf Animation Sprite Sheet_12: -7113458955545737555
+      Anime Adventurer Scarf Animation Sprite Sheet_13: -7985411970201815788
+      Anime Adventurer Scarf Animation Sprite Sheet_14: -2232478526436670805
+      Anime Adventurer Scarf Animation Sprite Sheet_15: 1328806125707836170
+      Anime Adventurer Scarf Animation Sprite Sheet_2: -7269464578389973146
+      Anime Adventurer Scarf Animation Sprite Sheet_3: -154235109919412657
+      Anime Adventurer Scarf Animation Sprite Sheet_4: -6661052282974307410
+      Anime Adventurer Scarf Animation Sprite Sheet_5: 4194820130966979777
+      Anime Adventurer Scarf Animation Sprite Sheet_6: -1014145679559707421
+      Anime Adventurer Scarf Animation Sprite Sheet_7: -6279426756584302313
+      Anime Adventurer Scarf Animation Sprite Sheet_8: 8081631381782756585
+      Anime Adventurer Scarf Animation Sprite Sheet_9: 7990419028924892836
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

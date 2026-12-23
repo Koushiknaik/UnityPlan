@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9167586918906480636
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
+  m_Name: Bubbel Shot - Presentation
+  m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
+  animationName: Attack
+  castDuration: 0.6
+  impactProgress: 0.5
+  castVFX: {fileID: 1547224259172067929, guid: 65afde1d28a21a8478859eabd39f63f1, type: 3}
+  castVFXDuration: 0.5
+  hitVFX: {fileID: 1505677048581242537, guid: 02bd8f3a4f1968c468d0e2f224df57cf, type: 3}
+  hitVFXDuration: 0.5
+  expireVFX: {fileID: 0}
+  castSound: {fileID: 0}
+  hitSound: {fileID: 0}
+  expireSound: {fileID: 0}
+--- !u!114 &-6534825936280289098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58a5ff2a5d0de7244a8bb9eb910717d6, type: 3}
+  m_Name: Bubbel Shot - Projectile Delivery
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileSkillDeliveryData
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  rotateTowardsDirection: 1
+  projectilePrefab: {fileID: 266526223247036260, guid: e5fdff8efb083e5498d8d4753357eb41, type: 3}
+  speed: 8
+  travelDistance: 6
+  hitRadius: 0.25
+  spawnOffset: {x: 0, y: 0}
+  trajectory: 0
+  turnSpeed: 360
+  arcHeight: 1
+  returnSpeedMultiplier: 1
+  projectileCount: 1
+  spreadAngle: 0
+  hitPolicy: 0
+  stopOnObstacles: 1
+  maxDistinctTargets: 1
+  maxHitsPerTarget: 1
+  perTargetHitInterval: 0.25
+  maxRedirects: 2
+  redirectRange: 3
+--- !u!114 &-5755946349415170465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
+  m_Name: Bubbel Shot - Targeting
+  m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
+  aimMode: 1
+  targetTeam: 0
+  priority: 0
+  castRange: 5
+  requiresLineOfSight: 1
+  includeCaster: 0
+  allowCastWithoutTarget: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86a79b795ce1b646962e915f91d57bd, type: 3}
+  m_Name: Bubbel Shot
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterSkillData
+  skillID: bubble_shot
+  skillName: Bubble Shot
+  skillIcon: {fileID: 3189383050363973719, guid: 27fa51b3cd00f37499ffa57a10f77e49, type: 3}
+  allowAutomaticCast: 1
+  autoSkillPriority: 1.2
+  autoOnlyDuringCombat: 1
+  autoMaxTargetHealthPercent: 100
+  autoMinimumTargets: 1
+  autoRepeatMultiplier: 0.55
+  description: Fires a concentrated bubble of water that bursts upon hitting an enemy, dealing water damage.
+  useModularRuntime: 1
+  targetingProfile: {fileID: -5755946349415170465}
+  deliveryProfile: {fileID: -6534825936280289098}
+  effectProfiles:
+  - effect: {fileID: 8607961472079516400}
+    trigger: 1
+    recipient: 0
+    radius: 2
+    includeCaster: 1
+  presentationProfile: {fileID: -9167586918906480636}
+  skillType: 0
+  element: 2
+  skillEffect: 0
+  attackStyle: 0
+  targetType: 0
+  attackRange: 2
+  cooldown: 4
+  areaRadius: 2
+  basePowerPercent: 100
+  powerIncreasePerLevel: 10
+  maxSkillLevel: 5
+  animationName: 
+  impactProgress: 0.5
+  castDuration: 0.8
+  lungeDistance: 2
+  lungeStopDistance: 0.65
+  skillVFX: {fileID: 0}
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 8
+  projectileTravelDistance: 6
+  healBasePercent: 20
+  healPercentPerLevel: 5
+  autoHealThresholdPercent: 50
+  hitVFX: {fileID: 0}
+  hitEffectDuration: 0.6
+  effectDuration: 3
+  baseUpgradeCost: 1000
+--- !u!114 &8607961472079516400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a3c64e249d9ea468de062604354c55, type: 3}
+  m_Name: Bubbel Shot - Damage Effect
+  m_EditorClassIdentifier: Assembly-CSharp::DamageSkillEffectData
+  scale: 0
+  baseAmount: 100
+  amountPerLevel: 10
+  useSkillElement: 1
+  element: 2
+  canCrit: 1
+  ignoreDefense: 0

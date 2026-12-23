@@ -1,0 +1,514 @@
+fileFormatVersion: 2
+guid: b30f51a4515b00649b0f063ccc568e03
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4358694321295977887
+    second: Gold Coin Counter UI Elements_0
+  - first:
+      213: 2459394096745665295
+    second: Gold Coin Counter UI Elements_1
+  - first:
+      213: 1053768368869462203
+    second: Gold Coin Counter UI Elements_2
+  - first:
+      213: 5213489680714863145
+    second: Gold Coin Counter UI Elements_3
+  - first:
+      213: 7453950761703349619
+    second: Gold Coin Counter UI Elements_4
+  - first:
+      213: -8191652103908168974
+    second: Gold Coin Counter UI Elements_5
+  - first:
+      213: -8108680316136310497
+    second: Gold Coin Counter UI Elements_6
+  - first:
+      213: 2961045558211158739
+    second: Gold Coin Counter UI Elements_7
+  - first:
+      213: 670999605378414299
+    second: Gold Coin Counter UI Elements_8
+  - first:
+      213: 8926457680189427174
+    second: Gold Coin Counter UI Elements_9
+  - first:
+      213: -1295783474702940960
+    second: Gold Coin Counter UI Elements_10
+  - first:
+      213: -2079285992352033224
+    second: Gold Coin Counter UI Elements_11
+  - first:
+      213: -4036021197882463594
+    second: Gold Coin Counter UI Elements_12
+  - first:
+      213: -6289013779493809165
+    second: Gold Coin Counter UI Elements_13
+  - first:
+      213: 5147448531357580750
+    second: Gold Coin Counter UI Elements_14
+  - first:
+      213: -1043083140407118120
+    second: Gold Coin Counter UI Elements_15
+  - first:
+      213: 4790977811701311712
+    second: Gold Coin Counter UI Elements_16
+  - first:
+      213: 3458168718013529185
+    second: Gold Coin Counter UI Elements_17
+  - first:
+      213: 1841270030781750833
+    second: Gold Coin Counter UI Elements_18
+  - first:
+      213: 6485624350182963634
+    second: Gold Coin Counter UI Elements_19
+  - first:
+      213: 2876663219546873491
+    second: Gold Coin Counter UI Elements_20
+  - first:
+      213: 5389044075220458745
+    second: Gold Coin Counter UI Elements_21
+  - first:
+      213: -5699597655934854736
+    second: Gold Coin Counter UI Elements_22
+  - first:
+      213: 6325149617708793341
+    second: Gold Coin Counter UI Elements_23
+  - first:
+      213: -4680540213821971579
+    second: Gold Coin Counter UI Elements_24
+  - first:
+      213: -8858882000835406682
+    second: Gold Coin Counter UI Elements_25
+  - first:
+      213: -5600967570410582664
+    second: Gold Coin Counter UI Elements_26
+  - first:
+      213: -115151918848071330
+    second: Gold Coin Counter UI Elements_27
+  - first:
+      213: -2188896229426308817
+    second: Gold Coin Counter UI Elements_28
+  - first:
+      213: 396931864648915426
+    second: Gold Coin Counter UI Elements_29
+  - first:
+      213: 1473532101667999283
+    second: Gold Coin Counter UI Elements_30
+  - first:
+      213: 7400481432245514500
+    second: Gold Coin Counter UI Elements_31
+  - first:
+      213: 8130686678788116413
+    second: Gold Coin Counter UI Elements_32
+  - first:
+      213: -6799444803793963535
+    second: Gold Coin Counter UI Elements_33
+  - first:
+      213: 9053638589712727189
+    second: Gold Coin Counter UI Elements_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 442
+        width: 273
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16214aeab9ec283c0800000000000000
+      internalID: -4358694321295977887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_1
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 426
+        width: 267
+        height: 274
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03d73b86e5812220800000000000000
+      internalID: 2459394096745665295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_2
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 454
+        width: 201
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 55, y: 50, z: 55, w: 47}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0d1069fbcbf9e00800000000000000
+      internalID: 1053768368869462203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_3
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 419
+        width: 235
+        height: 281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9229c2b0e390a5840800000000000000
+      internalID: 5213489680714863145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_4
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 165
+        width: 178
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d949c99b0c17760800000000000000
+      internalID: 7453950761703349619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_6
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 446
+        width: 252
+        height: 228
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f193e7fc63e287f80800000000000000
+      internalID: -8108680316136310497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_7
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 462
+        width: 228
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2ace43f3fb71920800000000000000
+      internalID: 2961045558211158739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_9
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 432
+        width: 268
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed8f3a37f521eb70800000000000000
+      internalID: 8926457680189427174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_25
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 124
+        width: 1048
+        height: 287
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 157, y: 117, z: 166, w: 125}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a49a11b1cdee0580800000000000000
+      internalID: -8858882000835406682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_26
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 147
+        width: 252
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dc13f7bad5542b0800000000000000
+      internalID: -5600967570410582664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Coin Counter UI Elements_27
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 110
+        width: 295
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e592bdd90f5e66ef0800000000000000
+      internalID: -115151918848071330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cedb033dd4d28be4fbf9b9ceb8f6d56e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gold Coin Counter UI Elements_0: -4358694321295977887
+      Gold Coin Counter UI Elements_1: 2459394096745665295
+      Gold Coin Counter UI Elements_10: -1295783474702940960
+      Gold Coin Counter UI Elements_11: -2079285992352033224
+      Gold Coin Counter UI Elements_12: -4036021197882463594
+      Gold Coin Counter UI Elements_13: -6289013779493809165
+      Gold Coin Counter UI Elements_14: 5147448531357580750
+      Gold Coin Counter UI Elements_15: -1043083140407118120
+      Gold Coin Counter UI Elements_16: 4790977811701311712
+      Gold Coin Counter UI Elements_17: 3458168718013529185
+      Gold Coin Counter UI Elements_18: 1841270030781750833
+      Gold Coin Counter UI Elements_19: 6485624350182963634
+      Gold Coin Counter UI Elements_2: 1053768368869462203
+      Gold Coin Counter UI Elements_20: 2876663219546873491
+      Gold Coin Counter UI Elements_21: 5389044075220458745
+      Gold Coin Counter UI Elements_22: -5699597655934854736
+      Gold Coin Counter UI Elements_23: 6325149617708793341
+      Gold Coin Counter UI Elements_24: -4680540213821971579
+      Gold Coin Counter UI Elements_25: -8858882000835406682
+      Gold Coin Counter UI Elements_26: -5600967570410582664
+      Gold Coin Counter UI Elements_27: -115151918848071330
+      Gold Coin Counter UI Elements_28: -2188896229426308817
+      Gold Coin Counter UI Elements_29: 396931864648915426
+      Gold Coin Counter UI Elements_3: 5213489680714863145
+      Gold Coin Counter UI Elements_30: 1473532101667999283
+      Gold Coin Counter UI Elements_31: 7400481432245514500
+      Gold Coin Counter UI Elements_32: 8130686678788116413
+      Gold Coin Counter UI Elements_33: -6799444803793963535
+      Gold Coin Counter UI Elements_34: 9053638589712727189
+      Gold Coin Counter UI Elements_4: 7453950761703349619
+      Gold Coin Counter UI Elements_5: -8191652103908168974
+      Gold Coin Counter UI Elements_6: -8108680316136310497
+      Gold Coin Counter UI Elements_7: 2961045558211158739
+      Gold Coin Counter UI Elements_8: 670999605378414299
+      Gold Coin Counter UI Elements_9: 8926457680189427174
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
