@@ -12,9 +12,12 @@ public sealed class TidevaleSurface : MonoBehaviour {
     [System.Serializable] class Patch {
         public int x,y;
         public byte[] source,png;
-        [System.NonSerialized] public SpriteRenderer view;
+        [System.NonSerialized] public MeshRenderer view;
+        [System.NonSerialized] public Texture2D texture;
     }
     [SerializeField,HideInInspector] List<Patch> patches=new List<Patch>();
+    Mesh quad;
+    MaterialPropertyBlock properties;
     Tilemap terrain;
     TilemapRenderer original;
     void OnEnable(){
@@ -30,8 +33,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
             return;
         }
 #endif
-        foreach(var p in patches)Show(p);
-        original.forceRenderingOff=patches.Count>0;
+        Display();
     }
     void OnDisable(){
 #if UNITY_EDITOR
@@ -42,38 +44,81 @@ public sealed class TidevaleSurface : MonoBehaviour {
 #endif
         if(original)original.forceRenderingOff=false;
         foreach(var p in patches)Release(p);
+        Dispose(quad);quad=null;
     }
     static void Dispose(Object obj){
         if(!obj)return;
         if(Application.isPlaying)Destroy(obj);else DestroyImmediate(obj);
     }
     static void Release(Patch p){
-        if(!p.view)return;
-        var sp=p.view.sprite;
-        p.view.enabled=false;
-        Dispose(p.view.gameObject);
-        p.view=null;
-        if(sp){var texture=sp.texture;Dispose(sp);Dispose(texture);}
+        if(p.view){
+            p.view.enabled=false;
+            Dispose(p.view.gameObject);
+            p.view=null;
+        }
+        Dispose(p.texture);p.texture=null;
     }
-    void Show(Patch p){
-        if(p.view)return;
+    Mesh PatchMesh(){
+        if(quad)return quad;
+        quad=new Mesh{name="Flow patch",hideFlags=HideFlags.HideAndDontSave};
+        quad.vertices=new[]{Vector3.zero,Vector3.up,new Vector3(1,1,0),Vector3.right};
+        quad.uv=new[]{Vector2.zero,Vector2.up,Vector2.one,Vector2.right};
+        quad.colors=new[]{Color.white,Color.white,Color.white,Color.white};
+        quad.triangles=new[]{0,1,2,0,2,3};
+        quad.RecalculateNormals();
+        quad.RecalculateTangents();
+        quad.RecalculateBounds();
+        return quad;
+    }
+    void Display(){
+        // Never hide the source tilemap if a preview fails to load.
+        if(patches.Count==0){original.forceRenderingOff=false;return;}
+        var material=original.sharedMaterial;
+        foreach(var p in patches){
+            if(!material||!Show(p,material)){
+                original.forceRenderingOff=false;
+                foreach(var item in patches)Release(item);
+                Debug.LogWarning("Smooth terrain unavailable at "+p.x+", "+p.y+
+                    ". Showing terrain tiles. Use Refresh smooth terrain.",this);
+                return;
+            }
+        }
+        original.forceRenderingOff=true;
+    }
+    bool Show(Patch p,Material material){
+        if(p.view&&p.texture&&p.view.sharedMaterial==material)return true;
+        Release(p);
+        if(p.png==null||p.png.Length==0)return false;
         var texture=new Texture2D(2,2,TextureFormat.RGBA32,false);
         texture.hideFlags=HideFlags.HideAndDontSave;
-        if(!texture.LoadImage(p.png,true)){Dispose(texture);return;}
+        if(!texture.LoadImage(p.png,true)){Dispose(texture);return false;}
         texture.filterMode=FilterMode.Point;
         texture.wrapMode=TextureWrapMode.Clamp;
-        var sprite=Sprite.Create(texture,new Rect(0,0,texture.width,texture.height),Vector2.zero,16,0,SpriteMeshType.FullRect);
-        sprite.hideFlags=HideFlags.HideAndDontSave;
-        var go=new GameObject("Flow preview");
+        p.texture=texture;
+        var go=new GameObject("Flow preview "+p.x+","+p.y);
         go.hideFlags=HideFlags.HideAndDontSave;
         go.layer=gameObject.layer;
         go.transform.SetParent(transform,false);
         go.transform.localPosition=new Vector3(p.x,p.y,0);
-        p.view=go.AddComponent<SpriteRenderer>();
-        p.view.sprite=sprite;
-        p.view.sortingLayerID=original.sortingLayerID;
-        p.view.sortingOrder=original.sortingOrder;
-        p.view.sharedMaterial=original.sharedMaterial;
+        go.transform.localScale=new Vector3(texture.width/16f,texture.height/16f,1);
+        go.AddComponent<MeshFilter>().sharedMesh=PatchMesh();
+        var renderer=p.view=go.AddComponent<MeshRenderer>();
+        renderer.sharedMaterial=material;
+        renderer.sortingLayerID=original.sortingLayerID;
+        renderer.sortingOrder=original.sortingOrder;
+        renderer.shadowCastingMode=UnityEngine.Rendering.ShadowCastingMode.Off;
+        renderer.receiveShadows=false;
+        renderer.lightProbeUsage=UnityEngine.Rendering.LightProbeUsage.Off;
+        renderer.reflectionProbeUsage=UnityEngine.Rendering.ReflectionProbeUsage.Off;
+        // Unity copies the block per renderer. Adjacent patches share geometry
+        // and material, but can never write into one another's texture binding.
+        if(properties==null)properties=new MaterialPropertyBlock();
+        properties.Clear();
+        properties.SetTexture("_MainTex",texture);
+        if(material.HasProperty("_BaseMap"))properties.SetTexture("_BaseMap",texture);
+        renderer.SetPropertyBlock(properties);
+        properties.Clear();
+        return true;
     }
 #if UNITY_EDITOR
     bool queued;
@@ -171,13 +216,12 @@ public sealed class TidevaleSurface : MonoBehaviour {
                     Release(p);
                     changed=true;
                 }
-                Show(p);
                 fresh.Add(p);
             }
         }finally{Dispose(encoder);}
         foreach(var p in old.Values){Release(p);changed=true;}
         patches=fresh;
-        original.forceRenderingOff=fresh.Count>0;
+        Display();
         if(changed){
             EditorUtility.SetDirty(this);
             if(!EditorApplication.isPlayingOrWillChangePlaymode)EditorSceneManager.MarkSceneDirty(gameObject.scene);
