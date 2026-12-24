@@ -115,19 +115,21 @@ public class SaveManager : MonoBehaviour
 
         Instance = this;
 
+        // The expedition copy is playable directly from the editor, with independent saves.
+        string prefix = gameObject.scene.name == "StarfallVillage" ? "starfall_" : "";
         savePath = Path.Combine(
             Application.persistentDataPath,
-            "savegame.json"
+            prefix + "savegame.json"
         );
 
         backupPath = Path.Combine(
             Application.persistentDataPath,
-            "savegame_backup.json"
+            prefix + "savegame_backup.json"
         );
 
         temporaryPath = Path.Combine(
             Application.persistentDataPath,
-            "savegame_temp.json"
+            prefix + "savegame_temp.json"
         );
     }
 

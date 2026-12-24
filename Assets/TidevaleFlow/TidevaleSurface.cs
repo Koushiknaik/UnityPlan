@@ -143,6 +143,14 @@ public sealed class TidevaleSurface : MonoBehaviour {
         return true;
     }
 #if UNITY_EDITOR
+    // Neighbour samples inform edge blending without adding colliders to the next section.
+    [SerializeField,HideInInspector] byte[] edgeSamples;
+    [SerializeField,HideInInspector] int worldOffset;
+    public void BakeRoad(int offset,byte[] samples){
+        worldOffset=offset;
+        edgeSamples=samples;
+        BakeInternal(true,false);
+    }
     bool queued;
     double next;
     void Queue(){queued=true;}
@@ -167,7 +175,9 @@ public sealed class TidevaleSurface : MonoBehaviour {
     }
     [ContextMenu("Rebuild smooth terrain")]
     public void Rebuild(){Bake(true);}
-    public void Bake(bool force){
+    public void Bake(bool force){BakeInternal(force,true);}
+    void BakeInternal(bool force,bool preview){
+        bool road=edgeSamples!=null&&edgeSamples.Length==768;
         if(!isActiveAndEnabled||!terrain||Application.IsPlaying(gameObject))return;
         queued=false;
         // New maps and maps erased down to the last cell have no surface.
@@ -222,6 +232,10 @@ public sealed class TidevaleSurface : MonoBehaviour {
                     byte k=12;
                     if(tx>=bounds.xMin&&tx<bounds.xMax&&ty>=bounds.yMin&&ty<bounds.yMax)
                         k=grid[(ty-bounds.yMin)*bounds.size.x+tx-bounds.xMin];
+                    else if(road&&ty>=0&&ty<96){
+                        if(tx>=-4&&tx<0)k=edgeSamples[ty*8+tx+4];
+                        if(tx>=100&&tx<104)k=edgeSamples[ty*8+tx-96];
+                    }
                     input[v*stride+u]=k;
                     if(k!=12&&u>=pad&&u<pad+side&&v>=pad&&v<pad+side)used=true;
                 }
@@ -231,7 +245,12 @@ public sealed class TidevaleSurface : MonoBehaviour {
                 old.Remove(key);
                 if(force||!Same(p.source,input)||p.png==null||p.png.Length==0){
                     if(!encoder)encoder=new Texture2D(FlowPaint.Size,FlowPaint.Size,TextureFormat.RGBA32,false);
-                    encoder.LoadRawTextureData(brush.Render(input,(x+80)*16,(60-y-side)*16));
+                    var rgba=brush.Render(input,(worldOffset+x+80)*16,(60-y-side)*16);
+                    if(road&&x==96){
+                        for(int row=0;row<FlowPaint.Size;row++)
+                            System.Array.Clear(rgba,(row*FlowPaint.Size+64)*4,(FlowPaint.Size-64)*4);
+                    }
+                    encoder.LoadRawTextureData(rgba);
                     encoder.Apply(false,false);
                     p.png=encoder.EncodeToPNG();
                     p.source=(byte[])input.Clone();
@@ -243,7 +262,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         }finally{Dispose(encoder);}
         foreach(var p in old.Values){Release(p);changed=true;}
         patches=fresh;
-        Display();
+        if(preview)Display();
         if(changed){
             EditorUtility.SetDirty(this);
             if(!EditorApplication.isPlayingOrWillChangePlaymode)EditorSceneManager.MarkSceneDirty(gameObject.scene);

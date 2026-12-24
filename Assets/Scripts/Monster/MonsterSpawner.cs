@@ -10,6 +10,7 @@ public class MonsterSpawner : MonoBehaviour
 
     [Header("Save Identity")]
     [SerializeField] private string spawnerID;
+    [SerializeField] private bool streamWithTerrain;
     private bool restoredFromSave;
     public string SpawnerID => spawnerID;
     [Header("Spawn Area")]
@@ -75,6 +76,11 @@ public class MonsterSpawner : MonoBehaviour
 
         for (int i = 0; i < maxMonsters; i++)
         {
+            if (streamWithTerrain && !PlayerNearby())
+            {
+                respawnQueue.Add(Time.time);
+                continue;
+            }
             if (spawnOnStart && SpawnMonster())
                 continue;
 
@@ -214,8 +220,19 @@ public class MonsterSpawner : MonoBehaviour
             respawnQueue.Count
         );
     }
+    public void BindRoadPlayer(Transform traveller)
+    {
+        if (streamWithTerrain) player = traveller;
+    }
+
+    private bool PlayerNearby()
+    {
+        return player != null &&
+            (player.position - transform.position).sqrMagnitude < 42f * 42f;
+    }
     private void Update()
     {
+        if (streamWithTerrain && !PlayerNearby()) return;
         CheckDeadMonsters();
         ProcessRespawnQueue();
     }
@@ -283,6 +300,7 @@ public class MonsterSpawner : MonoBehaviour
             spawnPosition,
             Quaternion.identity
         );
+        if (streamWithTerrain) monster.transform.SetParent(transform, true);
         MonsterController controller =
         monster.GetComponent<MonsterController>();
 

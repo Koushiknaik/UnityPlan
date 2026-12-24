@@ -6,6 +6,7 @@ namespace Era.TidevaleEdit {
 [DefaultExecutionOrder(200)]
 public sealed class TidevaleEditWind : MonoBehaviour {
     public Camera view;
+    public bool foliageOnly;
     public Sprite[] frames;
     public Transform[] crowns;
     [Range(0,1)] public float strength = .72f;
@@ -71,6 +72,7 @@ public sealed class TidevaleEditWind : MonoBehaviour {
         }
         rest = new Vector3[crowns.Length];
         for(int i=0;i<rest.Length;i++) if(crowns[i]) rest[i]=crowns[i].localPosition;
+        if(foliageOnly)return;
         if(frames==null||frames.Length==0){
             frames=new Sprite[12];
             for(int i=0;i<frames.Length;i++){
