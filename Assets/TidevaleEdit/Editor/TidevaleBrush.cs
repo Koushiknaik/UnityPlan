@@ -164,7 +164,7 @@ public sealed class TidevaleBrush : EditorWindow {
         source=(Sprite)EditorGUILayout.ObjectField("Sprite",source,typeof(Sprite),false);
         using(new EditorGUI.DisabledScope(!source)){
             if(GUILayout.Button("Save as tile and paint")){
-                var file=region??EditorUtility.SaveFilePanelInProject("New tile","CustomTile","asset","Choose a new tile name.");
+                var file=EditorUtility.SaveFilePanelInProject("New tile","CustomTile","asset","Choose a new tile name.");
                 if(!string.IsNullOrEmpty(file)){
                     var t=ScriptableObject.CreateInstance<Tile>();
                     t.sprite=source;
