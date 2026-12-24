@@ -47,6 +47,12 @@ public sealed class TerraceEditor : Editor {
         }
         if(t.rim==null||t.rim.Length<4){DrawDefaultInspector();return;}
         Toolbar();
+        EditorGUILayout.LabelField("High ground",t.lowerInside?"Outside the outline":"Inside the outline");
+        if(GUILayout.Button("Flip high side")){
+            Cancel();
+            Apply(t,t.rim,t.palette,t.rise,t.stairWidth,true);
+        }
+        EditorGUILayout.HelpBox("Flips the whole loop, including stairs and waterfalls. Green marks high ground. Orange marks low ground.",MessageType.Info);
         bool waterfalls=EditorGUILayout.Toggle("Auto waterfalls",t.autoWaterfalls);
         if(waterfalls!=t.autoWaterfalls){
             Undo.RecordObject(t,"Change cliff waterfalls");
@@ -96,7 +102,7 @@ public sealed class TerraceEditor : Editor {
 
     // Keep scene data untouched during a drag. Store the new rim, rendered
     // sprite and collider paths as one undo operation only on release.
-    void Apply(Terrace t,Terrace.Knot[] shape,Terrace.Palette palette,float rise,float width){
+    void Apply(Terrace t,Terrace.Knot[] shape,Terrace.Palette palette,float rise,float width,bool flip=false){
         for(int i=0;i<shape.Length;i++){
             if(Vector2.Distance(shape[i].point,shape[(i+1)%shape.Length].point)<MinSpace){
                 Warn("Leave a little more space between points.");return;
@@ -107,6 +113,7 @@ public sealed class TerraceEditor : Editor {
         Undo.SetCurrentGroupName("Edit cliff");
         Undo.RegisterCompleteObjectUndo(t,"Edit cliff");
         try{
+            if(flip)t.lowerInside=!t.lowerInside;
             t.rim=shape;t.palette=palette;t.rise=rise;t.stairWidth=width;
             TerraceBake.Apply(t);
             if(PrefabUtility.IsPartOfPrefabInstance(t))PrefabUtility.RecordPrefabInstancePropertyModifications(t);
@@ -231,8 +238,10 @@ public sealed class TerraceEditor : Editor {
                 inside[j]=tr.TransformPoint(n.p-n.n*n.half);
                 outside[j]=tr.TransformPoint(n.p+n.n*n.half);
             }
-            Handles.color=new Color(0,1,1,.65f);
-            Handles.DrawAAPolyLine(2,inside);Handles.DrawAAPolyLine(2,outside);
+            Handles.color=new Color(.45f,1f,.18f,.95f);
+            Handles.DrawAAPolyLine(3,inside);
+            Handles.color=new Color(1f,.52f,.15f,.95f);
+            Handles.DrawAAPolyLine(3,outside);
             Handles.color=new Color(0,0,0,.65f);Handles.DrawAAPolyLine(5,mid);
             Handles.color=Color.cyan;Handles.DrawAAPolyLine(2,mid);
             for(int i=0;i<shape.Length;i++){

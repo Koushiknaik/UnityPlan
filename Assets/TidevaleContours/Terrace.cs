@@ -8,6 +8,8 @@ public sealed class Terrace:MonoBehaviour {
     }
     public enum Palette { Granite, Pine, Amber }
     public Palette palette;
+    [Tooltip("Lower the inside of this loop by one level, leaving its surroundings unchanged.")]
+    public bool lowerInside;
     [Tooltip("Generate waterfalls only where a water channel crosses this cliff.")]
     public bool autoWaterfalls=true;
     [Range(1.3f,4)] public float rise=2.6f;
@@ -42,8 +44,9 @@ public sealed class Terrace:MonoBehaviour {
             float sq=(p-a-u*edge).sqrMagnitude;
             if(sq<best){best=sq;span=Mathf.Lerp(baked[i-1].z,baked[i].z,u);}
         }
-        if(span<=0)return inside?1:0;
-        return Mathf.Clamp01(.5f+(inside?1:-1)*Mathf.Sqrt(best)/(2*span));
+        float level=span<=0 ? (inside ? 1f : 0f)
+            : Mathf.Clamp01(.5f+(inside?1:-1)*Mathf.Sqrt(best)/(2*span));
+        return lowerInside ? -level : level;
     }
 }
 }

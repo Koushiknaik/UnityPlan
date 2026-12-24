@@ -18,7 +18,8 @@ internal static class CliffColor {
     double tone=(q-.5)*13+(grain-.5)*7;
     int color=0;alpha=255;
     if(gate<0 && abs(d)<half+6){
-        double t=d+half+6;
+        // Keep tread highlights above the risers on both sides of a hill.
+        double t=(ny<0?-d:d)+half+6;
         double step=(half*2+12)/max(5,floor((2*half+12)/7));
         double k=fract(t/step);
         double slab=fract((s+floor(t/step)*12)/24);
@@ -60,6 +61,23 @@ internal static class CliffColor {
             if(top> -1)tone+=40;
             if(top< -2)alpha=155;
         }
+    }
+    // Viewed from the south, the far wall is occluded by the plateau.
+    // Fade its exposed stone into a narrow contact shadow on the low side.
+    if(ny<-.10 && gate>=0){
+        double back=min(1,(-ny-.10)/.65);
+        back=back*back*(3-2*back);
+        double shade=max(0,min(1,(top-1)/max(3,half*1.8)));
+        double coverage=top< -3?0:top<1?85:145*(1-shade)*(1-shade);
+        int target=top<1?(style==1?0x6f993e:style==2?0xba8d44:0x998371):0x282032;
+        int mixed=0;
+        for(int bit=0;bit<=16;bit+=8){
+            double channel=((color>>bit)&255)*(1-back)+((target>>bit)&255)*back;
+            mixed|=(int)channel<<bit;
+        }
+        color=mixed;
+        tone*=1-back;
+        alpha=(int)(alpha*(1-back)+coverage*back);
     }
     int rgb=0;
     for(int i=0;i<=16;i+=8)rgb|=(int)min(255,max(0,((color>>i)&255)+tone))<<i;

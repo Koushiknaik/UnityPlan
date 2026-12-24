@@ -42,6 +42,7 @@ internal static class TerraceBake {
             float u=segment+(i-start)/(float)steps[segment];
             Vector2 p=Curve(t,u),dir=(Curve(t,u+.002f)-Curve(t,u-.002f)).normalized;
             var normal=new Vector2(-dir.y,dir.x)*(area<0?1:-1);
+            if(t.lowerInside)normal=-normal;
             if(i>0)length+=Vector2.Distance(p,nodes[i-1].p);
             if(i==start&&t.rim[segment].stairs)doors.Add(length);
             nodes[i]=new Node{p=p,n=normal,segment=segment,arc=length,half=t.rise*(6.4f-normal.y*2.55f)/16f};
@@ -126,7 +127,7 @@ internal static class TerraceBake {
         }
         string folder=Dir+"Generated";
         if(!AssetDatabase.IsValidFolder(folder))AssetDatabase.CreateFolder(Dir.TrimEnd('/'),"Generated");
-        var key=new System.Text.StringBuilder("rim3|");
+        var key=new System.Text.StringBuilder("rim4|");
         key.Append(t.palette).Append('|').Append(left).Append('|').Append(top).Append('|').Append(w).Append('|').Append(h);
         foreach(var node in nodes)key.Append('|').Append(JsonUtility.ToJson(node));
         string file=folder+"/Rim_"+Hash128.Compute(key.ToString())+".png";
