@@ -32,7 +32,7 @@ public sealed class TidevaleTerrain : TileBase {
         data.transform=Matrix4x4.identity;
         data.color=Color.white;
         data.flags=TileFlags.LockAll;
-        data.colliderType=kind<=1 ? Tile.ColliderType.Grid : Tile.ColliderType.None;
+        data.colliderType=kind<=1||kind==13 ? Tile.ColliderType.Grid : Tile.ColliderType.None;
     }
 }
 }

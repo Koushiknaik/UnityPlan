@@ -40,7 +40,7 @@ public static class TidevaleEditBuilder {
   if(!SortingLayer.layers.Any(l=>l.name=="Actor")||!SortingLayer.layers.Any(l=>l.name=="Ground"))
    throw new System.Exception("Sorting layers added. Reopen Unity and run Build Island again.");
  }
- static Sprite Load(string path,int ppu=32){
+ internal static Sprite Load(string path,int ppu=32){
   var imp=(TextureImporter)AssetImporter.GetAtPath(path);
   if(imp==null)throw new System.Exception("Missing "+path);
   if(imp.textureType!=TextureImporterType.Sprite||imp.spriteImportMode!=SpriteImportMode.Single||imp.spritePixelsPerUnit!=ppu||imp.mipmapEnabled||imp.filterMode!=FilterMode.Point||imp.textureCompression!=TextureImporterCompression.Uncompressed){

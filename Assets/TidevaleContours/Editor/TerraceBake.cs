@@ -138,6 +138,7 @@ internal static class TerraceBake {
         t.SetShape(data);EditorUtility.SetDirty(t);
         sr.sprite=sp;sr.sortingLayerName="Ground";sr.sortingOrder=5;
         EditorUtility.SetDirty(sr);EditorUtility.SetDirty(col);
+        CascadeBuilder.Queue();
         return nodes;
     }
 }

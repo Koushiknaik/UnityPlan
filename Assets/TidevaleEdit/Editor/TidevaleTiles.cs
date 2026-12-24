@@ -5,8 +5,8 @@ using UnityEngine;
 namespace Era.TidevaleEdit {
 internal static class TidevaleTiles {
     public const string Root="Assets/TidevaleEdit/";
-    public static readonly string[] Keys={"sea","water","grass","pine","gold","stone","sand","path","plaza","bridge","crop","vertical"};
-    public static readonly string[] Labels={"Deep sea","Water","Grass","Forest","Autumn","Stone","Sand","Path","Plaza","Bridge H","Crops","Bridge V"};
+    public static readonly string[] Keys={"sea","water","grass","pine","gold","stone","sand","path","plaza","bridge","crop","vertical","lava","basalt","ash","snow","marsh","badlands"};
+    public static readonly string[] Labels={"Deep sea","Water","Grass","Forest","Autumn","Stone","Sand","Path","Plaza","Bridge H","Crops","Bridge V","Lava","Basalt","Ash","Snow","Marsh","Badlands"};
     public static TidevaleTerrain Read(int i) => AssetDatabase.LoadAssetAtPath<TidevaleTerrain>(Root+"Tiles/"+Labels[i]+".asset");
     static int Canon(int bits){
         for(int i=0;i<4;i++)
@@ -34,10 +34,27 @@ internal static class TidevaleTiles {
             arr[k]=Read(k);
             if(arr[k])continue;
             var tile=ScriptableObject.CreateInstance<TidevaleTerrain>();
-            tile.kind=k;
+            // 12 is reserved for empty cells in existing Flow patch saves.
+            tile.kind=k<12?k:k+1;
             tile.variants=new Sprite[263];
             string path=Root+"Tiles/"+Labels[k]+".asset";
             AssetDatabase.CreateAsset(tile,path);
+            if(k>=12){
+                var colors=new[]{0xff5922,0x453f52,0x978892,0xe1f3ff,0x59826b,0xba6247};
+                var texture=new Texture2D(16,16,TextureFormat.RGBA32,false);
+                texture.name=Keys[k];texture.filterMode=FilterMode.Point;
+                int c=colors[k-12];
+                for(int y=0;y<16;y++)for(int x=0;x<16;x++){
+                    var tone=new Color32((byte)(c>>16),(byte)(c>>8),(byte)c,255);
+                    texture.SetPixel(x,y,Color.Lerp(tone,Color.black,((x*31+y*17+x*y)%9)*.017f));
+                }
+                texture.Apply();
+                AssetDatabase.AddObjectToAsset(texture,tile);
+                var icon=Sprite.Create(texture,new Rect(0,0,16,16),Vector2.one*.5f,16,0,SpriteMeshType.FullRect);
+                icon.name=Keys[k];AssetDatabase.AddObjectToAsset(icon,tile);
+                for(int i=0;i<263;i++)tile.variants[i]=icon;
+                EditorUtility.SetDirty(tile);arr[k]=tile;continue;
+            }
             var sprites=new Sprite[54];
             for(int j=0;j<54;j++){
                 int id=k*54+j;

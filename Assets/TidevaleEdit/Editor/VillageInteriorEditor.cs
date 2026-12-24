@@ -112,7 +112,10 @@ public sealed class VillageInteriorEditor : EditorWindow {
     void FocusRoom(){
         Frame(maps[0].CellToWorld(new Vector3Int(127,3,0)),13);
     }
+    internal void StopEditing(){Finish();editing=false;Repaint();}
     void OnGUI(){
+        if(Event.current.type==EventType.MouseDown)WorldStudio.StopTools();
+        if(GUILayout.Button("World Studio   /   Create and furnish houses")){Finish();editing=false;WorldStudio.OpenHomes();return;}
         if(EditorApplication.isPlayingOrWillChangePlaymode){
             EditorGUILayout.HelpBox("Exit Play Mode to edit the interior.",MessageType.Info);return;
         }

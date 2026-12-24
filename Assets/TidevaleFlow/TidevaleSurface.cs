@@ -129,7 +129,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
             if(!t){grid[i]=12;continue;}
             if(!palette.TryGetValue(t,out int k)){
                 k=Kind(t);
-                if(k<0||k>11){
+                if(k<0||k==12||k>18){
                     original.forceRenderingOff=false;
                     foreach(var patch in patches)Release(patch);
                     Debug.LogError("Use only TidevaleEdit terrain tiles here. Move other tiles to a separate tilemap.",this);return;

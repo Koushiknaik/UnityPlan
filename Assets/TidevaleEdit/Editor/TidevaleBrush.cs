@@ -22,6 +22,7 @@ public sealed class TidevaleBrush : EditorWindow {
 
     [MenuItem("Tools/TidevaleEdit/New Terrain")]
     internal static void NewTerrain(){
+        WorldStudio.StopTools();
         var window=GetWindow<TidevaleBrush>("Terrain Brush");
         window.End();window.painting=false;window.creating=true;window.destination=0;window.initialFill=0;
         window.minSize=new Vector2(310,450);
@@ -59,12 +60,18 @@ public sealed class TidevaleBrush : EditorWindow {
         if(GUILayout.Button("Cancel"))creating=false;
     }
 
-    void CreateMap(){
+    internal static void NewRegion(string path,int fill){
+        var w=GetWindow<TidevaleBrush>("Terrain Brush");
+        w.End();w.painting=false;w.destination=0;w.width=w.height=128;w.initialFill=fill;
+        w.CreateMap(path);
+    }
+    internal void StopBrush(){End();painting=false;Repaint();}
+    void CreateMap(string region=null){
         bool fresh=destination==0;
         string file=null;
         if(fresh){
             if(!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())return;
-            file=EditorUtility.SaveFilePanelInProject("Save new terrain","MyTerrain","unity","Use a new scene name.");
+            file=region??EditorUtility.SaveFilePanelInProject("Save new terrain","MyTerrain","unity","Use a new scene name.");
             if(string.IsNullOrEmpty(file))return;
             if(System.IO.File.Exists(file))file=AssetDatabase.GenerateUniqueAssetPath(file);
             if(string.IsNullOrEmpty(file))throw new System.Exception("Choose a new scene filename.");
@@ -86,6 +93,13 @@ public sealed class TidevaleBrush : EditorWindow {
         if(objects>=0&&LayerMask.NameToLayer("Obstacle")<0)map.gameObject.layer=objects;
         if(!fresh)map.GetComponent<TilemapRenderer>().sortingOrder=1;
         var water=AssetDatabase.LoadAssetAtPath<Material>("Assets/TidevaleContours/Water.mat");
+        if(!water){
+            var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/TidevaleContours/ContourWater.shader");
+            if(shader&&!System.IO.File.Exists("Assets/TidevaleContours/Water.mat")){
+                water=new Material(shader);
+                AssetDatabase.CreateAsset(water,"Assets/TidevaleContours/Water.mat");
+            }
+        }
         if(water)map.GetComponent<TilemapRenderer>().sharedMaterial=water;
         if(fresh&&initialFill>0){
             var cells=new TileBase[width*height];
@@ -150,7 +164,7 @@ public sealed class TidevaleBrush : EditorWindow {
         source=(Sprite)EditorGUILayout.ObjectField("Sprite",source,typeof(Sprite),false);
         using(new EditorGUI.DisabledScope(!source)){
             if(GUILayout.Button("Save as tile and paint")){
-                var file=EditorUtility.SaveFilePanelInProject("New tile","CustomTile","asset","Choose a new tile name.");
+                var file=region??EditorUtility.SaveFilePanelInProject("New tile","CustomTile","asset","Choose a new tile name.");
                 if(!string.IsNullOrEmpty(file)){
                     var t=ScriptableObject.CreateInstance<Tile>();
                     t.sprite=source;
@@ -213,7 +227,7 @@ public sealed class TidevaleBrush : EditorWindow {
     }
 
     static bool Natural(TileBase t){
-        return t is TidevaleTerrain terrain && terrain.kind>=0 && terrain.kind<=8;
+        return t is TidevaleTerrain terrain && terrain.kind>=0 && (terrain.kind<=8||terrain.kind>=13);
     }
 
     TileBase Rounded(Vector3Int cell,TileBase current){
@@ -259,6 +273,7 @@ public sealed class TidevaleBrush : EditorWindow {
         OpenFor(selected);
     }
     internal static void OpenFor(Tilemap map){
+        WorldStudio.StopTools();
         var w=GetWindow<TidevaleBrush>("Terrain Brush");
         w.End();
         w.target=map;w.creating=false;w.custom=false;
@@ -269,7 +284,7 @@ public sealed class TidevaleBrush : EditorWindow {
         w.Show();
     }
     void Reload(){
-        tiles=new TidevaleTerrain[12];
+        tiles=new TidevaleTerrain[TidevaleTiles.Keys.Length];
         for(int i=0;i<tiles.Length;i++)tiles[i]=TidevaleTiles.Read(i);
     }
     void OnEnable(){
@@ -284,12 +299,14 @@ public sealed class TidevaleBrush : EditorWindow {
     }
     void Refresh(){if(target)target.RefreshAllTiles();SceneView.RepaintAll();}
     void OnGUI(){
+        if(Event.current.type==EventType.MouseDown)WorldStudio.StopTools();
         scroll=EditorGUILayout.BeginScrollView(scroll);
         try{DrawPanel();}finally{EditorGUILayout.EndScrollView();}
     }
     void DrawPanel(){
         EditorGUILayout.LabelField("TIDEVALE   /   TERRAIN",EditorStyles.boldLabel);
         if(creating){CreatePanel();return;}
+        if(GUILayout.Button("World Studio   /   Trees, homes and regions"))WorldStudio.Open();
         if(GUILayout.Button("New Terrain")){End();painting=false;creating=true;destination=0;initialFill=0;scroll=Vector2.zero;return;}
         var next=(Tilemap)EditorGUILayout.ObjectField("Paint on",target,typeof(Tilemap),true);
         if(next!=target){End();target=next;painting=false;}
@@ -317,7 +334,7 @@ public sealed class TidevaleBrush : EditorWindow {
                 if(GUILayout.Button("Prepare tiles"))tiles=TidevaleTiles.Prepare();
                 return;
             }
-            for(int i=0;i<12;i++){
+            for(int i=0;i<tiles.Length;i++){
                 if(i%3==0)EditorGUILayout.BeginHorizontal();
                 var old=GUI.backgroundColor;
                 if(choice==i)GUI.backgroundColor=new Color(.46f,1f,.56f);
@@ -329,7 +346,7 @@ public sealed class TidevaleBrush : EditorWindow {
                 if(sp){
                     var src=sp.rect;
                     GUI.DrawTextureWithTexCoords(new Rect(rect.center.x-14,rect.y+3,28,28),sp.texture,
-                        new Rect(src.x/1024f,src.y/1024f,src.width/1024f,src.height/1024f));
+                        new Rect(src.x/sp.texture.width,src.y/sp.texture.height,src.width/sp.texture.width,src.height/sp.texture.height));
                 }
                 GUI.Label(new Rect(rect.x,rect.y+31,rect.width,18),TidevaleTiles.Labels[i],EditorStyles.centeredGreyMiniLabel);
                 if(i%3==2)EditorGUILayout.EndHorizontal();
@@ -347,6 +364,7 @@ public sealed class TidevaleBrush : EditorWindow {
             EditorSceneManager.MarkSceneDirty(stroke.gameObject.scene);
             var surface=stroke.GetComponent<TidevaleSurface>();
             if(surface&&surface.isActiveAndEnabled)surface.Bake(false);
+            TidevaleContours.CascadeBuilder.Queue();
         }
         stroke=null;originals.Clear();touched.Clear();
     }
