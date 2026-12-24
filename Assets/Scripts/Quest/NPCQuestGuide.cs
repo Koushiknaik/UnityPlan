@@ -82,6 +82,30 @@ public class NPCQuestGuide : MonoBehaviour
         return point;
     }
 
+    private Era.TidevaleEdit.WorldHome researchHome;
+    // This check also runs when a designer uses entirely manual routes.
+    private void LocateResearchRoom()
+    {
+        if (researchHome || !guideQuest || guideQuest.questID != "first_evolution") return;
+        foreach (var root in gameObject.scene.GetRootGameObjects())
+        {
+            foreach (var home in root.GetComponentsInChildren<Era.TidevaleEdit.WorldHome>())
+            {
+                if (home.name != "Research Home" || !home.room) continue;
+                researchHome = home;
+                return;
+            }
+        }
+    }
+
+    private bool InLab(Vector3 point)
+    {
+        if (!researchHome || !researchHome.room) return false;
+        var local = researchHome.room.InverseTransformPoint(point);
+        return Mathf.Abs(local.x) <= researchHome.width * .5f &&
+            local.y >= 0 && local.y <= researchHome.depth;
+    }
+
     private void BindResearchHome()
     {
         if (!guideQuest || guideQuest.questID != "first_evolution" ||
@@ -93,16 +117,12 @@ public class NPCQuestGuide : MonoBehaviour
         var enterVisit = Array.Find(visitLocations, v => v != null && v.locationID == "research_center");
         var exitVisit = Array.Find(visitLocations, v => v != null && v.locationID == "research_house_exit");
         if (house == null || machine == null || exit == null || enterVisit == null || exitVisit == null) return;
-        if (house.teleportPoint && enterVisit.arrivalPoint && exitVisit.arrivalPoint &&
-            exit.waypoints != null && exit.waypoints.Length > 0 &&
-            !Array.Exists(exit.waypoints, p => !p)) return;
 
-        Era.TidevaleEdit.WorldHome lab = null;
+        LocateResearchRoom();
+        var lab = researchHome;
         ReconstructionChamber chamber = null;
         foreach (var root in gameObject.scene.GetRootGameObjects())
         {
-            foreach (var home in root.GetComponentsInChildren<Era.TidevaleEdit.WorldHome>())
-                if (home.name == "Research Home") lab = home;
             if (!chamber) chamber = root.GetComponentInChildren<ReconstructionChamber>();
         }
         if (!lab || !lab.exterior || !lab.room || !chamber)
@@ -126,13 +146,16 @@ public class NPCQuestGuide : MonoBehaviour
         var inside = LabPoint(labInside, "Chief inside lab", -1.25f, .1f);
         var road = LabPoint(lab.exterior, "Lab approach", .4f, -7.8f);
         var junction = LabPoint(lab.exterior, "Village junction", 4.1f, -7.8f);
-        var previousApproach = house.waypoints != null && house.waypoints.Length > 1
-            ? house.waypoints[1] : null;
-        house.waypoints = new[] { junction, road, outside };
-        house.teleportOnArrival = true;
-        house.teleportPoint = inside;
-        enterVisit.arrivalPoint = labInside;
-        exitVisit.arrivalPoint = labOutside;
+        // Replace only the original village_sample route to the retired doorway.
+        // Leave the serialized waypoint arrays intact even in Play Mode.
+        var originalHouse = house.waypoints;
+        bool retired = originalHouse != null && originalHouse.Length == 3 &&
+            Near(originalHouse[0], 66.97f, 5.89f) && Near(originalHouse[1], 67.29f, -.16f) &&
+            Near(originalHouse[2], 75.52f, .43f);
+        if (retired) labRoad = new[] { junction, road, outside };
+        if (house.teleportOnArrival && !house.teleportPoint) house.teleportPoint = inside;
+        if (!enterVisit.arrivalPoint) enterVisit.arrivalPoint = labInside;
+        if (!exitVisit.arrivalPoint) exitVisit.arrivalPoint = labOutside;
 
         // The functional chamber was left in the retired room. Keep the same
         // object, inventory, UI bindings and save data. Leave custom placements alone.
@@ -145,20 +168,61 @@ public class NPCQuestGuide : MonoBehaviour
         var middle = LabPoint(lab.room, "Lab aisle middle", -1.4f, 5.1f);
         var end = LabPoint(lab.room, "Lab aisle end", -1.4f, 6.8f);
         var beside = LabPoint(lab.room, "Chief beside chamber", -2.8f, 7.65f);
-        machine.waypoints = new[] { aisle, middle, end, beside };
-        exit.waypoints = new[] { beside, end, middle, aisle, inside };
-        exit.teleportOnArrival = true;
-        exit.teleportPoint = outside;
+        labAisle = new[] { aisle, middle, end, beside };
+        labReturn = new[] { beside, end, middle, aisle, inside };
+        if (exit.teleportOnArrival && !exit.teleportPoint) exit.teleportPoint = outside;
 
         var recovery = FindRoute("chief_to_recovery");
-        if (recovery != null && recovery.waypoints != null && recovery.waypoints.Length >= 2 &&
-            previousApproach && recovery.waypoints[0] == previousApproach)
+        if (retired && recovery != null && recovery.waypoints != null &&
+            recovery.waypoints.Length >= 2 && recovery.waypoints[0] == originalHouse[1] &&
+            recovery.waypoints[1] == originalHouse[0])
         {
-            recovery.waypoints[0] = road;
-            recovery.waypoints[1] = junction;
+            labRecovery = (Transform[])recovery.waypoints.Clone();
+            labRecovery[0] = road;
+            labRecovery[1] = junction;
         }
         Physics2D.SyncTransforms();
         Debug.Log("[Chief] Research Home routes connected to the current doors.", this);
+    }
+
+    private Transform[] labRoad, labAisle, labReturn, labRecovery;
+
+    private static bool Near(Transform point, float x, float y)
+    {
+        return point && Vector2.Distance(point.position, new Vector2(x,y)) < .025f;
+    }
+
+    private NPCGuideRoute ResolveRoute(NPCGuideRoute route)
+    {
+        Transform[] fallback;
+        switch (route.routeID)
+        {
+            case "chief_to_house": fallback = labRoad; break;
+            case "chief_to_machine": fallback = labAisle; break;
+            case "chief_to_exit": fallback = labReturn; break;
+            case "chief_to_recovery": fallback = labRecovery; break;
+            default: return route;
+        }
+        if (fallback == null) return route;
+        Transform[] points = route.waypoints;
+        if (points == null || points.Length == 0) points = fallback;
+        else if (points.Length != fallback.Length) return route;
+        else if (route.routeID == "chief_to_machine" || route.routeID == "chief_to_exit")
+        {
+            points = (Transform[])points.Clone();
+            for (int i=0; i<points.Length; i++)
+            {
+                var point = points[i];
+                if (!point || (point.name.StartsWith("Machine way point", StringComparison.Ordinal)
+                    && !InLab(point.position) && Vector2.Distance(point.position, new Vector2(130,5)) < 8f))
+                    points[i] = fallback[i];
+            }
+        }
+        else points = fallback;
+        return new NPCGuideRoute {
+            routeID = route.routeID, waypoints = points,
+            teleportOnArrival = route.teleportOnArrival, teleportPoint = route.teleportPoint
+        };
     }
 
     public Transform TutorialTarget(QuestData quest, QuestObjective objective)
@@ -188,6 +252,7 @@ public class NPCQuestGuide : MonoBehaviour
 
     private void Start()
     {
+        LocateResearchRoom();
         if (player == null)
         {
             PlayerController controller =
@@ -255,6 +320,15 @@ public class NPCQuestGuide : MonoBehaviour
 
     private void CheckQuestObjective()
     {
+        // The door places the player in the room before the fade finishes.
+        // Accept the whole room, including saves resumed away from the spawn.
+        if (Manager.IsCurrentObjective(QuestObjectiveType.VisitLocation, "research_center")
+            && InLab(player.position))
+        {
+            Manager.ReportProgress(QuestObjectiveType.VisitLocation, "research_center", 1);
+            return;
+        }
+
         if (CheckQuestTeleport())
             return;
         if (questRoutes != null)
@@ -302,6 +376,7 @@ public class NPCQuestGuide : MonoBehaviour
     }
     private void StartRoute(NPCGuideRoute route)
     {
+        route = ResolveRoute(route);
         if (route.waypoints == null ||
             route.waypoints.Length == 0)
         {
@@ -335,7 +410,8 @@ public class NPCQuestGuide : MonoBehaviour
         // check would otherwise wait forever on opposite sides of the door.
         Transform arrived = activeRoute.routeID == "chief_to_house" ? labInside :
             activeRoute.routeID == "chief_to_exit" ? labOutside : null;
-        if (arrived && Vector2.Distance(player.position, arrived.position) <= 1.5f)
+        if ((activeRoute.routeID == "chief_to_house" && InLab(player.position)) ||
+            (arrived && Vector2.Distance(player.position, arrived.position) <= 1.5f))
         {
             CompleteRoute();
             return;
@@ -704,7 +780,7 @@ public class NPCQuestGuide : MonoBehaviour
             StartRoute(restoredRoute);
 
             if (!isGuiding || data.waypointIndex < 0 ||
-                data.waypointIndex > restoredRoute.waypoints.Length)
+                data.waypointIndex > activeRoute.waypoints.Length)
             {
                 throw new Exception("Invalid saved NPC waypoint.");
             }
