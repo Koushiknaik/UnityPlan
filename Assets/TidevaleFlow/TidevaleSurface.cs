@@ -30,7 +30,9 @@ public sealed class TidevaleSurface : MonoBehaviour {
             EditorApplication.update+=Tick;
             EditorSceneManager.sceneSaving+=OnSave;
             Tilemap.tilemapTileChanged+=Changed;
-            Undo.undoRedoPerformed+=Queue;
+            Undo.undoRedoPerformed+=RequestPreview;
+            PrefabStage.prefabSaving+=BeforePrefabSave;
+            EditorApplication.playModeStateChanged+=OnPlayChange;
             Queue();
             return;
         }
@@ -42,7 +44,10 @@ public sealed class TidevaleSurface : MonoBehaviour {
         EditorApplication.update-=Tick;
         EditorSceneManager.sceneSaving-=OnSave;
         Tilemap.tilemapTileChanged-=Changed;
-        Undo.undoRedoPerformed-=Queue;
+        Undo.undoRedoPerformed-=RequestPreview;
+        PrefabStage.prefabSaving-=BeforePrefabSave;
+        EditorApplication.playModeStateChanged-=OnPlayChange;
+        draft=false;
 #endif
         if(original)original.forceRenderingOff=false;
         foreach(var p in patches)Release(p);
@@ -151,16 +156,40 @@ public sealed class TidevaleSurface : MonoBehaviour {
         edgeSamples=samples;
         BakeInternal(true,false);
     }
-    bool queued;
+    // Editor preference only. Never store draft state on a scene or prefab.
+    public static bool FastPainting {
+        get => EditorPrefs.GetBool("Tidevale.FastPainting",true);
+        set => EditorPrefs.SetBool("Tidevale.FastPainting",value);
+    }
+    bool queued,draft;
     double next;
-    void Queue(){queued=true;}
-    void Changed(Tilemap map,Tilemap.SyncTile[] changes){if(map==terrain)Queue();}
-    void OnSave(Scene scene,string path){if(this && scene==gameObject.scene)Bake(false);}
+    void Queue(){queued=true;next=0;}
+    public void RequestPreview(){
+        if(!isActiveAndEnabled||!original||Application.IsPlaying(gameObject))return;
+        queued=true;
+        next=EditorApplication.timeSinceStartup+.45;
+        if(draft)return;
+        draft=true;
+        original.forceRenderingOff=false;
+        foreach(var patch in patches)if(patch.view)patch.view.enabled=false;
+    }
+    void Changed(Tilemap map,Tilemap.SyncTile[] changes){
+        if(map==terrain&&changes!=null&&changes.Length>0)RequestPreview();
+    }
+    void OnSave(Scene scene,string path){
+        if(this&&scene==gameObject.scene&&queued)Bake(false);
+    }
+    void BeforePrefabSave(GameObject root){
+        if(this&&root&&queued&&transform.IsChildOf(root.transform))Bake(false);
+    }
+    void OnPlayChange(PlayModeStateChange state){
+        if(this&&queued&&state==PlayModeStateChange.ExitingEditMode)Bake(false);
+    }
     void Tick(){
-        if(!this||!isActiveAndEnabled||EditorApplication.isCompiling||EditorApplication.isUpdating||
-           EditorApplication.isPlayingOrWillChangePlaymode||!queued||EditorApplication.timeSinceStartup<next)return;
+        if(!queued||!this||!isActiveAndEnabled||EditorApplication.isCompiling||EditorApplication.isUpdating||
+           EditorApplication.isPlayingOrWillChangePlaymode||EditorApplication.timeSinceStartup<next)return;
+        if(draft&&(FastPainting||GUIUtility.hotControl!=0))return;
         Bake(false);
-        next=EditorApplication.timeSinceStartup+.085;
     }
     static int Floor12(int v)=>Mathf.FloorToInt(v/12f)*12;
     static bool Same(byte[] a,byte[] b){
@@ -179,7 +208,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
     void BakeInternal(bool force,bool preview){
         bool road=edgeSamples!=null&&edgeSamples.Length==768;
         if(!isActiveAndEnabled||!terrain||Application.IsPlaying(gameObject))return;
-        queued=false;
+        queued=false;draft=false;
         // New maps and maps erased down to the last cell have no surface.
         if(terrain.GetUsedTilesCount()==0){
             original.forceRenderingOff=false;
@@ -262,7 +291,10 @@ public sealed class TidevaleSurface : MonoBehaviour {
         }finally{Dispose(encoder);}
         foreach(var p in old.Values){Release(p);changed=true;}
         patches=fresh;
-        if(preview)Display();
+        if(preview){
+            Display();
+            foreach(var patch in patches)if(patch.view)patch.view.enabled=true;
+        }
         if(changed){
             EditorUtility.SetDirty(this);
             if(!EditorApplication.isPlayingOrWillChangePlaymode)EditorSceneManager.MarkSceneDirty(gameObject.scene);

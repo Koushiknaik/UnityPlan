@@ -318,11 +318,19 @@ public sealed class TidevaleBrush : EditorWindow {
         }
         var surface=target.GetComponent<TidevaleSurface>();
         if(surface&&surface.isActiveAndEnabled){
-            EditorGUILayout.LabelField("Live blending enabled",EditorStyles.boldLabel);
-            if(GUILayout.Button("Refresh smooth terrain"))surface.Rebuild();
+            bool fast=TidevaleSurface.FastPainting;
+            bool wanted=EditorGUILayout.ToggleLeft("Fast painting",fast);
+            if(wanted!=fast)TidevaleSurface.FastPainting=wanted;
+            if(wanted)EditorGUILayout.HelpBox("Paint with tiles. Preview or save to update smooth terrain and waterfalls. In Prefab Mode turn off Auto Save while painting.",MessageType.Info);
+            if(GUILayout.Button("Preview smooth terrain")){
+                End();
+                surface.Bake(false);
+                TidevaleContours.CascadeBuilder.RefreshScene(target.gameObject.scene);
+                SceneView.RepaintAll();
+            }
         }else{
             if(GUILayout.Button("Enable live blending"))EnableBlend();
-            autoBlend=EditorGUILayout.ToggleLeft("Enable blending on first stroke",autoBlend);
+            if(!surface)autoBlend=EditorGUILayout.ToggleLeft("Enable blending on first stroke",autoBlend);
         }
         int previous=custom?2:smoothEdges?1:0;
         int tool=GUILayout.Toolbar(previous,new[]{"Paint","Smooth Edges","Custom tile"});
@@ -366,11 +374,14 @@ public sealed class TidevaleBrush : EditorWindow {
         if(stroke&&originals.Count>0){
             EditorSceneManager.MarkSceneDirty(stroke.gameObject.scene);
             var surface=stroke.GetComponent<TidevaleSurface>();
-            if(surface&&surface.isActiveAndEnabled)surface.Bake(false);
-            TidevaleContours.CascadeBuilder.Queue();
+            if(surface&&surface.isActiveAndEnabled)surface.RequestPreview();
+            if(!TidevaleSurface.FastPainting)TidevaleContours.CascadeBuilder.Queue();
         }
         stroke=null;originals.Clear();touched.Clear();
     }
+    readonly List<Vector3Int> batchCells=new List<Vector3Int>();
+    readonly List<TileBase> batchTiles=new List<TileBase>();
+    readonly HashSet<Vector3Int> batchSeen=new HashSet<Vector3Int>();
     void Draw(SceneView view){
         var e=Event.current;
         if(e.type==EventType.KeyDown && e.keyCode==KeyCode.Escape && painting){
@@ -395,28 +406,31 @@ public sealed class TidevaleBrush : EditorWindow {
         if(e.button!=0)return;
         if(e.type==EventType.MouseDown&&HandleUtility.nearestControl==id){
             var live=target.GetComponent<TidevaleSurface>();
-            if(!custom&&autoBlend&&(!live||!live.isActiveAndEnabled)&&!EnableBlend()){painting=false;e.Use();return;}
+            if(!custom&&autoBlend&&!live&&!EnableBlend()){painting=false;e.Use();return;}
             stroke=custom?Overlay():target;
             if(!stroke){Debug.LogError("Select the base Terrain tilemap. Custom tiles needs a separate layer.");return;}
             GUIUtility.hotControl=id;
             Undo.IncrementCurrentGroup();group=Undo.GetCurrentGroup();
-            Undo.RegisterCompleteObjectUndo(stroke,"Paint Tidevale terrain");
+
             dragging=true;last=p;
         }else if(e.type!=EventType.MouseDrag||!dragging||GUIUtility.hotControl!=id)return;
+        batchCells.Clear();batchTiles.Clear();batchSeen.Clear();
         int count=Mathf.Max(1,Mathf.Max(Mathf.Abs(last.x-p.x),Mathf.Abs(last.y-p.y)));
         for(int step=1;step<=count;step++){
             var at=Vector3Int.RoundToInt(Vector3.Lerp(last,p,step/(float)count));
             for(int y=-radius;y<=radius;y++)for(int x=-radius;x<=radius;x++){
                 if(x*x+y*y>(radius+.45f)*(radius+.45f))continue;
                 var cell=at+new Vector3Int(x,y,0);
-                if(smoothEdges&&!touched.Add(cell))continue;
+                if(!batchSeen.Add(cell)||(smoothEdges&&!touched.Add(cell)))continue;
                 var old=stroke.GetTile(cell);
                 TileBase t=smoothEdges?Rounded(cell,old):(e.shift?null:custom?customTile:tiles[choice]);
                 if(old==t)continue;
+                if(originals.Count==0)Undo.RegisterCompleteObjectUndo(stroke,"Paint Tidevale terrain");
                 if(!originals.ContainsKey(cell))originals.Add(cell,old);
-                stroke.SetTile(cell,t);
+                batchCells.Add(cell);batchTiles.Add(t);
             }
         }
+        if(batchCells.Count>0)stroke.SetTiles(batchCells.ToArray(),batchTiles.ToArray());
         last=p;view.Repaint();e.Use();
     }
 }

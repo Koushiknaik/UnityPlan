@@ -9,10 +9,15 @@ namespace TidevaleContours {
 [InitializeOnLoad]
 internal static class CascadeBuilder {
     static CascadeBuilder(){
-        Undo.undoRedoPerformed+=Queue;
+        Undo.undoRedoPerformed+=AfterTerrainChange;
+        PrefabStage.prefabSaving+=root=>{if(root&&root.GetComponentInChildren<Terrace>())Rebuild(root.scene);};
         EditorSceneManager.sceneSaving+=(s,path)=>Rebuild(s);
-        Tilemap.tilemapTileChanged+=(m,c)=>{if(m&&m.GetComponent<TidevaleFlow.TidevaleSurface>())Queue();};
+        Tilemap.tilemapTileChanged+=(m,c)=>{if(!TidevaleFlow.TidevaleSurface.FastPainting&&m&&m.GetComponent<TidevaleFlow.TidevaleSurface>())Queue();};
     }
+    static void AfterTerrainChange(){
+        if(!TidevaleFlow.TidevaleSurface.FastPainting)Queue();
+    }
+    internal static void RefreshScene(UnityEngine.SceneManagement.Scene scene){Rebuild(scene);}
     static bool queued;
     internal static void Queue(){
         if(queued||EditorApplication.isPlayingOrWillChangePlaymode)return;
