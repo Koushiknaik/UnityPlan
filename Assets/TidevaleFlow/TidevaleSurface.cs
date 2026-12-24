@@ -315,7 +315,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         var map=GetComponent<Tilemap>();
         var renderer=GetComponent<TilemapRenderer>();
         int visible=0;
-        foreach(var patch in displayed)if(patch.view&&patch.view.isActiveAndEnabled)visible++;
+        foreach(var patch in displayed)if(patch.view&&patch.view.enabled&&patch.view.gameObject.activeInHierarchy)visible++;
         var overlaps=new List<string>();
         if(gameObject.scene.isLoaded)
             foreach(var root in gameObject.scene.GetRootGameObjects())
