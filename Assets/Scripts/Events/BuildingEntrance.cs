@@ -9,6 +9,8 @@ public class BuildingEntrance : MonoBehaviour
     [Header("Teleport Destination")]
     [SerializeField] private Transform destination;
 
+    public Transform Destination => destination;
+
     [Header("Settings")]
     [Tooltip("Seconds before any entrance can be used again.")]
     [SerializeField] private float teleportCooldown = 1f;

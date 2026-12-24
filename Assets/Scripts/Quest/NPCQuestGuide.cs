@@ -65,8 +65,123 @@ public class NPCQuestGuide : MonoBehaviour
     private bool isQuestTeleporting;
     private QuestManager Manager => QuestManager.Instance;
 
+    // Repair the tutorial after replacing its old building with a World Studio home.
+    // Do this in Awake, before the save manager restores the current waypoint.
+    private Transform labEnter, labExit, labInside, labOutside, labChamber;
+
+    private NPCGuideRoute FindRoute(string id)
+    {
+        return Array.Find(questRoutes, r => r != null && r.routeID == id);
+    }
+
+    private static Transform LabPoint(Transform parent, string label, float x, float y)
+    {
+        var point = new GameObject(label).transform;
+        point.SetParent(parent, false);
+        point.localPosition = new Vector3(x, y, 0);
+        return point;
+    }
+
+    private void BindResearchHome()
+    {
+        if (!guideQuest || guideQuest.questID != "first_evolution" ||
+            questRoutes == null || visitLocations == null) return;
+
+        var house = FindRoute("chief_to_house");
+        var machine = FindRoute("chief_to_machine");
+        var exit = FindRoute("chief_to_exit");
+        var enterVisit = Array.Find(visitLocations, v => v != null && v.locationID == "research_center");
+        var exitVisit = Array.Find(visitLocations, v => v != null && v.locationID == "research_house_exit");
+        if (house == null || machine == null || exit == null || enterVisit == null || exitVisit == null) return;
+        if (house.teleportPoint && enterVisit.arrivalPoint && exitVisit.arrivalPoint &&
+            exit.waypoints != null && exit.waypoints.Length > 0 &&
+            !Array.Exists(exit.waypoints, p => !p)) return;
+
+        Era.TidevaleEdit.WorldHome lab = null;
+        ReconstructionChamber chamber = null;
+        foreach (var root in gameObject.scene.GetRootGameObjects())
+        {
+            foreach (var home in root.GetComponentsInChildren<Era.TidevaleEdit.WorldHome>())
+                if (home.name == "Research Home") lab = home;
+            if (!chamber) chamber = root.GetComponentInChildren<ReconstructionChamber>();
+        }
+        if (!lab || !lab.exterior || !lab.room || !chamber)
+        {
+            Debug.LogError("[Chief] Missing Research Home or reconstruction chamber.", this);
+            return;
+        }
+
+        labEnter = lab.exterior.Find("Enter");
+        labExit = lab.room.Find("Exit 1");
+        labInside = labEnter ? labEnter.GetComponent<BuildingEntrance>()?.Destination : null;
+        labOutside = labExit ? labExit.GetComponent<BuildingEntrance>()?.Destination : null;
+        if (!labInside || !labOutside)
+        {
+            Debug.LogError("[Chief] Check both Research Home doorway destinations.", lab);
+            return;
+        }
+
+        // Stand beside the player's arrival point to keep the door clear.
+        var outside = LabPoint(labOutside, "Chief outside lab", 1.2f, -.35f);
+        var inside = LabPoint(labInside, "Chief inside lab", -1.25f, .1f);
+        var road = LabPoint(lab.exterior, "Lab approach", .4f, -7.8f);
+        var junction = LabPoint(lab.exterior, "Village junction", 4.1f, -7.8f);
+        var previousApproach = house.waypoints != null && house.waypoints.Length > 1
+            ? house.waypoints[1] : null;
+        house.waypoints = new[] { junction, road, outside };
+        house.teleportOnArrival = true;
+        house.teleportPoint = inside;
+        enterVisit.arrivalPoint = labInside;
+        exitVisit.arrivalPoint = labOutside;
+
+        // The functional chamber was left in the retired room. Keep the same
+        // object, inventory, UI bindings and save data. Leave custom placements alone.
+        labChamber = chamber.transform;
+        if (Vector2.Distance(labChamber.position, new Vector2(129.58f, 7.71f)) < .25f)
+            labChamber.position = lab.room.TransformPoint(new Vector3(-1.35f, lab.depth - 1.4f, 0));
+
+        // Follow the open aisle between the two banks of consoles.
+        var aisle = LabPoint(lab.room, "Lab aisle", -1.4f, 3.55f);
+        var middle = LabPoint(lab.room, "Lab aisle middle", -1.4f, 5.1f);
+        var end = LabPoint(lab.room, "Lab aisle end", -1.4f, 6.8f);
+        var beside = LabPoint(lab.room, "Chief beside chamber", -2.8f, 7.65f);
+        machine.waypoints = new[] { aisle, middle, end, beside };
+        exit.waypoints = new[] { beside, end, middle, aisle, inside };
+        exit.teleportOnArrival = true;
+        exit.teleportPoint = outside;
+
+        var recovery = FindRoute("chief_to_recovery");
+        if (recovery != null && recovery.waypoints != null && recovery.waypoints.Length >= 2 &&
+            previousApproach && recovery.waypoints[0] == previousApproach)
+        {
+            recovery.waypoints[0] = road;
+            recovery.waypoints[1] = junction;
+        }
+        Physics2D.SyncTransforms();
+        Debug.Log("[Chief] Research Home routes connected to the current doors.", this);
+    }
+
+    public Transform TutorialTarget(QuestData quest, QuestObjective objective)
+    {
+        if (quest != guideQuest || objective == null || !labEnter) return null;
+        switch (objective.targetID)
+        {
+            case "chief_to_house":
+            case "chief_to_machine":
+            case "chief_to_exit":
+            case "chief_to_recovery": return transform;
+            case "research_center": return labEnter;
+            case "research_house_exit": return labExit;
+        }
+        if (objective.objectiveType == QuestObjectiveType.StartReconstruction ||
+            objective.objectiveType == QuestObjectiveType.CompleteReconstruction)
+            return labChamber;
+        return null;
+    }
+
     private void Awake()
     {
+        BindResearchHome();
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
     }
@@ -216,6 +331,16 @@ public class NPCQuestGuide : MonoBehaviour
 
     private void UpdateMovement()
     {
+        // A player can enter the trigger just ahead of the guide. The distance
+        // check would otherwise wait forever on opposite sides of the door.
+        Transform arrived = activeRoute.routeID == "chief_to_house" ? labInside :
+            activeRoute.routeID == "chief_to_exit" ? labOutside : null;
+        if (arrived && Vector2.Distance(player.position, arrived.position) <= 1.5f)
+        {
+            CompleteRoute();
+            return;
+        }
+
         float playerDistance = Vector2.Distance(
             transform.position,
             player.position

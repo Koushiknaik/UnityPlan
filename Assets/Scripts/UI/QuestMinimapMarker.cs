@@ -30,11 +30,13 @@ public class QuestMinimapMarker : MonoBehaviour
     [SerializeField] private bool debugLogs = true;
     [SerializeField] private bool testIconAtCenter = false;
 
+    private NPCQuestGuide guide;
     private bool configured;
     private string lastDebugMessage;
 
     private void Awake()
     {
+        guide = FindFirstObjectByType<NPCQuestGuide>();
         if (minimapRect == null)
             minimapRect = transform as RectTransform;
 
@@ -194,6 +196,12 @@ public class QuestMinimapMarker : MonoBehaviour
                 if (objectiveIndex == index)
                     return entry.target;
             }
+        }
+
+        if (guide)
+        {
+            var fallback = guide.TutorialTarget(manager.ActiveQuest, manager.CurrentObjective);
+            if (fallback) return fallback;
         }
 
         Trace("No matching Quest Target. Check the Quest asset, " +
