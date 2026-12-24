@@ -19,6 +19,7 @@ public sealed class TerraceEditor : Editor {
     Vector2 grab;
     bool edited;
     string warning;
+    float extension=16f;
     const float MinSpace = .5f;
 
     void OnEnable(){ Undo.undoRedoPerformed += ResetView; }
@@ -56,6 +57,16 @@ public sealed class TerraceEditor : Editor {
         }
         EditorGUILayout.HelpBox(Hints[(int)mode]+" Changes apply automatically. Undo with Ctrl/Cmd + Z.",MessageType.Info);
         if(!string.IsNullOrEmpty(warning))EditorGUILayout.HelpBox(warning,MessageType.Warning);
+        EditorGUILayout.Space();
+        EditorGUILayout.LabelField("Extend cliff",EditorStyles.boldLabel);
+        extension=Mathf.Clamp(EditorGUILayout.DelayedFloatField("Extra units",extension),.5f,256f);
+        EditorGUILayout.BeginHorizontal();
+        if(GUILayout.Button("Left"))Extend(t,Vector2.left);
+        if(GUILayout.Button("Right"))Extend(t,Vector2.right);
+        if(GUILayout.Button("Up"))Extend(t,Vector2.up);
+        if(GUILayout.Button("Down"))Extend(t,Vector2.down);
+        EditorGUILayout.EndHorizontal();
+        EditorGUILayout.HelpBox("The opposite edge stays fixed. Stairs move with the outline. Repeat to extend farther.",MessageType.Info);
         EditorGUI.BeginChangeCheck();
         var palette=(Terrace.Palette)EditorGUILayout.EnumPopup("Surface",t.palette);
         float rise=Mathf.Clamp(EditorGUILayout.DelayedFloatField("Rise",t.rise),1.3f,4);
@@ -65,6 +76,22 @@ public sealed class TerraceEditor : Editor {
             Cancel();
             Apply(t,t.rim,palette,rise,width);
         }
+    }
+
+    void Extend(Terrace t,Vector2 axis){
+        Cancel();
+        float low=float.PositiveInfinity,high=float.NegativeInfinity;
+        foreach(var node in TerraceBake.Trace(t)){
+            float v=Vector2.Dot(axis,node.p);
+            low=Mathf.Min(low,v);high=Mathf.Max(high,v);
+        }
+        if(high-low<MinSpace){Warn("This cliff has no width in that direction.");return;}
+        var shape=(Terrace.Knot[])t.rim.Clone();
+        for(int i=0;i<shape.Length;i++){
+            float fraction=(Vector2.Dot(axis,shape[i].point)-low)/(high-low);
+            shape[i].point+=axis*(extension*fraction);
+        }
+        Apply(t,shape,t.palette,t.rise,t.stairWidth);
     }
 
     // Keep scene data untouched during a drag. Store the new rim, rendered
@@ -163,7 +190,9 @@ public sealed class TerraceEditor : Editor {
         if(e.type!=EventType.Layout&&e.type!=EventType.MouseDown&&e.type!=EventType.Repaint)return;
         var shape=preview??t.rim;
         var line=Trace(t,shape);
-        int samples=(line.Length-1)/shape.Length;
+        var starts=new int[shape.Length];
+        for(int j=1;j<line.Length-1;j++)
+            if(line[j].segment!=line[j-1].segment)starts[line[j].segment]=j;
         int point=-1,segment=-1;
         float dotDist=14,edgeDist=12;
         Vector2 hit=Vector2.zero;
@@ -178,7 +207,7 @@ public sealed class TerraceEditor : Editor {
             float f=Mathf.Clamp01(Vector2.Dot(e.mousePosition-prev,delta)/Mathf.Max(.00001f,delta.sqrMagnitude));
             float d=Vector2.Distance(e.mousePosition,prev+f*delta);
             if(d<edgeDist){
-                edgeDist=d;segment=(j-1)/samples;
+                edgeDist=d;segment=line[j-1].segment;
                 hit=Vector2.Lerp(line[j-1].p,line[j].p,f);
             }
             prev=next;
@@ -212,7 +241,7 @@ public sealed class TerraceEditor : Editor {
                 if(active)color=mode==ToolMode.Remove?Color.red:Color.white;
                 Dot(tr,shape[i].point,color,active ? .115f : .083f);
                 if(shape[i].stairs){
-                    var n=line[i*samples];
+                    var n=line[starts[i]];
                     Handles.color=Color.yellow;
                     Handles.DrawAAPolyLine(4,tr.TransformPoint(n.p-n.n*n.half),tr.TransformPoint(n.p+n.n*n.half));
                 }

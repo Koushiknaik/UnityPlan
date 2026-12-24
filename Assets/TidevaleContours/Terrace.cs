@@ -1,6 +1,6 @@
 using UnityEngine;
 namespace TidevaleContours {
-[DisallowMultipleComponent,RequireComponent(typeof(SpriteRenderer),typeof(PolygonCollider2D))]
+[SelectionBase,DisallowMultipleComponent,RequireComponent(typeof(SpriteRenderer),typeof(PolygonCollider2D))]
 public sealed class Terrace:MonoBehaviour {
     [System.Serializable] public struct Knot {
         public Vector2 point;
@@ -17,6 +17,7 @@ public sealed class Terrace:MonoBehaviour {
     [SerializeField,HideInInspector] Vector3[] baked;
     [SerializeField,HideInInspector] Rect area;
 #if UNITY_EDITOR
+    [HideInInspector] public SpriteRenderer[] rimPieces;
     public void SetShape(Vector3[] data){
         baked=data;
         area=new Rect((Vector2)data[0],Vector2.zero);
