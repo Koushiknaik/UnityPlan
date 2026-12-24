@@ -1,0 +1,545 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &-8265356499056745393
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: meadow
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 16
+  m_Height: 16
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: 8cc84fff82ba4aff79ad44ff85be4bff7bb046ff87c14cff7eb447ff8ac54eff80b748ff8cc84fff82ba4aff79ad44ff85be4bff7bb046ff87c14cff7eb447ff79ad44ff82ba4aff8cc84fff80b748ff8ac54eff7eb447ff87c14cff7bb046ff85be4bff79ad44ff82ba4aff8cc84fff80b748ff8ac54eff7eb447ff87c14cff7bb046ff82ba4aff8ac54eff7bb046ff82ba4aff8ac54eff7bb046ff82ba4aff8ac54eff7bb046ff82ba4aff8ac54eff7bb046ff82ba4aff8ac54eff7bb046ff7eb447ff82ba4aff87c14cff8cc84fff7bb046ff80b748ff85be4bff8ac54eff79ad44ff7eb447ff82ba4aff87c14cff8cc84fff7bb046ff80b748ff85be4bff80b748ff82ba4aff85be4bff87c14cff8ac54eff8cc84fff79ad44ff7bb046ff7eb447ff80b748ff82ba4aff85be4bff87c14cff8ac54eff8cc84fff79ad44ff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff85be4bff82ba4aff80b748ff7eb447ff7bb046ff79ad44ff8cc84fff8ac54eff87c14cff85be4bff82ba4aff80b748ff7eb447ff7bb046ff79ad44ff8cc84fff87c14cff82ba4aff7eb447ff79ad44ff8ac54eff85be4bff80b748ff7bb046ff8cc84fff87c14cff82ba4aff7eb447ff79ad44ff8ac54eff85be4bff80b748ff8ac54eff82ba4aff7bb046ff8ac54eff82ba4aff7bb046ff8ac54eff82ba4aff7bb046ff8ac54eff82ba4aff7bb046ff8ac54eff82ba4aff7bb046ff8ac54eff8cc84fff82ba4aff79ad44ff85be4bff7bb046ff87c14cff7eb447ff8ac54eff80b748ff8cc84fff82ba4aff79ad44ff85be4bff7bb046ff87c14cff7eb447ff79ad44ff82ba4aff8cc84fff80b748ff8ac54eff7eb447ff87c14cff7bb046ff85be4bff79ad44ff82ba4aff8cc84fff80b748ff8ac54eff7eb447ff87c14cff7bb046ff82ba4aff8ac54eff7bb046ff82ba4aff8ac54eff7bb046ff82ba4aff8ac54eff7bb046ff82ba4aff8ac54eff7bb046ff82ba4aff8ac54eff7bb046ff7eb447ff82ba4aff87c14cff8cc84fff7bb046ff80b748ff85be4bff8ac54eff79ad44ff7eb447ff82ba4aff87c14cff8cc84fff7bb046ff80b748ff85be4bff80b748ff82ba4aff85be4bff87c14cff8ac54eff8cc84fff79ad44ff7bb046ff7eb447ff80b748ff82ba4aff85be4bff87c14cff8ac54eff8cc84fff79ad44ff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff82ba4aff85be4bff82ba4aff80b748ff7eb447ff7bb046ff79ad44ff8cc84fff8ac54eff87c14cff85be4bff82ba4aff80b748ff7eb447ff7bb046ff79ad44ff8cc84fff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4537ae88815b785478e77106d10a304f, type: 3}
+  m_Name: Meadow
+  m_EditorClassIdentifier: Assembly-CSharp::Era.TidevaleEdit.TidevaleTerrain
+  kind: 19
+  variants:
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+  - {fileID: 850412237209865342}
+--- !u!213 &850412237209865342
+Sprite:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: meadow
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 16
+    height: 16
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 16
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 4
+    texture: {fileID: -8265356499056745393}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000001000200020001000300y
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f0000003f00000000000000bf000000bf000000000000003f000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    m_BlendShapes:
+      vertices: []
+      shapes: []
+      channels: []
+      fullWeights: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 16
+      height: 16
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 3072
+    uvTransform: {x: 16, y: 8, z: 16, w: 8}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 4
+    texture: {fileID: -8265356499056745393}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000001000200020001000300y
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f0000003f00000000000000bf000000bf000000000000003f000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    m_BlendShapes:
+      vertices: []
+      shapes: []
+      channels: []
+      fullWeights: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 16
+      height: 16
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 3072
+    uvTransform: {x: 16, y: 8, z: 16, w: 8}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
