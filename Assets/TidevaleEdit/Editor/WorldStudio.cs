@@ -9,12 +9,13 @@ namespace Era.TidevaleEdit {
 public sealed class WorldStudio : EditorWindow {
     enum Action { None, Trees, House, SecondDoor, Furniture, Move, Erase }
     Action mode;
-    static readonly string[] trees={"oak","pine","maple","pink","bush"};
-    static readonly string[] fronts={"farm","inn","lab","Existing doorway"};
+    static readonly string[] trees=PaintedArt.Plants;
+    static readonly string[] fronts=PaintedArt.Buildings;
     readonly List<Transform> forest=new List<Transform>();
     readonly List<WorldHome> homes=new List<WorldHome>();
     int worldSeed=4257,biome,waterLevel=38;
-    bool paths=true,plantGroves;
+    bool paths=true;
+    [SerializeField] Scenery scenery=new Scenery();
     int tab,tree,front,layout,floor,width=14,depth=10,item,rx,ry,fill=1;
     float spacing=2.4f,size=2.5f,radius;
     bool mix=true,snap=true;
@@ -72,7 +73,7 @@ public sealed class WorldStudio : EditorWindow {
     }
     Sprite Load(string key){
         if(!art.TryGetValue(key,out var sprite)||!sprite)
-            art[key]=sprite=TidevaleEditBuilder.Load("Assets/TidevaleEdit/Art/"+key+".png");
+            art[key]=sprite=PaintedArt.Prop(key);
         return sprite;
     }
     void Frame(Transform target,float dy,float zoom){
@@ -96,6 +97,22 @@ public sealed class WorldStudio : EditorWindow {
             EditorGUILayout.HelpBox(mode+"   •   "+(mode==Action.Move?"Drag an object by its base.":mode==Action.Trees?"Drag to plant. Hold Shift to erase.":"Click in Scene view.")+"   Esc stops.",MessageType.Info);
             if(GUILayout.Button("Stop editing"))Stop();
         }
+        if(GUILayout.Button("Enable painted ground and animated water / lava")){
+            Stop();
+            var mat=AssetDatabase.LoadAssetAtPath<Material>("Assets/TidevaleContours/Water.mat");
+            if(!mat){
+                var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/TidevaleContours/ContourWater.shader");
+                if(!shader)throw new System.Exception("ContourWater.shader is missing");
+                mat=new Material(shader);AssetDatabase.CreateAsset(mat,"Assets/TidevaleContours/Water.mat");
+            }
+            foreach(var root in SceneManager.GetActiveScene().GetRootGameObjects())
+            foreach(var surface in root.GetComponentsInChildren<TidevaleFlow.TidevaleSurface>()){
+                var renderer=surface.GetComponent<UnityEngine.Tilemaps.TilemapRenderer>();
+                Undo.RecordObject(renderer,"Apply ground material");
+                renderer.sharedMaterial=mat;
+                if(surface.enabled)surface.Rebuild();
+            }
+        }
         if(GUILayout.Button("Terrain brush")){Stop();EditorApplication.ExecuteMenuItem("Tools/TidevaleEdit/Paint Terrain");}
     }
     internal static void StopTools(){
@@ -106,15 +123,24 @@ public sealed class WorldStudio : EditorWindow {
         EditorGUILayout.HelpBox("Trees and bushes sway independently in Play Mode. The trunk colliders stay still.",MessageType.None);
         int next=GUILayout.SelectionGrid(tree,trees,3);
         if(next!=tree){tree=next;mix=false;}
-        mix=EditorGUILayout.ToggleLeft("Mix all four tree types",mix);
+        mix=EditorGUILayout.ToggleLeft("Mix all eight tree types",mix);
         size=EditorGUILayout.Slider("Crown width",size,.7f,5);
         spacing=EditorGUILayout.Slider("Minimum spacing",spacing,.7f,6);
         radius=EditorGUILayout.Slider("Scatter radius",radius,0,8);
-        if(GUILayout.Button("Plant trees",GUILayout.Height(32))){
+        if(GUILayout.Button("Paint scenery",GUILayout.Height(32))){
             foreach(var k in trees)Load(k);
             Arm(Action.Trees);
         }
-        EditorGUILayout.HelpBox("Radius zero plants one tree per click. Drag a larger brush for groves. Move and erase work on Tidevale tree objects.",MessageType.None);
+        EditorGUILayout.HelpBox("Radius zero plants one tree per click. Drag a larger brush for groves. Move and erase work on trees, flowers and rocks.",MessageType.None);
+        if(GUILayout.Button("Update existing trees and rocks")){
+            Stop();Scan();Undo.IncrementCurrentGroup();int group=Undo.GetCurrentGroup();
+            foreach(var tr in forest)if(tr){
+                var child=tr.Find("Art");
+                if(child&&child.TryGetComponent<SpriteRenderer>(out var sr)&&sr.sprite)
+                    PaintedArt.Replace(child,Load(sr.sprite.name));
+            }
+            Undo.CollapseUndoOperations(group);
+        }
         ObjectButtons();
     }
     void ObjectButtons(){
@@ -129,14 +155,14 @@ public sealed class WorldStudio : EditorWindow {
         int choice=GUILayout.SelectionGrid(layout,RoomKit.Styles,3);
         if(choice!=layout){
             layout=choice;
-            front=new[]{0,1,0,0,2,1,2,0,1}[layout];
-            floor=layout==4||layout==6||layout==7?2:layout==1||layout==5?1:0;
+            front=new[]{0,1,2,0,3,4,5,6,7}[layout];
+            floor=new[]{0,1,5,0,3,1,4,2,4}[layout];
         }
         front=EditorGUILayout.Popup("Exterior",front,fronts);
         floor=EditorGUILayout.Popup("Floor finish",floor,RoomKit.Floors);
         width=EditorGUILayout.IntSlider("Width",width,12,26);
         depth=EditorGUILayout.IntSlider("Depth",depth,10,20);
-        if(front==3)EditorGUILayout.HelpBox("Click the foot of an existing building with no trigger. Leave working village doors in place.",MessageType.Info);
+        if(front==12)EditorGUILayout.HelpBox("Click the foot of an existing building with no trigger. Leave working village doors in place.",MessageType.Info);
         if(GUILayout.Button("Place house and room",GUILayout.Height(30))){
             Arm(Action.House);
         }
@@ -160,20 +186,28 @@ public sealed class WorldStudio : EditorWindow {
             Frame(home.exterior,1,10);Arm(Action.SecondDoor);
         }
         if(mode==Action.SecondDoor)EditorGUILayout.HelpBox("Click the foot of a second doorway. A matching exit mat will appear in this room.",MessageType.Info);
+        if(GUILayout.Button("Update this house with selected exterior, floor and furniture art")){
+            Stop();PaintedArt.Upgrade(home,front,floor);
+        }
         if(GUILayout.Button("Apply floor finish")){
             var sr=home.room.Find("Floor").GetComponent<SpriteRenderer>();
             Undo.RecordObject(sr,"Replace floor");sr.sprite=RoomKit.Icon(RoomKit.Floors[floor]);sr.size=new Vector2(home.width,home.depth);
         }
         GUILayout.Label("Furniture",EditorStyles.boldLabel);
         int pick=-1;
-        for(int row=0;row<RoomKit.Items.Length/3;row++){
+        for(int row=0;row<(RoomKit.Items.Length+2)/3;row++){
             using(new EditorGUILayout.HorizontalScope()){
-                for(int i=row*3;i<row*3+3;i++){
+                for(int i=row*3;i<row*3+3&&i<RoomKit.Items.Length;i++){
                     string key=RoomKit.Items[i];
-                    var icon=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/TidevaleEdit/RoomKit/"+key+".asset");
+                    var icon=AssetDatabase.LoadAssetAtPath<PaintedSheet>("Assets/TidevaleEdit/Painted/Interiors.asset");
                     var old=GUI.backgroundColor;
                     if(mode==Action.Furniture&&i==item)GUI.backgroundColor=Color.green;
-                    if(GUILayout.Button(new GUIContent(key,icon),GUILayout.Height(48),GUILayout.MinWidth(80)))pick=i;
+                    if(GUILayout.Button(key,GUILayout.Height(56),GUILayout.MinWidth(80)))pick=i;
+                    if(icon&&icon.sprites!=null&&i<icon.sprites.Length&&icon.sprites[i]){
+                        var sp=icon.sprites[i];var r=GUILayoutUtility.GetLastRect();var uv=sp.rect;
+                        GUI.DrawTextureWithTexCoords(new Rect(r.x+1,r.y+1,26,26),sp.texture,
+                            new Rect(uv.x/sp.texture.width,uv.y/sp.texture.height,uv.width/sp.texture.width,uv.height/sp.texture.height));
+                    }
                     GUI.backgroundColor=old;
                 }
             }
@@ -191,7 +225,7 @@ public sealed class WorldStudio : EditorWindow {
         fill=EditorGUILayout.Popup("New region",fill,new[]{"Empty","Grass","Water","Deep sea","Forest","Stone","Sand","Autumn","Random map"});
         if(fill==8){
             LandGenerator.Settings(ref worldSeed,ref biome,ref waterLevel,ref paths);
-            plantGroves=EditorGUILayout.ToggleLeft("Plant groves on new land",plantGroves);
+            scenery.Panel();
         }
         if(GUILayout.Button("Random map in current scene")){Stop();LandGenerator.Open();}
         for(int y=ry+2;y>=ry-2;y--){
@@ -211,7 +245,7 @@ public sealed class WorldStudio : EditorWindow {
                         }
                     }else{
                         if(!AssetDatabase.IsValidFolder("Assets/WorldRegions"))AssetDatabase.CreateFolder("Assets","WorldRegions");
-                        if(fill==8)LandGenerator.GenerateNew(path,worldSeed,biome,waterLevel,paths,plantGroves);
+                        if(fill==8)LandGenerator.GenerateNew(path,worldSeed,biome,waterLevel,paths,scenery);
                         else TidevaleBrush.NewRegion(path,fill);
                     }
                     GUIUtility.ExitGUI();
@@ -248,12 +282,12 @@ public sealed class WorldStudio : EditorWindow {
             float angle=(float)rng.NextDouble()*6.283185f;
             var at=p+new Vector3(Mathf.Cos(angle),Mathf.Sin(angle))*radius*Mathf.Sqrt((float)rng.NextDouble());
             if(forest.Any(t=>t&&(t.position-at).sqrMagnitude<spacing*spacing))continue;
-            string key=trees[mix?rng.Next(4):tree];
+            string key=trees[mix?rng.Next(8):tree];
             var sprite=Load(key);
             var go=RoomKit.Node(key,null,at.x,at.y);
             float w=size*(mix ? .84f+.3f*(float)rng.NextDouble():1);
             RoomKit.Art(go,sprite,w);
-            RoomKit.Box(go,Mathf.Min(.85f,w*.31f),.48f,.24f);
+            if(key!="iris"&&key!="poppy"&&key!="daisy")RoomKit.Box(go,Mathf.Min(.85f,w*.31f),.48f,.24f);
             Undo.RegisterCreatedObjectUndo(go,"Plant tree");
             forest.Add(go.transform);
         }
@@ -267,8 +301,8 @@ public sealed class WorldStudio : EditorWindow {
             }
         }
         if(mode==Action.House){
-            var building=front==3?null:Load(fronts[front]);
-            home=RoomKit.Create(p,RoomKit.Styles[layout],width,depth,RoomKit.Floors[floor],building,front==3);
+            var building=front==12?null:PaintedArt.Front(front);
+            home=RoomKit.Create(p,RoomKit.Styles[layout],width,depth,RoomKit.Floors[floor],building,front==12);
             Scan();Frame(home.room,depth*.5f,width*.7f);
         }else if(mode==Action.SecondDoor&&home&&home.doors<3){
             int before=home.room.childCount;
@@ -307,7 +341,7 @@ public sealed class WorldStudio : EditorWindow {
         if(e.type==EventType.Repaint){
             Handles.color=e.shift||mode==Action.Erase?Color.red:Color.cyan;
             Handles.DrawWireDisc(p,Vector3.forward,mode==Action.Trees?Mathf.Max(.5f,radius):.4f);
-            if(mode==Action.House&&front<3)Handles.DrawWireCube(p+Vector3.up,new Vector3(6,2,0));
+            if(mode==Action.House&&front<12)Handles.DrawWireCube(p+Vector3.up,new Vector3(6,2,0));
         }
         if(e.button!=0)return;
         bool down=e.type==EventType.MouseDown&&HandleUtility.nearestControl==id;

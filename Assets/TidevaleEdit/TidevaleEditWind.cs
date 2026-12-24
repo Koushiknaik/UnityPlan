@@ -33,11 +33,17 @@ public sealed class TidevaleEditWind : MonoBehaviour {
                 if(sr.name!="Art"||!sr.transform.parent||!sr.sprite)continue;
                 switch(sr.sprite.name){
                     case "pine":case "pink":case "oak":case "maple":case "bush":
+                    case "willow":case "birch":case "frost":case "palm":
+                    case "poppy":case "iris":case "daisy":
                         plants.Add(sr.transform);break;
                 }
             }
         }
-        if(plants.Count==0)return;
+        if(plants.Count==0&&!driver){
+            bool island=false;
+            foreach(var root in scene.GetRootGameObjects())if(root.GetComponentInChildren<TidevaleFlow.TidevaleSurface>()){island=true;break;}
+            if(!island)return;
+        }
         if(!driver){
             var obj=new GameObject("Tidevale foliage wind");
             SceneManager.MoveGameObjectToScene(obj,scene);
@@ -59,12 +65,35 @@ public sealed class TidevaleEditWind : MonoBehaviour {
             rotation[i]=tr.localRotation;scale[i]=tr.localScale;
             var p=tr.position;
             float f=Mathf.Repeat(Mathf.Sin(p.x*12.9898f+p.y*78.233f)*43758.55f,1f);
-            bool low=foliage[i]&&foliage[i].sprite&&foliage[i].sprite.name=="bush";
+            string key=foliage[i]&&foliage[i].sprite?foliage[i].sprite.name:"";
+            bool low=key=="bush"||key=="daisy"||key=="poppy"||key=="iris";
             motion[i]=new Vector3(f*6.28f,(low?3.1f:1.8f)+f,(low?1.75f:1f)+f*.55f);
         }
         rest = new Vector3[crowns.Length];
         for(int i=0;i<rest.Length;i++) if(crowns[i]) rest[i]=crowns[i].localPosition;
-        if(frames==null||frames.Length==0)return;
+        if(frames==null||frames.Length==0){
+            frames=new Sprite[12];
+            for(int i=0;i<frames.Length;i++){
+                var tex=new Texture2D(128,32,TextureFormat.RGBA32,false);
+                tex.hideFlags=HideFlags.HideAndDontSave;
+                tex.SetPixels32(new Color32[128*32]);
+                for(int x=0;x<128;x++){
+                    float u=x/127f;
+                    float fade=Mathf.Sin(u*Mathf.PI);
+                    for(int j=0;j<3;j++){
+                        float wave=6*Mathf.Sin(u*5+i*.5235988f)+j*5+10;
+                        float opacity=.55f*fade*(1f-j*.25f);
+                        int y=(int)wave;
+                        tex.SetPixel(x,y,new Color(1,1,1,opacity*(1-wave+y)));
+                        tex.SetPixel(x,y+1,new Color(1,1,1,opacity*(wave-y)));
+                    }
+                }
+                tex.Apply(false,true);
+                frames[i]=Sprite.Create(tex,new Rect(0,0,128,32),Vector2.one*.5f,40,0,SpriteMeshType.FullRect);
+                frames[i].hideFlags=HideFlags.HideAndDontSave;
+            }
+            generated=true;
+        }
         gusts=new SpriteRenderer[Count];
         cycles=new int[Count];
         for(int i=0;i<Count;i++){
@@ -116,6 +145,10 @@ public sealed class TidevaleEditWind : MonoBehaviour {
             r.sprite=frames[Mathf.FloorToInt(f*24)%frames.Length];
             r.color=new Color(1,1,1,strength*Mathf.Sin(Mathf.PI*f));
         }
+    }
+    bool generated;
+    void OnDestroy(){
+        if(generated&&frames!=null)foreach(var sp in frames)if(sp){Destroy(sp.texture);Destroy(sp);}
     }
     void OnDisable(){
         if(gusts!=null)foreach(var sr in gusts)if(sr)sr.enabled=false;

@@ -10,12 +10,13 @@ public sealed class LandGenerator : EditorWindow {
     Tilemap map;
     int seed=4257,style,water=38;
     RectInt area=new RectInt(-64,-64,128,128);
-    bool reroll,groves,roads=true,selecting,dragging;
+    [SerializeField] Scenery scenery=new Scenery();
+    bool reroll,roads=true,selecting,dragging;
     int control;
     Vector3Int start;
     Vector2 scroll;
     string status;
-    static readonly string[] Styles={"Mixed wilds","Autumn forest","Volcanic","Snow country","Wetlands"};
+    static readonly string[] Styles={"Mixed wilds","Autumn forest","Volcanic","Snow country","Wetlands","Flower meadow","Palm islands","Cherry valley","Rocky highlands","Volcano caldera"};
     [MenuItem("Tools/TidevaleEdit/Random Map")]
     internal static void Open(){
         var window=GetWindow<LandGenerator>("Random Map");
@@ -51,12 +52,12 @@ public sealed class LandGenerator : EditorWindow {
             m.layoutGrid.cellSize.x==1&&m.layoutGrid.cellSize.y==1&&m.orientation==Tilemap.Orientation.XY&&
             (m.name=="Terrain"||m.GetComponent<TidevaleSurface>());
     }
-    internal static void GenerateNew(string path,int worldSeed,int biome,int wet,bool paths,bool trees){
+    internal static void GenerateNew(string path,int worldSeed,int biome,int wet,bool paths,Scenery options){
         TidevaleBrush.NewRegion(path,0);
         if(UnityEngine.SceneManagement.SceneManager.GetActiveScene().path!=path)return;
         Open();
         var w=GetWindow<LandGenerator>();
-        w.area=new RectInt(-64,-64,128,128);w.seed=worldSeed;w.style=biome;w.water=wet;w.roads=paths;w.groves=trees;
+        w.area=new RectInt(-64,-64,128,128);w.seed=worldSeed;w.style=biome;w.water=wet;w.roads=paths;w.scenery=options;
         w.Generate();
         if(w.map&&w.map.gameObject.scene.path==path&&w.map.GetComponent<TerrainHistory>()){
             if(!EditorSceneManager.SaveScene(w.map.gameObject.scene))
@@ -85,7 +86,7 @@ public sealed class LandGenerator : EditorWindow {
                 return;
             }
             Settings(ref seed,ref style,ref water,ref roads);
-            groves=EditorGUILayout.ToggleLeft("Plant groves on new land",groves);
+            scenery.Panel();
             GUILayout.Label("Generation area",EditorStyles.boldLabel);
             var rect=area;
             rect.position=EditorGUILayout.Vector2IntField("Lower left",area.position);
@@ -120,6 +121,9 @@ public sealed class LandGenerator : EditorWindow {
             EditorGUILayout.HelpBox(reroll?"Changes only empty cells and original generator tiles. Terrain brush edits and protected areas stay in place.":"Only empty cells will be filled. Painted land and protected areas stay in place.",MessageType.Info);
             using(new EditorGUI.DisabledScope(selecting)){
                 if(GUILayout.Button(reroll?"Generate and reroll":"Fill empty land",GUILayout.Height(32)))Generate();
+            }
+            using(new EditorGUI.DisabledScope(selecting||!h)){
+                if(GUILayout.Button("Add scenery to generated land"))Generate(true);
             }
             if(!string.IsNullOrEmpty(status))EditorGUILayout.HelpBox(status,MessageType.Info);
             if(GUILayout.Button("Edit terrain")){Stop();TidevaleBrush.OpenFor(map);}
@@ -171,14 +175,33 @@ public sealed class LandGenerator : EditorWindow {
         float climate=Noise(63,17),detail=Noise(12,59);
         float level=water*.01f;
         float river=Mathf.Abs(Noise(37,24)-.5f);
+        if(style==6)level+=.11f;
+        if(style==8||style==5)level-=.11f;
         bool wet=ground<level||river<.025f;
         bool east=Mathf.Abs(Mathf.Repeat(y+Noise(33,76)*27+seed%59,83)-41)<1.25f;
         bool north=Mathf.Abs(Mathf.Repeat(x+Noise(38,83)*32+seed%79,107)-53)<1.25f;
+        if(style==9){
+            float dx=Mathf.Repeat(x+64,128)-64,dy=Mathf.Repeat(y+64,128)-64;
+            float distance=Mathf.Sqrt(dx*dx+dy*dy*1.36f);
+            float angle=Mathf.Atan2(dy,dx);
+            float rim=distance+(detail-.5f)*6f+1.6f*Mathf.Sin(angle*5f);
+            float vein=Mathf.Abs(Mathf.Sin(angle*3f+distance*.036f+.26f*Noise(11,35)));
+            if(rim<10||rim<30&&vein*distance<3.6f)return 12;
+            if(rim<17)return 13;
+            if(rim<24)return detail>.6f?13:14;
+            if(rim<33)return detail>.6f?17:13;
+
+        }
         if(roads&&(east||north))return wet?(east?9:11):7;
         if(wet)return ground<level-.085f?0:1;
         if(ground<level+.035f||river<.043f)return 6;
         int zone=style;
         if(zone==0)zone=climate<.29f?3:climate>.72f?2:ground<.43f?4:climate>.56f?1:0;
+        if(zone==5)return detail>.77f?3:18;
+        if(zone==6)return ground<level+.10f?19:2;
+        if(zone==7)return detail>.46f?4:2;
+        if(zone==8)return detail>.4f?20:5;
+        if(zone==9)return detail>.6f?17:14;
         if(zone==2)return detail>.68f?12:detail>.46f?13:detail>.34f?14:17;
         if(zone==3)return detail>.72f?5:15;
         if(zone==4)return detail>.57f?3:16;
@@ -199,54 +222,7 @@ public sealed class LandGenerator : EditorWindow {
         changed.ExceptWith(h.edits);h.edits.AddRange(changed);
         EditorUtility.SetDirty(h);
     }
-    void PlantNew(List<Vector3Int> cells,List<TileBase> values,Vector2Int offset){
-        var occupied=new HashSet<Vector2Int>();
-        var sprites=new Dictionary<string,Sprite>();
-        Transform parent=null;
-        foreach(var root in map.gameObject.scene.GetRootGameObjects()){
-            foreach(var sr in root.GetComponentsInChildren<SpriteRenderer>(true)){
-                if(sr.name=="Art"&&sr.transform.parent){
-                    var anchor=map.WorldToCell(sr.transform.parent.position);
-                    occupied.Add(new Vector2Int(anchor.x,anchor.y));
-                }
-            }
-        }
-        for(int j=0;j<cells.Count;j++){
-            var p=cells[j];
-            int x=p.x+offset.x,y=p.y+offset.y;
-            if(x%4!=0||y%4!=0)continue;
-            var t=(TidevaleTerrain)values[j];
-            if(t.kind!=2&&t.kind!=3&&t.kind!=4&&t.kind!=16&&t.kind!=17)continue;
-            uint code=unchecked((uint)(x*73856093^y*19349663^seed));
-            code=unchecked((code^(code>>16))*0x7feb352du);
-            code^=code>>15;
-            if(code%100>=(t.kind==2?9u:42u))continue;
-            bool free=true;
-            for(int i=-2;i<=2&&free;i++)for(int k=-2;k<=2;k++){
-                var q=p+new Vector3Int(i,k,0);
-                var ground=map.GetTile(q) as TidevaleTerrain;
-                if(!ground||occupied.Contains(new Vector2Int(q.x,q.y))||
-                    !(ground.kind==2||ground.kind==3||ground.kind==4||ground.kind==16||ground.kind==17)){free=false;break;}
-            }
-            if(!free)continue;
-            string key=code%5==0?"bush":t.kind==4?"maple":t.kind==16?"pine":code%7==0?"pink":code%2==0?"oak":"pine";
-            if(!sprites.TryGetValue(key,out var sprite)){
-                sprite=TidevaleEditBuilder.Load("Assets/TidevaleEdit/Art/"+key+".png");
-                sprites.Add(key,sprite);
-            }
-            if(!parent){
-                parent=RoomKit.Node("Generated grove",map.transform.parent).transform;
-                Undo.RegisterCreatedObjectUndo(parent.gameObject,"Plant grove");
-            }
-            var tree=RoomKit.Node(key,parent);
-            tree.transform.position=map.GetCellCenterWorld(p);
-            float width=(key=="bush"?1.25f:2.5f)*(1+(code%17)*.014f);
-            RoomKit.Art(tree,sprite,width);
-            RoomKit.Box(tree,Mathf.Min(.85f,width*.31f),.48f,.24f);
-            Undo.RegisterCreatedObjectUndo(tree,"Plant foliage");
-        }
-    }
-    void Generate(){
+    void Generate(bool propsOnly=false){
         StopBrushes();Stop();
         if(!Ready(map))return;
         var b=map.cellBounds;
@@ -288,7 +264,7 @@ public sealed class LandGenerator : EditorWindow {
         if(System.Array.Exists(tiles,t=>!t))tiles=TidevaleTiles.Prepare();
         var offset=Offset(map);
         var points=new List<Vector3Int>();var values=new List<TileBase>();
-        var newLand=new List<Vector3Int>();var newTiles=new List<TileBase>();
+        var newLand=new List<Vector3Int>();
         foreach(var xy in area.allPositionsWithin){
             var p=new Vector3Int(xy.x,xy.y,0);
             if(keep.Contains(p))continue;
@@ -297,12 +273,22 @@ public sealed class LandGenerator : EditorWindow {
             if(locked)continue;
             var current=map.GetTile(p);
             if(owned.TryGetValue(p,out var previous)){
-                if(!reroll||current!=previous)continue;
-            }else if(current)continue;
+                if(current!=previous||!current)continue;
+                if(propsOnly){newLand.Add(p);continue;}
+                if(!reroll)continue;
+            }else if(current||propsOnly)continue;
             var next=tiles[Kind(xy.x+offset.x,xy.y+offset.y)];
             if(next==current)continue;
-            if(groves&&!current){newLand.Add(p);newTiles.Add(next);}
+            if(!current)newLand.Add(p);
             points.Add(p);values.Add(next);owned[p]=next;
+        }
+        if(propsOnly){
+            Undo.IncrementCurrentGroup();int batch=Undo.GetCurrentGroup();
+            try{
+                status=newLand.Count==0?"No untouched generated terrain here.":scenery.Build(map,newLand,seed,offset,style);
+                Undo.CollapseUndoOperations(batch);SceneView.RepaintAll();
+            }catch{Undo.RevertAllDownToGroup(batch);throw;}
+            return;
         }
         if(points.Count==0){status="No eligible changes. Select empty land or reroll generated cells with a new seed.";return;}
         Undo.IncrementCurrentGroup();int group=Undo.GetCurrentGroup();
@@ -315,11 +301,11 @@ public sealed class LandGenerator : EditorWindow {
             map.SetTiles(points.ToArray(),values.ToArray());
             h.generated.Clear();h.seed=seed;
             foreach(var pair in owned)h.generated.Add(new TerrainHistory.Cell{point=pair.Key,tile=pair.Value});
-            if(newLand.Count>0)PlantNew(newLand,newTiles,offset);
+            string added=scenery.Build(map,newLand,seed,offset,style);
             flow.enabled=true;flow.Bake(false);
             EditorUtility.SetDirty(h);EditorSceneManager.MarkSceneDirty(map.gameObject.scene);
             TidevaleContours.CascadeBuilder.Queue();SceneView.RepaintAll();
-            status=points.Count+" terrain cells changed. Ctrl/Cmd + Z undoes this generation.";
+            status=points.Count+" terrain cells changed. "+added+" Ctrl/Cmd + Z to undo.";
             Undo.CollapseUndoOperations(group);
         }catch{Undo.RevertAllDownToGroup(group);throw;}
     }

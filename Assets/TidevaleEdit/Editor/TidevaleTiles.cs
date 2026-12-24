@@ -5,8 +5,8 @@ using UnityEngine;
 namespace Era.TidevaleEdit {
 internal static class TidevaleTiles {
     public const string Root="Assets/TidevaleEdit/";
-    public static readonly string[] Keys={"sea","water","grass","pine","gold","stone","sand","path","plaza","bridge","crop","vertical","lava","basalt","ash","snow","marsh","badlands"};
-    public static readonly string[] Labels={"Deep sea","Water","Grass","Forest","Autumn","Stone","Sand","Path","Plaza","Bridge H","Crops","Bridge V","Lava","Basalt","Ash","Snow","Marsh","Badlands"};
+    public static readonly string[] Keys={"sea","water","grass","pine","gold","stone","sand","path","plaza","bridge","crop","vertical","lava","basalt","ash","snow","marsh","badlands","meadow","dunes","highland"};
+    public static readonly string[] Labels={"Deep sea","Water","Grass","Forest","Autumn","Stone","Sand","Path","Plaza","Bridge H","Crops","Bridge V","Lava","Basalt","Ash","Snow","Marsh","Badlands","Meadow","Dunes","Highland"};
     public static TidevaleTerrain Read(int i) => AssetDatabase.LoadAssetAtPath<TidevaleTerrain>(Root+"Tiles/"+Labels[i]+".asset");
     static int Canon(int bits){
         for(int i=0;i<4;i++)
@@ -40,7 +40,7 @@ internal static class TidevaleTiles {
             string path=Root+"Tiles/"+Labels[k]+".asset";
             AssetDatabase.CreateAsset(tile,path);
             if(k>=12){
-                var colors=new[]{0xff5922,0x453f52,0x978892,0xe1f3ff,0x59826b,0xba6247};
+                var colors=new[]{0xff5922,0x453f52,0x978892,0xe1f3ff,0x59826b,0xba6247,0x8cc84f,0xe7b367,0x787d71};
                 var texture=new Texture2D(16,16,TextureFormat.RGBA32,false);
                 texture.name=Keys[k];texture.filterMode=FilterMode.Point;
                 int c=colors[k-12];

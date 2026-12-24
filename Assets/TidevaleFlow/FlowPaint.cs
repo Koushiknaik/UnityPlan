@@ -3,7 +3,7 @@ using System;
 namespace TidevaleFlow {
 internal sealed class FlowPaint {
     public const int Side=12, Pad=4, Size=Side*16, Stride=Side+2*Pad;
-    readonly double[] wt=new double[100], f=new double[19];
+    readonly double[] wt=new double[100], f=new double[22];
     readonly byte[] pixels=new byte[Size*Size*4];
     byte[] land;
     int x0,y0;
@@ -45,7 +45,7 @@ internal sealed class FlowPaint {
             double q=noise(x,y),m=n(x,y,5),l=n(x,y,23),r=n(x,y,71);
             double u=X+(m-.5)*2.6+(l-.5)*9,v=Y+(n(x+37,y,6)-.5)*3+(n(x,y+72,24)-.5)*9;
             double s=0;
-            for(int i=0;i<19;i++)f[i]=0;
+            for(int i=0;i<22;i++)f[i]=0;
             for(int j=-3;j<=3;j++){
                 double wy=wt[(int)Math.Abs(j*16+7.5-v)];
                 for(int i=-3;i<=3;i++){
@@ -55,7 +55,7 @@ internal sealed class FlowPaint {
                     s+=w;f[type]+=w;
                 }
             }
-            for(int i=0;i<19;i++)f[i]/=s;
+            for(int i=0;i<22;i++)f[i]/=s;
             double wet=f[0]+f[1],bridge=f[9]+f[11],road=f[7]+f[8]+bridge,g=f[2]+f[3]+f[4]+f[5]+.00001;
             double core=sat(1.15-Math.Sqrt((X-7.5)*(X-7.5)+(Y-7.5)*(Y-7.5))/8.0);
             if(kind<=1){
@@ -92,6 +92,9 @@ internal sealed class FlowPaint {
                 }
                 c=mix(c,soil,(cover-.14)*1.6+(m-.5)*.21);
             }
+            if(f[19]>.01)c=mix(c,mix(0x72b74e,0xb1d961,l),(f[19]-.12)*1.6);
+            if(f[20]>.01)c=mix(c,mix(0xd29854,0xffdd98,n(x,y*3,37)),(f[20]-.12)*1.6);
+            if(f[21]>.01)c=mix(c,mix(0x515665,0x9ca486,l*.72+m*.39),(f[21]-.12)*1.6);
             if(f[6]>.02)c=mix(c,0xf3d38c,(f[6]+wet-.18)*1.65+(m-.5)*.28);
             double edge=road+.08*(q-.5)+.16*(m-.5);
             if(edge>.13){

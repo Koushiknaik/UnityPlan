@@ -12,7 +12,7 @@ Use Tools → TidevaleEdit → World Studio in Edit Mode. Keep a copy of your ga
 
 ## Trees
 
-Use Plant trees. A radius of zero places individual trees. Increase the radius for groves. Mix combines oak, pine, maple and pink trees. Disable Mix to pick a species or bush. Shift-drag erases nearby Tidevale trees. Move drags a tree by its base. The brush checks tree spacing only. Avoid roads, doors and rivers when scattering.
+Use Paint scenery. A radius of zero places individual trees. Increase the radius for groves. Mix combines eight tree types. Disable Mix to pick a species or a bush, rock, crystal or flower. Shift-drag erases nearby Tidevale trees. Move drags a tree by its base. The brush checks tree spacing only. Avoid roads, doors and rivers when scattering.
 
 ## Houses
 
@@ -38,4 +38,14 @@ At one metre per tile, 79 regions in a line cover 10,112 metres. Only create reg
 * Shuffle picks a new seed. Also reroll untouched generated cells only replaces tiles the generator owns and that still match its records. Terrain Brush changes, including erasures and smoothing, are remembered. Unlock removes just the rectangle. Existing hand edits remain protected. Ctrl/Cmd+Z undoes the generation. Save the scene to keep the history.
 * Generation skips the bases of Tidevale props, doors and cliff bounds. Optional groves plant on newly filled ground. Existing trees, buildings and cliffs are never removed. Plant and erase trees separately in the Trees tab.
 * Wind starts in Play Mode for existing Tidevale and World Studio foliage. Motion is independent of flying leaf sprites. Each tree and bush varies in timing and strength. Only the Art child moves.
-* The new facility layouts use existing building sprites with different sizes, signs and tints. The chamber, medical supplies and merchant stock are visual props. Assign gameplay interactions separately. Existing homes keep their original layouts.
+* Facility layouts use individually painted exteriors and furnishings. The chamber, medical supplies and merchant stock are visual props. Assign gameplay interactions separately. Existing homes keep their original layouts.
+
+
+## Painted artwork and automatic scenery
+
+1. In World Studio → Regions choose Random map. Try Flower meadow, Palm islands, Cherry valley, Rocky highlands or Volcano caldera. Use the scenery sliders before selecting an unused coordinate. Zero disables a category. Shuffle changes the seed.
+2. For an existing generated region, open Random Map, set the rectangle and click Add scenery to generated land. It leaves terrain unchanged and works on unmodified generator cells. Protected areas, existing decorations and unsuitable slopes reduce placement. Use Trees → Paint scenery on hand-painted ground.
+3. Select a generated cliff under Elevations to drag the outline or edit its stair openings. Only sufficiently large clear patches receive cliffs. Move and erase individual props from the Trees tab. Flowers have no colliders.
+4. On older scenes, press Prepare tiles if shown. Enable painted ground and animated water / lava assigns the Tidevale water material to active smooth terrain. Press Play to see wind, flowers, tree motion and gusts. The volcano is editable lava and basalt terrain with a moving glow and sparks.
+5. To update an existing World Studio home, select the house, choose Exterior and Floor finish, then click Update this house with selected exterior, floor and furniture art. For Research choose Research and Research steel. Apply floor finish replaces only the floor. Native village_sample tilemap rooms are separate.
+6. Use Update existing trees and rocks for old World Studio props. Check the result and save the scene. Generated .asset sprite sheets under Assets/TidevaleEdit/Painted and their .meta files should be committed alongside the scene.

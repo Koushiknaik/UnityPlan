@@ -115,7 +115,7 @@ internal static class TerraceBake {
         AssetDatabase.ImportAsset(file,ImportAssetOptions.ForceSynchronousImport);
         var imp=(TextureImporter)AssetImporter.GetAtPath(file);
         imp.textureType=TextureImporterType.Sprite;imp.spriteImportMode=SpriteImportMode.Single;
-        imp.spritePixelsPerUnit=16;imp.mipmapEnabled=false;imp.filterMode=FilterMode.Point;
+        imp.spritePixelsPerUnit=16;imp.mipmapEnabled=false;imp.filterMode=FilterMode.Bilinear;
         imp.textureCompression=TextureImporterCompression.Uncompressed;imp.alphaIsTransparency=true;
         var st=new TextureImporterSettings();imp.ReadTextureSettings(st);
         st.spriteAlignment=(int)SpriteAlignment.Center;st.spriteMeshType=SpriteMeshType.FullRect;

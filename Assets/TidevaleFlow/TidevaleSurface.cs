@@ -13,14 +13,16 @@ public sealed class TidevaleSurface : MonoBehaviour {
         public int x,y;
         public byte[] source,png;
         [System.NonSerialized] public MeshRenderer view;
-        [System.NonSerialized] public Texture2D texture;
+        [System.NonSerialized] public Texture2D texture,mask;
     }
     [SerializeField,HideInInspector] List<Patch> patches=new List<Patch>();
     Mesh quad;
+    Texture2D detail;
     MaterialPropertyBlock properties;
     Tilemap terrain;
     TilemapRenderer original;
     void OnEnable(){
+        detail=Resources.Load<Texture2D>("TidevaleGround");
         terrain=GetComponent<Tilemap>();
         original=GetComponent<TilemapRenderer>();
 #if UNITY_EDITOR
@@ -57,6 +59,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
             p.view=null;
         }
         Dispose(p.texture);p.texture=null;
+        Dispose(p.mask);p.mask=null;
     }
     Mesh PatchMesh(){
         if(quad)return quad;
@@ -92,7 +95,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         var texture=new Texture2D(2,2,TextureFormat.RGBA32,false);
         texture.hideFlags=HideFlags.HideAndDontSave;
         if(!texture.LoadImage(p.png,true)){Dispose(texture);return false;}
-        texture.filterMode=FilterMode.Point;
+        texture.filterMode=FilterMode.Bilinear;
         texture.wrapMode=TextureWrapMode.Clamp;
         p.texture=texture;
         var go=new GameObject("Flow preview "+p.x+","+p.y);
@@ -116,6 +119,25 @@ public sealed class TidevaleSurface : MonoBehaviour {
         properties.Clear();
         properties.SetTexture("_MainTex",texture);
         if(material.HasProperty("_BaseMap"))properties.SetTexture("_BaseMap",texture);
+        if(detail&&material.HasProperty("_GroundDetail")&&p.source!=null&&p.source.Length==400){
+            // Include the four-cell halo so neighbouring patches blend identically.
+            p.mask=new Texture2D(20,20,TextureFormat.RGBA32,false,true);
+            p.mask.hideFlags=HideFlags.HideAndDontSave;
+            p.mask.filterMode=FilterMode.Bilinear;p.mask.wrapMode=TextureWrapMode.Clamp;
+            var pixels=new Color32[400];
+            for(int i=0;i<400;i++){
+                int k=p.source[i];
+                pixels[(19-i/20)*20+i%20]=new Color32(
+                    (byte)(k==2||k==3||k==4||k==17||k==19?255:0),
+                    (byte)(k==6||k==7||k==20?255:0),
+                    (byte)(k==13?255:0),
+                    (byte)(k==14||k==15||k==18||k==21?255:0));
+            }
+            p.mask.SetPixels32(pixels);p.mask.Apply(false,true);
+            properties.SetTexture("_GroundDetail",detail);
+            properties.SetTexture("_BiomeMasks",p.mask);
+            properties.SetFloat("_HasDetail",1);
+        }
         renderer.SetPropertyBlock(properties);
         properties.Clear();
         return true;
@@ -174,7 +196,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
             if(!t){grid[i]=12;continue;}
             if(!palette.TryGetValue(t,out int k)){
                 k=Kind(t);
-                if(k<0||k==12||k>18){
+                if(k<0||k==12||k>21){
                     original.forceRenderingOff=false;
                     foreach(var patch in patches)Release(patch);
                     Debug.LogError("Use only TidevaleEdit terrain tiles here. Move other tiles to a separate tilemap.",this);return;
