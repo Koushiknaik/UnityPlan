@@ -12,6 +12,7 @@ public sealed class Terrace:MonoBehaviour {
     public bool lowerInside;
     [Tooltip("Generate waterfalls only where a water channel crosses this cliff.")]
     public bool autoWaterfalls=true;
+    [Range(.2f,1f)] public float rearScale=.45f;
     [Range(1.3f,4)] public float rise=2.6f;
     [Range(3,6)] public float stairWidth=4.25f;
     public Knot[] rim;

@@ -9,16 +9,16 @@ internal static class CliffColor {
  static double fract(double v)=>v-floor(v);
  static double hash(double x,double y)=>fract(sin(x*127.1+y*311.7)*43758.5453);
  // Returns RRGGBB plus a separate opacity. d is positive downhill.
- internal static int Shade(double x,double y,double s,double d,double half,double nx,double ny,double gate,int style,out int alpha) {
+ internal static int Shade(double x,double y,double s,double d,double half,double nx,double ny,double gate,int style,double rearScale,out int alpha) {
     double q=hash(x,y),grain=hash(floor(x/3),floor(y/3));
-    // ny is screen-space downhill. A north-facing drop is behind
-    // the plateau. Only the landing and receding treads can be seen.
-    double front=min(1,max(0,ny/.65));
+    // Project the face along its normal without fading the rock.
+    double front=min(1,max(0,(ny+1)/1.65));
     front=front*front*(3-2*front);
+    double scale=rearScale+(1-rearScale)*front;
     if(gate<0){
         if(ny<-.08){
-            double run=min(half+5,17);
-            double depth=(d+half+5)/run;
+            double run=max(8,(2*half+12)*scale);
+            double depth=.5+d/run;
             if(depth<0||depth>=1){alpha=0;return 0;}
             // The near landing is broad. Successive horizontal surfaces
             // get shorter and narrower as they disappear behind the lip.
@@ -31,15 +31,12 @@ internal static class CliffColor {
             if(tread>.82)stone=0x766352;
             if(fract((s+phase*12)/24)<.045)stone=0x917960;
             if(edge<4)stone=edge<1?0x685044:edge<2.5?0xe4bc82:0x98734f;
-            alpha=(int)(255*min(1,(1-depth)*6));
+            alpha=255;
             return stone;
         }
         if(abs(d)>=half+6){alpha=0;return 0;}
     }else{
-        if(ny<=0){alpha=0;return 0;}
-        // Project side faces to a progressively thinner band. Leave the
-        // physical cliff profile and stair openings in map coordinates.
-        d/=max(.12,front);
+        d/=scale;
     }
     double wobble=sin(s*.115)*2.5+sin(s*.32+d*.09)*1.1+sin(s*.33)*.8+(grain-.5)*1.6+(q-.5)*.8;
     double top=d+half+wobble,foot=d-half+wobble*.65;
@@ -91,7 +88,7 @@ internal static class CliffColor {
             if(top< -2)alpha=155;
         }
     }
-    if(gate>=0)alpha=(int)(alpha*min(1,front/.12));
+    if(ny<0&&gate>=0&&top>=-4&&foot<=0)alpha=255;
     int rgb=0;
     for(int i=0;i<=16;i+=8)rgb|=(int)min(255,max(0,((color>>i)&255)+tone))<<i;
     return rgb;

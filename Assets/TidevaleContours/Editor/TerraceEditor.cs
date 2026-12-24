@@ -56,7 +56,7 @@ public sealed class TerraceEditor : Editor {
             Cancel();
             Apply(t,t.rim,t.palette,t.rise,t.stairWidth,true);
         }
-        EditorGUILayout.HelpBox("Rebuild raised plateau keeps the inside high and hides the far wall. Flip high side switches between a plateau and a pit. Green marks high ground. Orange marks low ground.",MessageType.Info);
+        EditorGUILayout.HelpBox("Rebuild raised plateau keeps the inside high and shortens the far wall. Flip high side switches between a plateau and a pit. Green marks high ground. Orange marks low ground.",MessageType.Info);
         bool waterfalls=EditorGUILayout.Toggle("Auto waterfalls",t.autoWaterfalls);
         if(waterfalls!=t.autoWaterfalls){
             Undo.RecordObject(t,"Change cliff waterfalls");
@@ -80,11 +80,12 @@ public sealed class TerraceEditor : Editor {
         EditorGUI.BeginChangeCheck();
         var palette=(Terrace.Palette)EditorGUILayout.EnumPopup("Surface",t.palette);
         float rise=Mathf.Clamp(EditorGUILayout.DelayedFloatField("Rise",t.rise),1.3f,4);
+        float rear=Mathf.Clamp(EditorGUILayout.DelayedFloatField("Rear scale (%)",t.rearScale*100f),20f,100f)/100f;
         float width=Mathf.Clamp(EditorGUILayout.DelayedFloatField("Stair width",t.stairWidth),3,6);
         bool changed=EditorGUI.EndChangeCheck();
         if(GUILayout.Button("Rebuild cliff and collisions")||changed){
             Cancel();
-            Apply(t,t.rim,palette,rise,width);
+            Apply(t,t.rim,palette,rise,width,false,rear);
         }
     }
 
@@ -106,7 +107,7 @@ public sealed class TerraceEditor : Editor {
 
     // Keep scene data untouched during a drag. Store the new rim, rendered
     // sprite and collider paths as one undo operation only on release.
-    void Apply(Terrace t,Terrace.Knot[] shape,Terrace.Palette palette,float rise,float width,bool flip=false){
+    void Apply(Terrace t,Terrace.Knot[] shape,Terrace.Palette palette,float rise,float width,bool flip=false,float rear=-1f){
         for(int i=0;i<shape.Length;i++){
             if(Vector2.Distance(shape[i].point,shape[(i+1)%shape.Length].point)<MinSpace){
                 Warn("Leave a little more space between points.");return;
@@ -117,6 +118,7 @@ public sealed class TerraceEditor : Editor {
         Undo.SetCurrentGroupName("Edit cliff");
         Undo.RegisterCompleteObjectUndo(t,"Edit cliff");
         try{
+            if(rear>0)t.rearScale=rear;
             if(flip)t.lowerInside=!t.lowerInside;
             t.rim=shape;t.palette=palette;t.rise=rise;t.stairWidth=width;
             TerraceBake.Apply(t);
