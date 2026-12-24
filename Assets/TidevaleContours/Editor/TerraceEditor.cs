@@ -46,6 +46,14 @@ public sealed class TerraceEditor : Editor {
         }
         if(t.rim==null||t.rim.Length<4){DrawDefaultInspector();return;}
         Toolbar();
+        bool waterfalls=EditorGUILayout.Toggle("Auto waterfalls",t.autoWaterfalls);
+        if(waterfalls!=t.autoWaterfalls){
+            Undo.RecordObject(t,"Change cliff waterfalls");
+            t.autoWaterfalls=waterfalls;
+            if(PrefabUtility.IsPartOfPrefabInstance(t))PrefabUtility.RecordPrefabInstancePropertyModifications(t);
+            CascadeBuilder.RefreshScene(t.gameObject.scene);
+            SceneView.RepaintAll();
+        }
         EditorGUILayout.HelpBox(Hints[(int)mode]+" Changes apply automatically. Undo with Ctrl/Cmd + Z.",MessageType.Info);
         if(!string.IsNullOrEmpty(warning))EditorGUILayout.HelpBox(warning,MessageType.Warning);
         EditorGUI.BeginChangeCheck();
@@ -121,6 +129,14 @@ public sealed class TerraceEditor : Editor {
         Handles.BeginGUI();
         GUILayout.BeginArea(panel,EditorStyles.helpBox);
         Toolbar();
+        bool waterfalls=EditorGUILayout.Toggle("Auto waterfalls",t.autoWaterfalls);
+        if(waterfalls!=t.autoWaterfalls){
+            Undo.RecordObject(t,"Change cliff waterfalls");
+            t.autoWaterfalls=waterfalls;
+            if(PrefabUtility.IsPartOfPrefabInstance(t))PrefabUtility.RecordPrefabInstancePropertyModifications(t);
+            CascadeBuilder.RefreshScene(t.gameObject.scene);
+            SceneView.RepaintAll();
+        }
         GUILayout.Label(Hints[(int)mode],EditorStyles.miniLabel);
         GUILayout.EndArea();
         Handles.EndGUI();

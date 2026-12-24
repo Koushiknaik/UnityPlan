@@ -3,7 +3,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 using System.Collections.Generic;
-using Era.TidevaleEdit;
+using Scene = UnityEngine.SceneManagement.Scene;
 
 namespace TidevaleContours {
 [InitializeOnLoad]
@@ -12,34 +12,58 @@ internal static class CascadeBuilder {
         Undo.undoRedoPerformed+=AfterTerrainChange;
         PrefabStage.prefabSaving+=root=>{if(root&&root.GetComponentInChildren<Terrace>())Rebuild(root.scene);};
         EditorSceneManager.sceneSaving+=(s,path)=>Rebuild(s);
-        Tilemap.tilemapTileChanged+=(m,c)=>{if(!TidevaleFlow.TidevaleSurface.FastPainting&&m&&m.GetComponent<TidevaleFlow.TidevaleSurface>())Queue();};
+        Tilemap.tilemapTileChanged+=(map,changes)=>{
+            if(EditorApplication.isPlayingOrWillChangePlaymode||!map||changes==null||changes.Length==0)return;
+            if(map.name!="Terrain"&&!map.GetComponent<TidevaleFlow.TidevaleSurface>())return;
+            var area=new Bounds(map.GetCellCenterWorld(changes[0].position),Vector3.zero);
+            foreach(var change in changes)area.Encapsulate(map.GetCellCenterWorld(change.position));
+            area.Expand(6f);
+            Schedule(map.gameObject.scene,area);
+        };
     }
-    static void AfterTerrainChange(){
-        if(!TidevaleFlow.TidevaleSurface.FastPainting)Queue();
-    }
-    internal static void RefreshScene(UnityEngine.SceneManagement.Scene scene){Rebuild(scene);}
-    static bool queued;
-    internal static void Queue(){
-        if(queued||EditorApplication.isPlayingOrWillChangePlaymode)return;
-        queued=true;
-        EditorApplication.delayCall+=RebuildActive;
-    }
-    [MenuItem("Tools/TidevaleEdit/Refresh waterfalls")]
-    internal static void RebuildActive(){
-        queued=false;
-        Rebuild(UnityEngine.SceneManagement.SceneManager.GetActiveScene());
-    }
-    static void Rebuild(UnityEngine.SceneManagement.Scene scene){
-        if(!scene.isLoaded||EditorApplication.isPlayingOrWillChangePlaymode)return;
-        var maps=new List<Tilemap>();
-        var cliffs=new List<Terrace>();
-        foreach(var root in scene.GetRootGameObjects()){
-            cliffs.AddRange(root.GetComponentsInChildren<Terrace>());
-            foreach(var m in root.GetComponentsInChildren<Tilemap>())
-                if(m.GetComponent<TidevaleFlow.TidevaleSurface>()||m.name=="Terrain")maps.Add(m);
+    static readonly Dictionary<Scene,Bounds?> pending=new Dictionary<Scene,Bounds?>();
+    static double due;
+    static void Schedule(Scene scene,Bounds? area=null){
+        if(EditorApplication.isPlayingOrWillChangePlaymode||!scene.IsValid())return;
+        if(pending.Count==0)EditorApplication.update+=Flush;
+        if(pending.TryGetValue(scene,out var prior)){
+            if(prior.HasValue&&area.HasValue){
+                var combined=prior.Value;
+                combined.Encapsulate(area.Value);
+                area=combined;
+            }else area=null;
         }
+        pending[scene]=area;
+        due=EditorApplication.timeSinceStartup+.6;
+    }
+    static void Flush(){
+        if(EditorApplication.timeSinceStartup<due)return;
+        EditorApplication.update-=Flush;
+        var scenes=new Dictionary<Scene,Bounds?>(pending);
+        pending.Clear();
+        foreach(var item in scenes)Rebuild(item.Key,item.Value);
+    }
+    static UnityEngine.SceneManagement.Scene Current(){
+        var stage=PrefabStageUtility.GetCurrentPrefabStage();
+        return stage!=null?stage.scene:UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+    }
+    static void AfterTerrainChange(){Queue();}
+    internal static void RefreshScene(UnityEngine.SceneManagement.Scene scene){Rebuild(scene);}
+    internal static void Queue(){Schedule(Current());}
+    [MenuItem("Tools/TidevaleEdit/Refresh waterfalls")]
+    internal static void RebuildActive(){Rebuild(Current());}
+    static void Rebuild(Scene scene,Bounds? area=null){
+        if(!scene.IsValid()||!scene.isLoaded||EditorApplication.isPlayingOrWillChangePlaymode)return;
+        var cliffs=new List<Terrace>();
+        foreach(var root in scene.GetRootGameObjects())cliffs.AddRange(root.GetComponentsInChildren<Terrace>());
         foreach(var t in cliffs){
-            if(t.rim==null||t.rim.Length<4)continue;
+            if(area.HasValue&&t.TryGetComponent<SpriteRenderer>(out var art)&&art.sprite&&
+                !art.bounds.Intersects(area.Value))continue;
+            var map=CliffCascade.TerrainFor(t);
+            if(!t.autoWaterfalls||!map||t.rim==null||t.rim.Length<4){
+                Apply(t,new List<CliffCascade.Drop>(),scene);
+                continue;
+            }
             var line=TerraceBake.Trace(t);
             var list=new List<CliffCascade.Drop>();
             for(int i=1;i<line.Length;i++){
@@ -51,29 +75,23 @@ internal static class CascadeBuilder {
                     var centre=Vector2.Lerp(a.p,b.p,u);
                     var n=Vector2.Lerp(a.n,b.n,u).normalized;
                     float h=Mathf.Lerp(a.half,b.half,u);
-                    bool crossed=false;
-                    foreach(var m in maps){
-                        bool continuous=true;
-                        int count=Mathf.CeilToInt((h+.15f)*5);
-                        for(int k=-count;k<=count;k++){
-                            Vector3 pos=t.transform.TransformPoint(centre+n*((h+.15f)*k/count));
-                            var tile=m.GetTile(m.WorldToCell(pos)) as TidevaleTerrain;
-                            if(!tile||tile.kind<0||tile.kind>1){continuous=false;break;}
-                        }
-                        if(continuous){crossed=true;break;}
-                    }
-                    if(crossed)list.Add(new CliffCascade.Drop{centre=centre,outward=n,height=h*2+.88f,width=(b.arc-a.arc)/steps*1.16f+.025f});
+                    var drop=new CliffCascade.Drop{centre=centre,outward=n,height=h*2+.88f,width=(b.arc-a.arc)/steps*1.16f+.025f};
+                    if(CliffCascade.Crosses(t,map,drop))list.Add(drop);
                 }
             }
+            Apply(t,list,scene);
+        }
+    }
+    static void Apply(Terrace t,List<CliffCascade.Drop> list,UnityEngine.SceneManagement.Scene scene){
             var fx=t.GetComponent<CliffCascade>();
-            if(!fx&&list.Count==0)continue;
+            if(!fx&&list.Count==0)return;
             if(!fx)fx=t.gameObject.AddComponent<CliffCascade>();
             bool same=fx.drops!=null&&list.Count==fx.drops.Length;
             for(int q=0;same&&q<list.Count;q++)same=fx.drops[q].Equals(list[q]);
-            if(same)continue;
+            if(same){if(list.Count==0||!fx.HasStrips)fx.Refresh();return;}
             fx.drops=list.ToArray();fx.Refresh();
+            if(PrefabUtility.IsPartOfPrefabInstance(fx))PrefabUtility.RecordPrefabInstancePropertyModifications(fx);
             EditorUtility.SetDirty(fx);EditorSceneManager.MarkSceneDirty(scene);
-        }
     }
 }
 }

@@ -8,6 +8,8 @@ public sealed class Terrace:MonoBehaviour {
     }
     public enum Palette { Granite, Pine, Amber }
     public Palette palette;
+    [Tooltip("Generate waterfalls only where a water channel crosses this cliff.")]
+    public bool autoWaterfalls=true;
     [Range(1.3f,4)] public float rise=2.6f;
     [Range(3,6)] public float stairWidth=4.25f;
     public Knot[] rim;

@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Tilemaps;
+using Era.TidevaleEdit;
 
 namespace TidevaleContours {
 [ExecuteAlways, DisallowMultipleComponent]
@@ -36,26 +38,66 @@ public sealed class CliffCascade : MonoBehaviour {
         }
     }
     static void Free(Object obj){if(Application.isPlaying)Destroy(obj);else DestroyImmediate(obj);}
-    void OnEnable(){
-        users++;
-        if(film==null||!film[0])BuildFilm();
-        Refresh();
+    // Resolve the closest owning grid first. Ambiguous terrain is dry.
+    public static Tilemap TerrainFor(Terrace t){
+        for(var parent=t.transform.parent;parent;parent=parent.parent){
+            var ground=parent.Find("Grid/Terrain");
+            if(ground)return ground.GetComponent<Tilemap>();
+        }
+        if(!t.gameObject.scene.isLoaded)return null;
+        Tilemap only=null;
+        foreach(var root in t.gameObject.scene.GetRootGameObjects())
+            foreach(var map in root.GetComponentsInChildren<Tilemap>()){
+                if(!map.GetComponent<TidevaleFlow.TidevaleSurface>()&&map.name!="Terrain")continue;
+                if(only)return null;
+                only=map;
+            }
+        return only;
+    }
+    public static bool Crosses(Terrace t,Tilemap map,Drop d){
+        if(!t||!t.autoWaterfalls||!map||!map.gameObject.activeInHierarchy)return false;
+        float extent=Mathf.Max(.5f,d.height*.5f);
+        int count=Mathf.CeilToInt(extent*5);
+        // Negative distances are on the plateau. Deep sea may receive
+        // a stream, but an ocean behind a cliff cannot start one.
+        for(int k=-count;k<=count;k++){
+            var pos=t.transform.TransformPoint(d.centre+d.outward*(extent*k/count));
+            var tile=map.GetTile(map.WorldToCell(pos)) as TidevaleTerrain;
+            if(!tile||(tile.kind!=1&&(k<0||tile.kind!=0)))return false;
+        }
+        return true;
+    }
+    public bool HasStrips => strips.Count>0;
+    bool ownsFilm;
+    void OnEnable(){Refresh();}
+    void Start(){
+        // A scene may still be loading during OnEnable.
+        if(strips.Count==0&&drops!=null&&drops.Length>0)Refresh();
     }
     void Clear(){
         foreach(var s in strips)if(s){s.enabled=false;Free(s.gameObject);}
         strips.Clear();last=-1;
     }
-    void OnDisable(){
-        Clear();
+    void ReleaseFilm(){
+        if(!ownsFilm)return;
+        ownsFilm=false;
         if(--users==0&&film!=null){
             foreach(var sp in film)if(sp){Free(sp.texture);Free(sp);}
             film=null;
         }
     }
+    void OnDisable(){Clear();ReleaseFilm();}
     public void Refresh(){
         Clear();
-        if(!isActiveAndEnabled||drops==null||film==null)return;
+        var cliff=GetComponent<Terrace>();
+        if(!isActiveAndEnabled||!cliff||!cliff.autoWaterfalls||drops==null||drops.Length==0){
+            ReleaseFilm();return;
+        }
+        var map=TerrainFor(cliff);
         foreach(var d in drops){
+            if(!Crosses(cliff,map,d))continue;
+            if(!ownsFilm){users++;ownsFilm=true;}
+            if(film==null||!film[0])BuildFilm();
             var go=new GameObject("Cascade"){hideFlags=HideFlags.HideAndDontSave};
             go.layer=gameObject.layer;
             go.transform.SetParent(transform,false);
@@ -65,6 +107,7 @@ public sealed class CliffCascade : MonoBehaviour {
             var sr=go.AddComponent<SpriteRenderer>();sr.sortingLayerName="Ground";sr.sortingOrder=6;
             sr.sprite=film[0];strips.Add(sr);
         }
+        if(strips.Count==0)ReleaseFilm();
     }
     void Update(){
         if(film==null||strips.Count==0)return;
