@@ -11,6 +11,36 @@ internal static class CliffColor {
  // Returns RRGGBB plus a separate opacity. d is positive downhill.
  internal static int Shade(double x,double y,double s,double d,double half,double nx,double ny,double gate,int style,out int alpha) {
     double q=hash(x,y),grain=hash(floor(x/3),floor(y/3));
+    // ny is screen-space downhill. A north-facing drop is behind
+    // the plateau. Only the landing and receding treads can be seen.
+    double front=min(1,max(0,ny/.65));
+    front=front*front*(3-2*front);
+    if(gate<0){
+        if(ny<-.08){
+            double run=min(half+5,17);
+            double depth=(d+half+5)/run;
+            if(depth<0||depth>=1){alpha=0;return 0;}
+            // The near landing is broad. Successive horizontal surfaces
+            // get shorter and narrower as they disappear behind the lip.
+            double edge=-gate-depth*3;
+            if(edge<0){alpha=0;return 0;}
+            double phase=depth<.44?0:depth<.77?1:2;
+            double tread=phase==0?depth/.44:phase==1?(depth-.44)/.33:(depth-.77)/.23;
+            int stone=phase==0?0xdbc69f:phase==1?0xc1aa89:0xa08e79;
+            if(tread<.16)stone=phase==0?0xf7e2b8:0xe0ccac;
+            if(tread>.82)stone=0x766352;
+            if(fract((s+phase*12)/24)<.045)stone=0x917960;
+            if(edge<4)stone=edge<1?0x685044:edge<2.5?0xe4bc82:0x98734f;
+            alpha=(int)(255*min(1,(1-depth)*6));
+            return stone;
+        }
+        if(abs(d)>=half+6){alpha=0;return 0;}
+    }else{
+        if(ny<=0){alpha=0;return 0;}
+        // Project side faces to a progressively thinner band. Leave the
+        // physical cliff profile and stair openings in map coordinates.
+        d/=max(.12,front);
+    }
     double wobble=sin(s*.115)*2.5+sin(s*.32+d*.09)*1.1+sin(s*.33)*.8+(grain-.5)*1.6+(q-.5)*.8;
     double top=d+half+wobble,foot=d-half+wobble*.65;
     double z=top/(half*2);
@@ -18,8 +48,7 @@ internal static class CliffColor {
     double tone=(q-.5)*13+(grain-.5)*7;
     int color=0;alpha=255;
     if(gate<0 && abs(d)<half+6){
-        // Keep tread highlights above the risers on both sides of a hill.
-        double t=(ny<0?-d:d)+half+6;
+        double t=d+half+6;
         double step=(half*2+12)/max(5,floor((2*half+12)/7));
         double k=fract(t/step);
         double slab=fract((s+floor(t/step)*12)/24);
@@ -62,23 +91,7 @@ internal static class CliffColor {
             if(top< -2)alpha=155;
         }
     }
-    // Viewed from the south, the far wall is occluded by the plateau.
-    // Fade its exposed stone into a narrow contact shadow on the low side.
-    if(ny<-.10 && gate>=0){
-        double back=min(1,(-ny-.10)/.65);
-        back=back*back*(3-2*back);
-        double shade=max(0,min(1,(top-1)/max(3,half*1.8)));
-        double coverage=top< -3?0:top<1?85:145*(1-shade)*(1-shade);
-        int target=top<1?(style==1?0x6f993e:style==2?0xba8d44:0x998371):0x282032;
-        int mixed=0;
-        for(int bit=0;bit<=16;bit+=8){
-            double channel=((color>>bit)&255)*(1-back)+((target>>bit)&255)*back;
-            mixed|=(int)channel<<bit;
-        }
-        color=mixed;
-        tone*=1-back;
-        alpha=(int)(alpha*(1-back)+coverage*back);
-    }
+    if(gate>=0)alpha=(int)(alpha*min(1,front/.12));
     int rgb=0;
     for(int i=0;i<=16;i+=8)rgb|=(int)min(255,max(0,((color>>i)&255)+tone))<<i;
     return rgb;

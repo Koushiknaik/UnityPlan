@@ -95,7 +95,7 @@ public sealed class CliffCascade : MonoBehaviour {
         }
         var map=TerrainFor(cliff);
         foreach(var d in drops){
-            if(!Crosses(cliff,map,d))continue;
+            if(transform.TransformVector(d.outward).y>=0||!Crosses(cliff,map,d))continue;
             if(!ownsFilm){users++;ownsFilm=true;}
             if(film==null||!film[0])BuildFilm();
             var go=new GameObject("Cascade"){hideFlags=HideFlags.HideAndDontSave};

@@ -127,7 +127,14 @@ internal static class TerraceBake {
         }
         string folder=Dir+"Generated";
         if(!AssetDatabase.IsValidFolder(folder))AssetDatabase.CreateFolder(Dir.TrimEnd('/'),"Generated");
-        var key=new System.Text.StringBuilder("rim4|");
+        var key=new System.Text.StringBuilder("rim5|");
+        var orientation=t.transform.localToWorldMatrix;
+        var facing=new Vector2[nodes.Length];
+        for(int i=0;i<nodes.Length;i++){
+            facing[i]=((Vector2)orientation.MultiplyVector(nodes[i].n)).normalized;
+            key.Append('|').Append(facing[i].x.ToString("R",System.Globalization.CultureInfo.InvariantCulture))
+               .Append('|').Append(facing[i].y.ToString("R",System.Globalization.CultureInfo.InvariantCulture));
+        }
         key.Append(t.palette).Append('|').Append(left).Append('|').Append(top).Append('|').Append(w).Append('|').Append(h);
         foreach(var node in nodes)key.Append('|').Append(JsonUtility.ToJson(node));
         string file=folder+"/Rim_"+Hash128.Compute(key.ToString())+".png";
@@ -156,7 +163,7 @@ internal static class TerraceBake {
             float dx=x+left-v.p.x*16,dy=y+top+v.p.y*16;
             double d=dx*v.n.x-dy*v.n.y;
             double s=v.arc*16+dx*v.n.y+dy*v.n.x;
-            int rgb=CliffColor.Shade(x+left,y+top,s,d,half,v.n.x,-v.n.y,v.gap*16,(int)t.palette,out int a);
+            int rgb=CliffColor.Shade(x+left,y+top,s,d,half,facing[ids[k]].x,-facing[ids[k]].y,v.gap*16,(int)t.palette,out int a);
             pixels[(h-1-y)*w+x]=new Color32((byte)(rgb>>16),(byte)(rgb>>8),(byte)rgb,(byte)a);
         }
         if(chunk!=null&&!Array.Exists(pixels,c=>c.a>0))return null;

@@ -48,11 +48,15 @@ public sealed class TerraceEditor : Editor {
         if(t.rim==null||t.rim.Length<4){DrawDefaultInspector();return;}
         Toolbar();
         EditorGUILayout.LabelField("High ground",t.lowerInside?"Outside the outline":"Inside the outline");
+        if(GUILayout.Button("Rebuild raised plateau")){
+            Cancel();
+            Apply(t,t.rim,t.palette,t.rise,t.stairWidth,t.lowerInside);
+        }
         if(GUILayout.Button("Flip high side")){
             Cancel();
             Apply(t,t.rim,t.palette,t.rise,t.stairWidth,true);
         }
-        EditorGUILayout.HelpBox("Flips the whole loop, including stairs and waterfalls. Green marks high ground. Orange marks low ground.",MessageType.Info);
+        EditorGUILayout.HelpBox("Rebuild raised plateau keeps the inside high and hides the far wall. Flip high side switches between a plateau and a pit. Green marks high ground. Orange marks low ground.",MessageType.Info);
         bool waterfalls=EditorGUILayout.Toggle("Auto waterfalls",t.autoWaterfalls);
         if(waterfalls!=t.autoWaterfalls){
             Undo.RecordObject(t,"Change cliff waterfalls");
