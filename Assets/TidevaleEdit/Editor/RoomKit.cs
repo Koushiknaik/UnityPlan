@@ -88,7 +88,8 @@ internal static class RoomKit {
         home.exterior=Node("Outside",root.transform,pos.x,pos.y).transform;
         if(!doorOnly){
             float span=style=="Guild"||style=="Research"?7.5f:style=="Cottage"?5.5f:6;
-            Art(home.exterior.gameObject,front,span);
+            var facade=Art(home.exterior.gameObject,front,span);
+            facade.gameObject.AddComponent<YSort>().UseBuildingBase(home.exterior);
             Box(home.exterior.gameObject,span-.5f,2,1.1f);
         }
         var rooms=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<WorldHome>(true)).Where(h=>h.room).ToArray();

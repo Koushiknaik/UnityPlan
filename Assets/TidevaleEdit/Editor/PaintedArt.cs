@@ -42,7 +42,8 @@ internal static class PaintedArt {
                     if(id=="Wildwood"&&y==1&&x<=1){if(x==0)r+=11;else l+=11;}
                     var rect=new Rect(l+1,tex.height-bottom+1,r-l-2,bottom-top-2);
                     float width=id=="Floors"?3:id=="Interiors"&&(i==1||i==7)?3:2;
-                    var sp=Sprite.Create(tex,rect,Vector2.one*.5f,rect.width/width,0,SpriteMeshType.FullRect);
+                    var pivot=id=="Village"?new Vector2(.5f,0f):Vector2.one*.5f;
+                    var sp=Sprite.Create(tex,rect,pivot,rect.width/width,0,SpriteMeshType.FullRect);
                     sp.name=keys[i];sheet.sprites[i]=sp;AssetDatabase.AddObjectToAsset(sp,sheet);
                 }
                 EditorUtility.SetDirty(sheet);AssetDatabase.SaveAssets();
