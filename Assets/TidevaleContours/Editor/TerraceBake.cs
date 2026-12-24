@@ -127,7 +127,9 @@ internal static class TerraceBake {
         }
         string folder=Dir+"Generated";
         if(!AssetDatabase.IsValidFolder(folder))AssetDatabase.CreateFolder(Dir.TrimEnd('/'),"Generated");
-        var key=new System.Text.StringBuilder("rim5|");
+        float rearScale=Mathf.Clamp(t.rearScale,.2f,1f);
+        var key=new System.Text.StringBuilder("rim6|");
+        key.Append(rearScale.ToString("R",System.Globalization.CultureInfo.InvariantCulture)).Append('|');
         var orientation=t.transform.localToWorldMatrix;
         var facing=new Vector2[nodes.Length];
         for(int i=0;i<nodes.Length;i++){
@@ -163,7 +165,7 @@ internal static class TerraceBake {
             float dx=x+left-v.p.x*16,dy=y+top+v.p.y*16;
             double d=dx*v.n.x-dy*v.n.y;
             double s=v.arc*16+dx*v.n.y+dy*v.n.x;
-            int rgb=CliffColor.Shade(x+left,y+top,s,d,half,facing[ids[k]].x,-facing[ids[k]].y,v.gap*16,(int)t.palette,out int a);
+            int rgb=CliffColor.Shade(x+left,y+top,s,d,half,facing[ids[k]].x,-facing[ids[k]].y,v.gap*16,(int)t.palette,rearScale,out int a);
             pixels[(h-1-y)*w+x]=new Color32((byte)(rgb>>16),(byte)(rgb>>8),(byte)rgb,(byte)a);
         }
         if(chunk!=null&&!Array.Exists(pixels,c=>c.a>0))return null;
