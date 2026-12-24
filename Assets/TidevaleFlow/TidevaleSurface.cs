@@ -103,6 +103,18 @@ public sealed class TidevaleSurface : MonoBehaviour {
     public void Bake(bool force){
         if(!isActiveAndEnabled||!terrain||Application.IsPlaying(gameObject))return;
         queued=false;
+        // New maps and maps erased down to the last cell have no surface.
+        if(terrain.GetUsedTilesCount()==0){
+            original.forceRenderingOff=false;
+            if(patches.Count>0){
+                foreach(var obsolete in patches)Release(obsolete);
+                patches.Clear();
+                EditorUtility.SetDirty(this);
+                EditorSceneManager.MarkSceneDirty(gameObject.scene);
+                SceneView.RepaintAll();
+            }
+            return;
+        }
         var bounds=terrain.cellBounds;
         if((long)bounds.size.x*bounds.size.y>1500000||bounds.size.z>1){
             original.forceRenderingOff=false;
