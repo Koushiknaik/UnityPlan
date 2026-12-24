@@ -23,7 +23,8 @@ public sealed class VillageInteriorEditor : EditorWindow {
         public Color color;
         public Matrix4x4 matrix;
     }
-    int layer, mode, control, undo, activeScene;
+    int layer, mode, control, undo;
+    Scene activeScene;
     bool editing, dragging, dirty, erase, protect = true;
     Vector3Int start, last;
     Vector2 scroll;
@@ -59,7 +60,7 @@ public sealed class VillageInteriorEditor : EditorWindow {
         outside=null;inside=null;palette.Clear();icons.Clear();stamp.Clear();
         System.Array.Clear(maps,0,maps.Length);
         var scene=SceneManager.GetActiveScene();
-        activeScene=scene.handle;
+        activeScene=scene;
         if(!scene.isLoaded)return;
         foreach(var root in scene.GetRootGameObjects()){
             foreach(var grid in root.GetComponentsInChildren<Grid>(true)){
@@ -115,7 +116,7 @@ public sealed class VillageInteriorEditor : EditorWindow {
         if(EditorApplication.isPlayingOrWillChangePlaymode){
             EditorGUILayout.HelpBox("Exit Play Mode to edit the interior.",MessageType.Info);return;
         }
-        if(!Map || activeScene!=SceneManager.GetActiveScene().handle){
+        if(!Map || activeScene!=SceneManager.GetActiveScene()){
             EditorGUILayout.HelpBox("The four village interior layers were not found. Open village_sample or a copy containing its Grid.",MessageType.Info);
             if(GUILayout.Button("Open village_sample and focus house")){
                 if(EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()){
@@ -215,7 +216,7 @@ public sealed class VillageInteriorEditor : EditorWindow {
     }
     void DrawScene(SceneView view){
         if(!Map||!editing||EditorApplication.isPlayingOrWillChangePlaymode||
-           Map.gameObject.scene.handle!=SceneManager.GetActiveScene().handle)return;
+           Map.gameObject.scene!=SceneManager.GetActiveScene())return;
         var e=Event.current;
         int id=GUIUtility.GetControlID(FocusType.Passive);
         if(e.type==EventType.KeyDown&&e.keyCode==KeyCode.Escape){
