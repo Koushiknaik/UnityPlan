@@ -3,6 +3,7 @@ using UnityEngine.Tilemaps;
 using System.Collections.Generic;
 #if UNITY_EDITOR
 using UnityEditor;
+using System.Threading.Tasks;
 using UnityEditor.SceneManagement;
 using UnityEngine.SceneManagement;
 #endif
@@ -16,6 +17,9 @@ public sealed class TidevaleSurface : MonoBehaviour {
         [System.NonSerialized] public Texture2D texture,mask;
     }
     [SerializeField,HideInInspector] List<Patch> patches=new List<Patch>();
+    // Undo can replace the serialized Patch records without destroying the
+    // temporary renderers owned by their previous instances.
+    readonly HashSet<Patch> displayed=new HashSet<Patch>();
     Mesh quad;
     Texture2D detail;
     MaterialPropertyBlock properties;
@@ -54,6 +58,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         PrefabStage.prefabSaving-=BeforePrefabSave;
     }
     void RestorePlaySurface(){
+        CancelPreview();
         StopWatching();
         // A scene reload may discard hidden preview meshes. Reuse the serialized
         // textures, or build a missing cache only on the running editor instance.
@@ -67,12 +72,13 @@ public sealed class TidevaleSurface : MonoBehaviour {
 #endif
     void OnDisable(){
 #if UNITY_EDITOR
+        CancelPreview();
         StopWatching();
         EditorApplication.playModeStateChanged-=OnPlayChange;
         draft=false;
 #endif
         if(original)original.forceRenderingOff=false;
-        foreach(var p in patches)Release(p);
+        ClearViews();
         Dispose(quad);quad=null;
     }
     static void Dispose(Object obj){
@@ -100,20 +106,32 @@ public sealed class TidevaleSurface : MonoBehaviour {
         quad.RecalculateBounds();
         return quad;
     }
+    void ClearViews(){
+        foreach(var item in displayed)Release(item);
+        displayed.Clear();
+        foreach(var item in patches)Release(item);
+        if(original)original.forceRenderingOff=false;
+    }
     void Display(){
+        var current=new HashSet<Patch>(patches);
+        foreach(var item in displayed)if(!current.Contains(item))Release(item);
+        displayed.Clear();
         // Never hide the source tilemap if a preview fails to load.
         if(patches.Count==0){original.forceRenderingOff=false;return;}
         var material=original.sharedMaterial;
         foreach(var p in patches){
             if(!material||!Show(p,material)){
                 original.forceRenderingOff=false;
-                foreach(var item in patches)Release(item);
+                ClearViews();
                 Debug.LogWarning("Smooth terrain unavailable at "+p.x+", "+p.y+
                     ". Showing terrain tiles. Use Rebuild smooth terrain on TidevaleSurface.",this);
                 return;
             }
         }
-        foreach(var patch in patches)if(patch.view)patch.view.enabled=true;
+        foreach(var patch in patches){
+            displayed.Add(patch);
+            patch.view.enabled=true;
+        }
         original.forceRenderingOff=true;
     }
     bool Show(Patch p,Material material){
@@ -186,15 +204,16 @@ public sealed class TidevaleSurface : MonoBehaviour {
     }
     bool queued,draft;
     double next;
-    void Queue(){queued=true;next=0;}
+    void Queue(){CancelPreview();queued=true;next=0;}
     public void RequestPreview(){
         if(!isActiveAndEnabled||!original||Application.IsPlaying(gameObject))return;
+        CancelPreview();
         queued=true;
-        next=EditorApplication.timeSinceStartup+.45;
+        next=EditorApplication.timeSinceStartup+(FastPainting ? .35 : .10);
         if(draft)return;
         draft=true;
         original.forceRenderingOff=false;
-        foreach(var patch in patches)if(patch.view)patch.view.enabled=false;
+        foreach(var patch in displayed)if(patch.view)patch.view.enabled=false;
     }
     void Changed(Tilemap map,Tilemap.SyncTile[] changes){
         if(map==terrain&&changes!=null&&changes.Length>0)RequestPreview();
@@ -218,8 +237,97 @@ public sealed class TidevaleSurface : MonoBehaviour {
     void Tick(){
         if(!queued||!this||!isActiveAndEnabled||EditorApplication.isCompiling||EditorApplication.isUpdating||
            EditorApplication.isPlayingOrWillChangePlaymode||EditorApplication.timeSinceStartup<next)return;
-        if(draft&&(FastPainting||GUIUtility.hotControl!=0))return;
-        Bake(false);
+        if(draft&&GUIUtility.hotControl!=0&&EditorApplication.timeSinceStartup<next+1)return;
+        if(lastWorker!=null&&!lastWorker.IsCompleted)return;
+        lastWorker=null;
+        if(pending!=null){AdvancePreview();return;}
+        BakeInternal(false,true,false,true);
+    }
+    // At most one patch per surface is being rendered. Workers use only
+    // a private byte snapshot and the pure C# FlowPaint renderer.
+    sealed class Preview {
+        public List<Patch> result;
+        public readonly Queue<Patch> jobs=new Queue<Patch>();
+        public Task<byte[]> pixels;
+        public Texture2D encoder;
+    }
+    [System.NonSerialized] Preview pending;
+    [System.NonSerialized] Task<byte[]> lastWorker;
+    void CancelPreview(){
+        if(pending==null)return;
+        Dispose(pending.encoder);
+        pending=null;
+    }
+    static byte[] Pixels(FlowPaint brush,byte[] input,int offset,int x,int y,bool road){
+        var data=brush.Render(input,(offset+x+80)*16,(60-y-FlowPaint.Side)*16);
+        if(road&&x==96)
+            for(int row=0;row<FlowPaint.Size;row++)
+                System.Array.Clear(data,(row*FlowPaint.Size+64)*4,(FlowPaint.Size-64)*4);
+        return data;
+    }
+    static byte[] Encode(ref Texture2D encoder,byte[] data){
+        if(!encoder){
+            encoder=new Texture2D(FlowPaint.Size,FlowPaint.Size,TextureFormat.RGBA32,false);
+            encoder.hideFlags=HideFlags.HideAndDontSave;
+        }
+        encoder.LoadRawTextureData(data);
+        encoder.Apply(false,false);
+        return encoder.EncodeToPNG();
+    }
+    void AdvancePreview(){
+        var work=pending;
+        try{
+            if(work.pixels!=null){
+                if(!work.pixels.IsCompleted)return;
+                var finished=work.jobs.Dequeue();
+                finished.png=Encode(ref work.encoder,work.pixels.GetAwaiter().GetResult());
+                work.pixels=null;
+            }
+            if(work.jobs.Count>0){
+                var item=work.jobs.Peek();
+                int x=item.x,y=item.y,offset=worldOffset;
+                bool road=edgeSamples!=null&&edgeSamples.Length==768;
+                byte[] snapshot=item.source;
+                lastWorker=work.pixels=Task.Run(()=>Pixels(new FlowPaint(),snapshot,offset,x,y,road));
+                return;
+            }
+            CancelPreview();
+            queued=false;draft=false;
+            patches=work.result;
+            Display();
+            EditorUtility.SetDirty(this);
+            EditorSceneManager.MarkSceneDirty(gameObject.scene);
+            SceneView.RepaintAll();
+        }catch(System.Exception ex){
+            CancelPreview();queued=false;
+            Debug.LogException(ex,this);
+        }
+    }
+    public string SurfaceStatus(){
+        if(!isActiveAndEnabled)return "Tidevale Surface disabled";
+        if(pending!=null)return "Smoothing • "+pending.jobs.Count+" patches left";
+        if(queued)return "Waiting for brush release or idle time";
+        if(!original||!original.forceRenderingOff)return "Source tiles visible • check Console and terrain layer";
+        return "Smooth terrain • "+displayed.Count+" patches";
+    }
+    [ContextMenu("Diagnose smooth terrain")]
+    public void Diagnose(){
+        var map=GetComponent<Tilemap>();
+        var renderer=GetComponent<TilemapRenderer>();
+        int visible=0;
+        foreach(var patch in displayed)if(patch.view&&patch.view.isActiveAndEnabled)visible++;
+        var overlaps=new List<string>();
+        if(gameObject.scene.isLoaded)
+            foreach(var root in gameObject.scene.GetRootGameObjects())
+                foreach(var other in root.GetComponentsInChildren<TilemapRenderer>())
+                    if(other!=renderer&&other.enabled&&!other.forceRenderingOff&&
+                       other.bounds.Intersects(renderer.bounds))
+                        overlaps.Add(other.name+" ("+other.sortingLayerName+" "+other.sortingOrder+")");
+        Debug.Log("[Tidevale] "+gameObject.scene.name+" / "+name+" | "+SurfaceStatus()+
+            " | Active meshes "+visible+"/"+patches.Count+" | Bounds "+map.cellBounds+
+            " | Material "+renderer.sharedMaterial+" | Layer "+renderer.sortingLayerName+
+            " | Order "+renderer.sortingOrder+" | Source hidden "+renderer.forceRenderingOff+
+            " | Overlapping tilemaps "+string.Join(", ",overlaps),this);
     }
     static int Floor12(int v)=>Mathf.FloorToInt(v/12f)*12;
     static bool Same(byte[] a,byte[] b){
@@ -235,15 +343,15 @@ public sealed class TidevaleSurface : MonoBehaviour {
     [ContextMenu("Rebuild smooth terrain")]
     public void Rebuild(){Bake(true);}
     public void Bake(bool force){BakeInternal(force,true);}
-    void BakeInternal(bool force,bool preview,bool playPreview=false){
+    void BakeInternal(bool force,bool preview,bool playPreview=false,bool background=false){
         bool road=edgeSamples!=null&&edgeSamples.Length==768;
         if(!isActiveAndEnabled||!terrain||(!playPreview&&Application.IsPlaying(gameObject)))return;
+        CancelPreview();
         queued=false;draft=false;
         // New maps and maps erased down to the last cell have no surface.
         if(terrain.GetUsedTilesCount()==0){
-            original.forceRenderingOff=false;
+            ClearViews();
             if(patches.Count>0){
-                foreach(var obsolete in patches)Release(obsolete);
                 patches.Clear();
                 if(!playPreview)EditorUtility.SetDirty(this);
                 if(!playPreview)EditorSceneManager.MarkSceneDirty(gameObject.scene);
@@ -254,7 +362,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         var bounds=terrain.cellBounds;
         if((long)bounds.size.x*bounds.size.y>1500000||bounds.size.z>1){
             original.forceRenderingOff=false;
-            foreach(var patch in patches)Release(patch);
+            ClearViews();
             Debug.LogError("Flow needs one XY layer with compact bounds. Compress tilemap bounds and rebuild.",this);return;
         }
         var palette=new Dictionary<TileBase,int>();
@@ -267,7 +375,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
                 k=Kind(t);
                 if(k<0||k==12||k>21){
                     original.forceRenderingOff=false;
-                    foreach(var patch in patches)Release(patch);
+                    ClearViews();
                     Debug.LogError("Use only TidevaleEdit terrain tiles here. Move other tiles to a separate tilemap.",this);return;
                 }
                 palette.Add(t,k);
@@ -277,7 +385,8 @@ public sealed class TidevaleSurface : MonoBehaviour {
         var old=new Dictionary<Vector2Int,Patch>();
         foreach(var p in patches)old[new Vector2Int(p.x,p.y)]=p;
         var fresh=new List<Patch>();
-        var brush=new FlowPaint();
+        var work=background?new Preview{result=fresh}:null;
+        var brush=background?null:new FlowPaint();
         bool changed=false;
         const int side=FlowPaint.Side,pad=FlowPaint.Pad,stride=FlowPaint.Stride;
         var input=new byte[stride*stride];
@@ -303,22 +412,24 @@ public sealed class TidevaleSurface : MonoBehaviour {
                 if(!old.TryGetValue(key,out Patch p))p=new Patch{x=x,y=y};
                 old.Remove(key);
                 if(force||!Same(p.source,input)||p.png==null||p.png.Length==0){
-                    if(!encoder)encoder=new Texture2D(FlowPaint.Size,FlowPaint.Size,TextureFormat.RGBA32,false);
-                    var rgba=brush.Render(input,(worldOffset+x+80)*16,(60-y-side)*16);
-                    if(road&&x==96){
-                        for(int row=0;row<FlowPaint.Size;row++)
-                            System.Array.Clear(rgba,(row*FlowPaint.Size+64)*4,(FlowPaint.Size-64)*4);
+                    if(background){
+                        p=new Patch{x=x,y=y,source=(byte[])input.Clone()};
+                        work.jobs.Enqueue(p);
+                    }else{
+                        p.png=Encode(ref encoder,Pixels(brush,input,worldOffset,x,y,road));
+                        p.source=(byte[])input.Clone();
+                        Release(p);
                     }
-                    encoder.LoadRawTextureData(rgba);
-                    encoder.Apply(false,false);
-                    p.png=encoder.EncodeToPNG();
-                    p.source=(byte[])input.Clone();
-                    Release(p);
                     changed=true;
                 }
                 fresh.Add(p);
             }
         }finally{Dispose(encoder);}
+        if(background&&work.jobs.Count>0){
+            pending=work;queued=true;draft=true;
+            AdvancePreview();
+            return;
+        }
         foreach(var p in old.Values){Release(p);changed=true;}
         patches=fresh;
         if(preview)Display();

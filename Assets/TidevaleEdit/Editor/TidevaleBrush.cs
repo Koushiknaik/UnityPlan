@@ -297,6 +297,13 @@ public sealed class TidevaleBrush : EditorWindow {
         Undo.undoRedoPerformed-=Refresh;
     }
     void Refresh(){if(target)target.RefreshAllTiles();SceneView.RepaintAll();}
+    string lastStatus;
+    void OnInspectorUpdate(){
+        if(!target||EditorApplication.isPlayingOrWillChangePlaymode)return;
+        var surface=target.GetComponent<TidevaleSurface>();
+        string status=surface?surface.SurfaceStatus():"";
+        if(status!=lastStatus){lastStatus=status;Repaint();}
+    }
     void OnGUI(){
         if(Event.current.type==EventType.MouseDown)WorldStudio.StopTools();
         scroll=EditorGUILayout.BeginScrollView(scroll);
@@ -324,10 +331,12 @@ public sealed class TidevaleBrush : EditorWindow {
         }
         var surface=target.GetComponent<TidevaleSurface>();
         if(surface&&surface.isActiveAndEnabled){
+            EditorGUILayout.LabelField(surface.SurfaceStatus(),EditorStyles.boldLabel);
             bool fast=TidevaleSurface.FastPainting;
             bool wanted=EditorGUILayout.ToggleLeft("Fast painting",fast);
             if(wanted!=fast)TidevaleSurface.FastPainting=wanted;
-            if(wanted)EditorGUILayout.HelpBox("Paint with tiles. Preview or save to update smooth terrain and waterfalls. In Prefab Mode turn off Auto Save while painting.",MessageType.Info);
+            if(wanted)EditorGUILayout.HelpBox("Terrain smooths automatically after you pause. Preview or save to refresh waterfalls. Turn off Prefab Auto Save while painting.",MessageType.Info);
+            if(GUILayout.Button("Diagnose smooth terrain"))surface.Diagnose();
             if(GUILayout.Button("Preview smooth terrain")){
                 End();
                 surface.Bake(false);
