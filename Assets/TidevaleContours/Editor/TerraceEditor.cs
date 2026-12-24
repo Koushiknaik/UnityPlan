@@ -1,49 +1,231 @@
-using UnityEngine;
 using UnityEditor;
+using UnityEngine;
 using System.Collections.Generic;
+
 namespace TidevaleContours {
 [CustomEditor(typeof(Terrace))]
-public sealed class TerraceEditor:Editor {
-    int mode;
+public sealed class TerraceEditor : Editor {
+    enum ToolMode { Shape, Stairs, Remove }
+    static readonly string[] Labels = { "Shape", "Stairs", "Remove" };
+    static readonly string[] Hints = {
+        "Drag a dot or pull the line. Shift snaps. Esc cancels.",
+        "Click the line to add stairs. Click gold to remove.",
+        "Click a dot to remove it. Keep at least four."
+    };
+
+    ToolMode mode;
+    Terrace.Knot[] preview;
+    int moving = -1, control;
+    Vector2 grab;
+    bool edited;
+    string warning;
+    const float MinSpace = .5f;
+
+    void OnEnable(){ Undo.undoRedoPerformed += ResetView; }
+    void OnDisable(){ Undo.undoRedoPerformed -= ResetView; Cancel(); }
+    void ResetView(){ Cancel(); warning=null; SceneView.RepaintAll(); Repaint(); }
+    void Cancel(){
+        if(control!=0 && GUIUtility.hotControl==control)GUIUtility.hotControl=0;
+        control=0; moving=-1; preview=null; edited=false;
+    }
+    void Warn(string message){
+        warning=message;
+        var view=SceneView.lastActiveSceneView;
+        if(view)view.ShowNotification(new GUIContent(message));
+        Repaint();
+    }
+    void Toolbar(){
+        var next=(ToolMode)GUILayout.Toolbar((int)mode,Labels);
+        if(next!=mode){Cancel();mode=next;warning=null;Repaint();SceneView.RepaintAll();}
+    }
+
     public override void OnInspectorGUI(){
         var t=(Terrace)target;
-        mode=GUILayout.Toolbar(mode,new[]{"Move","Stairs","Insert","Remove"});
-        EditorGUILayout.HelpBox("Drag points in Move mode. In Stairs mode click a point to open or close steps. Gold marks stairs. Keep the loop simple and leave room between stairs. Apply after editing.",MessageType.Info);
-        DrawDefaultInspector();
-        if(GUILayout.Button("Apply shape and collisions"))TerraceBake.Apply(t);
-        SceneView.RepaintAll();
-    }
-    void OnSceneGUI(){
-        var t=(Terrace)target;
-        if(t.rim==null||t.rim.Length<4)return;
-        var tr=t.transform;
-        var line=TerraceBake.Trace(t);
-        for(int i=1;i<line.Length;i++){
-            var a=line[i-1];var b=line[i];
-            Handles.color=a.gap<0?Color.yellow:Color.cyan;
-            foreach(var sign in new[]{-1,1})
-                Handles.DrawLine(tr.TransformPoint(a.p+sign*a.n*a.half),tr.TransformPoint(b.p+sign*b.n*b.half));
+        if(EditorApplication.isPlayingOrWillChangePlaymode){
+            EditorGUILayout.HelpBox("Exit Play Mode to edit cliffs.",MessageType.Info);return;
         }
-        for(int i=0;i<t.rim.Length;i++){
-            Vector2 at=mode==2?TerraceBake.Curve(t,i+.5f):t.rim[i].point;
-            Vector3 p=tr.TransformPoint(at);
-            float r=HandleUtility.GetHandleSize(p)*.085f;
-            Handles.color=mode==2?Color.green:t.rim[i].stairs?Color.yellow:Color.cyan;
-            if(mode==0){
-                EditorGUI.BeginChangeCheck();
-                var q=Handles.Slider2D(p,tr.forward,tr.right,tr.up,r,Handles.DotHandleCap,Vector2.zero);
-                if(EditorGUI.EndChangeCheck()){
-                    Undo.RecordObject(t,"Move contour");t.rim[i].point=tr.InverseTransformPoint(q);EditorUtility.SetDirty(t);
-                }
-            }else if(Handles.Button(p,Quaternion.identity,r,r*1.35f,Handles.DotHandleCap)){
-                Undo.RecordObject(t,"Edit terrace");
-                var v=new List<Terrace.Knot>(t.rim);
-                if(mode==1)t.rim[i].stairs=!t.rim[i].stairs;
-                if(mode==2){v.Insert(i+1,new Terrace.Knot{point=at});t.rim=v.ToArray();}
-                if(mode==3&&v.Count>4){v.RemoveAt(i);t.rim=v.ToArray();}
-                EditorUtility.SetDirty(t);Repaint();break;
+        if(t.rim==null||t.rim.Length<4){DrawDefaultInspector();return;}
+        Toolbar();
+        EditorGUILayout.HelpBox(Hints[(int)mode]+" Changes apply automatically. Undo with Ctrl/Cmd + Z.",MessageType.Info);
+        if(!string.IsNullOrEmpty(warning))EditorGUILayout.HelpBox(warning,MessageType.Warning);
+        EditorGUI.BeginChangeCheck();
+        var palette=(Terrace.Palette)EditorGUILayout.EnumPopup("Surface",t.palette);
+        float rise=Mathf.Clamp(EditorGUILayout.DelayedFloatField("Rise",t.rise),1.3f,4);
+        float width=Mathf.Clamp(EditorGUILayout.DelayedFloatField("Stair width",t.stairWidth),3,6);
+        bool changed=EditorGUI.EndChangeCheck();
+        if(GUILayout.Button("Rebuild cliff and collisions")||changed){
+            Cancel();
+            Apply(t,t.rim,palette,rise,width);
+        }
+    }
+
+    // Keep scene data untouched during a drag. Store the new rim, rendered
+    // sprite and collider paths as one undo operation only on release.
+    void Apply(Terrace t,Terrace.Knot[] shape,Terrace.Palette palette,float rise,float width){
+        for(int i=0;i<shape.Length;i++){
+            if(Vector2.Distance(shape[i].point,shape[(i+1)%shape.Length].point)<MinSpace){
+                Warn("Leave a little more space between points.");return;
             }
         }
+        Undo.IncrementCurrentGroup();
+        int group=Undo.GetCurrentGroup();
+        Undo.SetCurrentGroupName("Edit cliff");
+        Undo.RegisterCompleteObjectUndo(t,"Edit cliff");
+        try{
+            t.rim=shape;t.palette=palette;t.rise=rise;t.stairWidth=width;
+            TerraceBake.Apply(t);
+            if(PrefabUtility.IsPartOfPrefabInstance(t))PrefabUtility.RecordPrefabInstancePropertyModifications(t);
+            Undo.CollapseUndoOperations(group);
+            warning=null;
+        }catch(System.Exception ex){
+            Undo.RevertAllDownToGroup(group);
+            Warn(ex.GetBaseException().Message);
+            Debug.LogException(ex,t);
+        }
+        Repaint();SceneView.RepaintAll();
+    }
+
+    static Vector2 Gui(Transform tr,Vector2 point){
+        return HandleUtility.WorldToGUIPoint(tr.TransformPoint(point));
+    }
+    static bool Local(Transform tr,Vector2 screen,out Vector2 local){
+        var ray=HandleUtility.GUIPointToWorldRay(screen);
+        var plane=new Plane(tr.forward,tr.position);
+        local=Vector2.zero;
+        if(!plane.Raycast(ray,out float distance))return false;
+        local=tr.InverseTransformPoint(ray.GetPoint(distance));return true;
+    }
+    static TerraceBake.Node[] Trace(Terrace t,Terrace.Knot[] shape){
+        var saved=t.rim;
+        try{t.rim=shape;return TerraceBake.Trace(t);}
+        finally{t.rim=saved;}
+    }
+    static void Dot(Transform tr,Vector2 point,Color color,float size){
+        var p=tr.TransformPoint(point);
+        float radius=HandleUtility.GetHandleSize(p)*size;
+        Handles.color=Color.black;
+        Handles.DrawSolidDisc(p,tr.forward,radius*1.24f);
+        Handles.color=color;
+        Handles.DrawSolidDisc(p,tr.forward,radius);
+    }
+
+    void OnSceneGUI(){
+        var t=(Terrace)target;
+        if(!t||t.rim==null||t.rim.Length<4||EditorApplication.isPlayingOrWillChangePlaymode)return;
+        var tr=t.transform;
+        var e=Event.current;
+        int id=GUIUtility.GetControlID("TidevaleCliff".GetHashCode(),FocusType.Passive);
+        var view=SceneView.currentDrawingSceneView;
+        float panelWidth=view?Mathf.Min(370,view.position.width-24):370;
+        var panel=new Rect(12,12,Mathf.Max(210,panelWidth),62);
+        Handles.BeginGUI();
+        GUILayout.BeginArea(panel,EditorStyles.helpBox);
+        Toolbar();
+        GUILayout.Label(Hints[(int)mode],EditorStyles.miniLabel);
+        GUILayout.EndArea();
+        Handles.EndGUI();
+
+        if(preview!=null){
+            if(e.type==EventType.KeyDown&&e.keyCode==KeyCode.Escape){
+                Cancel();e.Use();SceneView.RepaintAll();return;
+            }
+            if(e.rawType==EventType.MouseUp&&e.button==0){
+                var result=preview;bool commit=edited;
+                Cancel();e.Use();
+                if(commit)Apply(t,result,t.palette,t.rise,t.stairWidth);
+                SceneView.RepaintAll();return;
+            }
+            if(e.type==EventType.Ignore||GUIUtility.hotControl!=control){Cancel();return;}
+            if(e.type==EventType.MouseDrag&&Local(tr,e.mousePosition,out var cursor)){
+                Vector2 p=cursor+grab;
+                if(e.shift)p=new Vector2(Mathf.Round(p.x),Mathf.Round(p.y));
+                preview[moving].point=p;
+                edited=true;e.Use();SceneView.RepaintAll();return;
+            }
+        }
+        if(e.type==EventType.MouseMove&&view)view.Repaint();
+        if(e.type!=EventType.Layout&&e.type!=EventType.MouseDown&&e.type!=EventType.Repaint)return;
+        var shape=preview??t.rim;
+        var line=Trace(t,shape);
+        int samples=(line.Length-1)/shape.Length;
+        int point=-1,segment=-1;
+        float dotDist=14,edgeDist=12;
+        Vector2 hit=Vector2.zero;
+        for(int i=0;i<shape.Length;i++){
+            float d=Vector2.Distance(e.mousePosition,Gui(tr,shape[i].point));
+            if(d<dotDist){dotDist=d;point=i;}
+        }
+        var prev=Gui(tr,line[0].p);
+        for(int j=1;j<line.Length;j++){
+            var next=Gui(tr,line[j].p);
+            var delta=next-prev;
+            float f=Mathf.Clamp01(Vector2.Dot(e.mousePosition-prev,delta)/Mathf.Max(.00001f,delta.sqrMagnitude));
+            float d=Vector2.Distance(e.mousePosition,prev+f*delta);
+            if(d<edgeDist){
+                edgeDist=d;segment=(j-1)/samples;
+                hit=Vector2.Lerp(line[j-1].p,line[j].p,f);
+            }
+            prev=next;
+        }
+        if(point<0&&segment>=0){
+            int other=(segment+1)%shape.Length;
+            if(Vector2.Distance(hit,shape[segment].point)<MinSpace)point=segment;
+            else if(Vector2.Distance(hit,shape[other].point)<MinSpace)point=other;
+        }
+        bool hover=!e.alt&&!panel.Contains(e.mousePosition)&&
+            (point>=0||(segment>=0&&mode!=ToolMode.Remove));
+        if(e.type==EventType.Layout&&hover)HandleUtility.AddControl(id,0);
+        if(e.type==EventType.Repaint){
+            Color old=Handles.color;
+            var mid=new Vector3[line.Length];
+            var inside=new Vector3[line.Length];
+            var outside=new Vector3[line.Length];
+            for(int j=0;j<line.Length;j++){
+                var n=line[j];
+                mid[j]=tr.TransformPoint(n.p);
+                inside[j]=tr.TransformPoint(n.p-n.n*n.half);
+                outside[j]=tr.TransformPoint(n.p+n.n*n.half);
+            }
+            Handles.color=new Color(0,1,1,.65f);
+            Handles.DrawAAPolyLine(2,inside);Handles.DrawAAPolyLine(2,outside);
+            Handles.color=new Color(0,0,0,.65f);Handles.DrawAAPolyLine(5,mid);
+            Handles.color=Color.cyan;Handles.DrawAAPolyLine(2,mid);
+            for(int i=0;i<shape.Length;i++){
+                bool active=(hover&&i==point)||moving==i;
+                Color color=shape[i].stairs?Color.yellow:Color.cyan;
+                if(active)color=mode==ToolMode.Remove?Color.red:Color.white;
+                Dot(tr,shape[i].point,color,active ? .115f : .083f);
+                if(shape[i].stairs){
+                    var n=line[i*samples];
+                    Handles.color=Color.yellow;
+                    Handles.DrawAAPolyLine(4,tr.TransformPoint(n.p-n.n*n.half),tr.TransformPoint(n.p+n.n*n.half));
+                }
+            }
+            if(hover&&point<0&&preview==null)Dot(tr,hit,mode==ToolMode.Stairs?Color.yellow:Color.green,.09f);
+            Handles.color=old;
+        }
+        if(e.type!=EventType.MouseDown||e.button!=0||!hover||preview!=null||
+           HandleUtility.nearestControl!=id||!Local(tr,e.mousePosition,out var mouse))return;
+        e.Use();
+        var list=new List<Terrace.Knot>(shape);
+        bool inserted=point<0;
+        if(inserted){
+            point=segment+1;
+            list.Insert(point,new Terrace.Knot{point=hit});
+        }
+        if(mode==ToolMode.Shape){
+            preview=list.ToArray();moving=point;grab=preview[point].point-mouse;
+            edited=inserted;control=id;GUIUtility.hotControl=id;
+        }else{
+            if(mode==ToolMode.Remove){
+                if(list.Count<=4){Warn("A cliff needs at least four points.");return;}
+                list.RemoveAt(point);
+            }else{
+                var item=list[point];item.stairs=!item.stairs;list[point]=item;
+            }
+            Apply(t,list.ToArray(),t.palette,t.rise,t.stairWidth);
+        }
+        SceneView.RepaintAll();
     }
 }
 }
