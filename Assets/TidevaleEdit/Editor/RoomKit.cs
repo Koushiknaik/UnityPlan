@@ -5,8 +5,8 @@ using System.Linq;
 
 namespace Era.TidevaleEdit {
 internal static class RoomKit {
-    public static readonly string[] Items={"Bed","Table","Chair","Shelf","Rug","Chest","Plant","Counter","Lamp"};
-    public static readonly string[] Styles={"Cottage","Inn","Shop","Empty"};
+    public static readonly string[] Items={"Bed","Table","Chair","Shelf","Rug","Chest","Plant","Counter","Lamp","Chamber","Console","Elixirs","Produce","Forge","Anvil","First Aid","Banner","Awning"};
+    public static readonly string[] Styles={"Cottage","Inn","Shop","Empty","Research","Library","Clinic","Smithy","Guild"};
     public static readonly string[] Floors={"Oak boards","Walnut","Flagstone"};
     const string Root="Assets/TidevaleEdit/";
     public static GameObject Node(string name,Transform parent,float x=0,float y=0){
@@ -40,8 +40,8 @@ internal static class RoomKit {
         if(cached)return cached;
         if(!AssetDatabase.IsValidFolder(folder))AssetDatabase.CreateFolder("Assets/TidevaleEdit","RoomKit");
         int w=32,h=32;
-        if(key=="Bed"||key=="Shelf")h=44;
-        if(key=="Table"||key=="Counter"||key=="Rug")w=48;
+        if(key=="Bed"||key=="Shelf"||key=="Chamber"||key=="Forge")h=44;
+        if(key=="Table"||key=="Counter"||key=="Rug"||key=="Awning")w=48;
         var tex=new Texture2D(w,h,TextureFormat.RGBA32,false);
         tex.name=key;tex.filterMode=FilterMode.Point;tex.wrapMode=TextureWrapMode.Clamp;
         tex.SetPixels32(new Color32[w*h]);
@@ -74,6 +74,55 @@ internal static class RoomKit {
                 Frame(0,0,5,32,oak,light);
                 Frame(10,9,16,14,0x489aba,white);
                 RectFill(17,10,2,12,oak);RectFill(11,15,14,2,oak);
+            }
+        }else if(key=="Chamber"){
+            Frame(1,0,30,8,0x404764,gold);Frame(4,7,24,32,0x16355a,0x5c93a5);
+            Frame(7,10,18,27,0x2177a9,0x66efef);
+            for(int y=-10;y<=10;y++){
+                int r=7-Mathf.Abs(y)*2/3;
+                RectFill(16-r,23+y,2*r+1,1,0x4cfbff);RectFill(16,23+y,r,1,0x3496e1);
+            }
+            RectFill(10,14,2,19,0xcdffff);RectFill(15,18,2,11,white);
+            Frame(2,37,28,6,0x445781,gold);RectFill(11,3,10,2,0x54ffff);
+        }else if(key=="Console"){
+            Frame(2,1,28,12,0x514d69,0xacbbd2);Frame(4,12,24,19,0x113753,0x8796af);
+            for(int x=7;x<25;x++)RectFill(x,18+(x*3)%7,2,2,0x58fdeb);
+            for(int x=6;x<26;x+=4)RectFill(x,6,3,2,x==6?red:white);
+        }else if(key=="Elixirs"||key=="Produce"){
+            Frame(0,0,32,32,0x613348,light);
+            for(int y=3;y<30;y+=13){
+                Frame(1,y,30,4,oak,light);
+                for(int x=3;x<30;x+=7){
+                    int col=new[]{0xf66859,0x71d0af,0xffbd49,0xad7cdc}[(x/7+y)%4];
+                    RectFill(x,y+4,5,5,col);
+                    RectFill(x+1,y+6,2,2,white);
+                    RectFill(x+1,y+9,3,2,key=="Elixirs"?gold:0x79ad3f);
+                }
+            }
+        }else if(key=="Forge"){
+            Frame(0,0,32,42,0x64566d,0xb8a19b);
+            for(int y=4;y<41;y+=6)RectFill(1,y,30,1,ink);
+            Frame(4,5,24,22,0x421e32,0x9e7980);
+            for(int x=6;x<26;x++){
+                int flame=5+(x*13)%10;
+                RectFill(x,7,1,flame,0xec5024);RectFill(x,7,1,flame/2,gold);
+            }
+            Frame(1,0,30,6,0x463f56,0xda8150);
+        }else if(key=="Anvil"){
+            Frame(5,1,22,8,oak,light);Frame(9,8,14,11,0x58536a,0x898390);
+            Frame(2,17,29,8,0x50465e,0xb7cfdd);RectFill(1,21,5,2,white);
+        }else if(key=="First Aid"){
+            Frame(1,2,30,27,0xeee3c8,white);
+            RectFill(13,6,6,18,red);RectFill(7,12,18,6,red);Frame(1,0,30,5,oak,gold);
+        }else if(key=="Banner"){
+            Frame(4,5,24,26,0x324976,gold);
+            for(int y=-7;y<=7;y++){int r=7-Mathf.Abs(y);RectFill(16-r,17+y,r*2+1,1,gold);}
+            RectFill(15,13,3,9,white);Frame(0,28,32,4,oak,light);
+        }else if(key=="Awning"){
+            for(int x=0;x<48;x+=6){
+                int baseColor=x%12==0?red:white;
+                RectFill(x,9,6,16,ink);RectFill(x,12,6,12,baseColor);
+                RectFill(x+1,9,4,4,baseColor);RectFill(x,21,6,2,x%12==0?0xff8772:gold);
             }
         }else if(key=="Bed"){
             Frame(1,0,30,44,oak,light);Frame(4,5,24,34,0xe5c6a0,white);
@@ -169,8 +218,22 @@ internal static class RoomKit {
         home.width=width;home.depth=depth;
         home.exterior=Node("Outside",root.transform,pos.x,pos.y).transform;
         if(!doorOnly){
-            Art(home.exterior.gameObject,front,6);
-            Box(home.exterior.gameObject,5.5f,2,1.1f);
+            float span=style=="Guild"||style=="Research"?7.5f:style=="Cottage"?5.5f:6;
+            var facade=Art(home.exterior.gameObject,front,span);
+            var tint=new System.Collections.Generic.Dictionary<string,Color32>{
+                {"Shop",new Color32(255,222,174,255)},{"Research",new Color32(187,245,255,255)},
+                {"Guild",new Color32(193,207,255,255)},{"Smithy",new Color32(226,164,145,255)},
+                {"Library",new Color32(222,193,245,255)},{"Clinic",new Color32(194,255,214,255)}
+            };
+            if(tint.TryGetValue(style,out var color))facade.color=color;
+            string emblem=style=="Shop"?"Awning":style=="Research"?"Chamber":style=="Smithy"?"Anvil":
+                style=="Library"?"Shelf":style=="Clinic"?"First Aid":style=="Guild"?"Banner":null;
+            if(emblem!=null){
+                var sign=Node("Sign",home.exterior,0,style=="Shop" ? .85f:1.75f);
+                var badge=Art(sign,Icon(emblem),style=="Shop"?3.5f:.96f);
+                badge.sortingOrder=facade.sortingOrder+1;
+            }
+            Box(home.exterior.gameObject,span-.5f,2,1.1f);
         }
         var rooms=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<WorldHome>(true)).Where(h=>h.room).ToArray();
         var occupied=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<Renderer>(true)).Select(r=>r.bounds).ToArray();
@@ -193,18 +256,37 @@ internal static class RoomKit {
         Box(Panel(tr,"Front","Walnut",0,-.45f,width+2,.9f,11).gameObject,width+2,.9f);
         home.furniture=Node("Furniture",tr).transform;
         Connect(home,home.exterior,0);
-        if(style!="Empty"){
-            Place(home,"Rug",0,depth*.5f);
-            Place(home,"Shelf",width*.5f-1.5f,depth-1);
-            Place(home,"Plant",-width*.5f+1,1);
-            Place(home,"Lamp",width*.5f-1,1);
-            if(style=="Shop"){
-                Place(home,"Counter",0,depth-3);Place(home,"Chest",-width*.5f+1.6f,depth-2);
-            }else{
-                Place(home,"Bed",-width*.5f+1.5f,depth-3);
-                if(style=="Inn")Place(home,"Bed",-width*.5f+1.5f,depth-6);
-                Place(home,"Table",0,depth*.5f);Place(home,"Chair",0,depth*.5f-1.25f);
-            }
+        float left=-width*.5f+1.6f,right=-left,back=depth-1.4f;
+        void Put(string name,float x,float y)=>Place(home,name,x,y);
+        switch(style){
+            case "Cottage":
+                Put("Bed",left,depth-3);Put("Rug",0,depth*.5f);Put("Shelf",right,back);
+                Put("Table",0,depth*.5f);Put("Chair",0,depth*.5f-1.25f);Put("Plant",left,1);break;
+            case "Inn":
+                Put("Counter",0,depth-3);Put("Shelf",0,back);Put("Lamp",right,back);
+                foreach(float x in new[]{left,right}){
+                    Put("Table",x,4.5f);Put("Chair",x,3);Put("Chair",x,6.25f);
+                }
+                break;
+            case "Shop":
+                Put("Counter",0,depth-3);Put("Produce",-2,back);Put("Elixirs",1,back);
+                Put("Chest",right,back);Put("Produce",left,4);Put("Elixirs",right,4);break;
+            case "Research":
+                Put("Chamber",0,depth-3);Put("Chamber",left,depth-3);Put("Console",right,depth-3);
+                Put("Console",-2,4);Put("Elixirs",right,3);Put("Shelf",left,3);break;
+            case "Library":
+                for(int i=-1;i<=1;i++)Put("Shelf",i*3,back);
+                Put("Shelf",left,4);Put("Shelf",right,4);Put("Table",0,5);Put("Chair",0,3.7f);break;
+            case "Clinic":
+                Put("First Aid",0,back);Put("Elixirs",right,back);Put("Counter",0,depth-3);
+                Put("Bed",left,depth-3);Put("Bed",left,depth-6);Put("Plant",right,3);break;
+            case "Smithy":
+                Put("Forge",0,depth-3);Put("Anvil",-2,4);Put("Anvil",2,4);
+                Put("Chest",left,back);Put("Counter",right,depth-3);break;
+            case "Guild":
+                Put("Banner",0,back);Put("Rug",0,5);Put("Counter",0,depth-3);
+                Put("Shelf",left,back);Put("Chest",right,back);
+                Put("Lamp",left,3);Put("Lamp",right,3);break;
         }
         Undo.RegisterCreatedObjectUndo(root,"Create home");
         return home;

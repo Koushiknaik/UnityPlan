@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using System.Collections.Generic;
 
 namespace Era.TidevaleEdit {
 [DefaultExecutionOrder(200)]
@@ -12,9 +14,57 @@ public sealed class TidevaleEditWind : MonoBehaviour {
     SpriteRenderer[] gusts;
     Vector3[] rest;
     int[] cycles;
+    SpriteRenderer[] foliage;
+    Quaternion[] rotation;
+    Vector3[] scale;
+    Vector3[] motion;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    static void Register(){
+        SceneManager.sceneLoaded-=Attach;
+        SceneManager.sceneLoaded+=Attach;
+    }
+    static void Attach(Scene scene,LoadSceneMode mode){
+        TidevaleEditWind driver=null;
+        var plants=new HashSet<Transform>();
+        foreach(var root in scene.GetRootGameObjects()){
+            if(!driver)driver=root.GetComponentInChildren<TidevaleEditWind>(true);
+            foreach(var sr in root.GetComponentsInChildren<SpriteRenderer>(true)){
+                if(sr.name!="Art"||!sr.transform.parent||!sr.sprite)continue;
+                switch(sr.sprite.name){
+                    case "pine":case "pink":case "oak":case "maple":case "bush":
+                        plants.Add(sr.transform);break;
+                }
+            }
+        }
+        if(plants.Count==0)return;
+        if(!driver){
+            var obj=new GameObject("Tidevale foliage wind");
+            SceneManager.MoveGameObjectToScene(obj,scene);
+            driver=obj.AddComponent<TidevaleEditWind>();
+            driver.swayDegrees=1.8f;
+        }
+        if(driver.crowns!=null)foreach(var tr in driver.crowns)if(tr)plants.Add(tr);
+        driver.crowns=new Transform[plants.Count];plants.CopyTo(driver.crowns);
+    }
     void Start(){
+        if(crowns==null)crowns=new Transform[0];
+        rotation=new Quaternion[crowns.Length];
+        scale=new Vector3[crowns.Length];
+        motion=new Vector3[crowns.Length];
+        foliage=new SpriteRenderer[crowns.Length];
+        for(int i=0;i<crowns.Length;i++){
+            var tr=crowns[i];if(!tr)continue;
+            foliage[i]=tr.GetComponent<SpriteRenderer>();
+            rotation[i]=tr.localRotation;scale[i]=tr.localScale;
+            var p=tr.position;
+            float f=Mathf.Repeat(Mathf.Sin(p.x*12.9898f+p.y*78.233f)*43758.55f,1f);
+            bool low=foliage[i]&&foliage[i].sprite&&foliage[i].sprite.name=="bush";
+            motion[i]=new Vector3(f*6.28f,(low?3.1f:1.8f)+f,(low?1.75f:1f)+f*.55f);
+        }
         rest = new Vector3[crowns.Length];
         for(int i=0;i<rest.Length;i++) if(crowns[i]) rest[i]=crowns[i].localPosition;
+        if(frames==null||frames.Length==0)return;
         gusts=new SpriteRenderer[Count];
         cycles=new int[Count];
         for(int i=0;i<Count;i++){
@@ -27,6 +77,22 @@ public sealed class TidevaleEditWind : MonoBehaviour {
         }
     }
     void LateUpdate(){
+        float time=Time.time;
+        for(int i=0;i<rest.Length;i++){
+            var tr=crowns[i];
+            if(!tr||!tr.parent||!foliage[i]||!foliage[i].isVisible)continue;
+            var p=tr.parent.position;
+            var m=motion[i];
+            float wave=Mathf.Sin(time*1.65f-p.x*.38f+p.y*.22f);
+            float flutter=Mathf.Sin(time*m.y+m.x)+.3f*Mathf.Sin(time*m.y*2.2f+m.x);
+            float angle=strength*swayDegrees*m.z*(wave+.48f*flutter);
+            var tilt=Quaternion.Euler(0,0,angle);
+            float stretch=1+.012f*strength*flutter;
+            tr.localRotation=tilt*rotation[i];
+            tr.localScale=Vector3.Scale(scale[i],new Vector3(1,stretch,1));
+            tr.localPosition=tilt*new Vector3(rest[i].x,rest[i].y*stretch,rest[i].z);
+        }
+        if(gusts==null)return;
         if(!view) view=Camera.main;
         if(!view || !view.orthographic || frames==null || frames.Length==0) return;
         float t=Time.time, h=view.orthographicSize, w=h*view.aspect;
@@ -50,22 +116,14 @@ public sealed class TidevaleEditWind : MonoBehaviour {
             r.sprite=frames[Mathf.FloorToInt(f*24)%frames.Length];
             r.color=new Color(1,1,1,strength*Mathf.Sin(Mathf.PI*f));
         }
-        for(int i=0;i<rest.Length;i++){
-            var tr=crowns[i]; if(!tr)continue;
-            var p=tr.parent.position;
-            if(Mathf.Abs(p.x-center.x)>w+6 || Mathf.Abs(p.y-center.y)>h+8)continue;
-            float phase=t*2.6f-p.x*.55f+p.y*.32f;
-            var rot=Quaternion.Euler(0,0,strength*swayDegrees*(Mathf.Sin(phase)+.25f*Mathf.Sin(phase*2)));
-            tr.localRotation=rot;
-            tr.localPosition=rot*rest[i];
-        }
     }
     void OnDisable(){
         if(gusts!=null)foreach(var sr in gusts)if(sr)sr.enabled=false;
         if(rest==null)return;
         for(int i=0;i<rest.Length;i++)if(crowns[i]){
             crowns[i].localPosition=rest[i];
-            crowns[i].localRotation=Quaternion.identity;
+            crowns[i].localRotation=rotation[i];
+            crowns[i].localScale=scale[i];
         }
     }
 }

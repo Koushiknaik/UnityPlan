@@ -16,7 +16,7 @@ Use Plant trees. A radius of zero places individual trees. Increase the radius f
 
 ## Houses
 
-1. In Homes choose Cottage, Inn, Shop or Empty. Set the floor finish, dimensions and exterior before placement. Choose Existing doorway for a building that has no entrance trigger. Keep the original village tutorial entrance and its quest objects in place.
+1. In Homes choose Cottage, Inn, Shop, Empty, Research, Library, Clinic, Smithy or Guild. Set the floor finish, dimensions and exterior before placement. Choose Existing doorway for a building that has no entrance trigger. Keep the original village tutorial entrance and its quest objects in place.
 2. Click Place house and room and click the base of the building in Scene view. The editor moves to its room. Give it a name. Inside and Outside return to the two sides of the main door.
 3. Select furniture and click to add it. Move drags whole items. Erase removes a single object. The floor button changes the whole finish. Keep the entry mats and spawn positions clear. The tool does not prevent furniture overlaps.
 4. Add another entrance and click at a second doorway outside. Each home supports three paired entrances total. Use the corresponding mat to return. To move the building, move its Outside group with Unity's Move tool. Keep its triggers and return marker together.
@@ -28,3 +28,14 @@ Use Plant trees. A radius of zero places individual trees. Increase the radius f
 Region scenes are indexed under Assets/WorldRegions. Each starts with a local 128 × 128 area, except Empty which starts blank. Keep outdoor terrain near the origin and within the intended bounds of -64 through 63 on each axis. Rooms are stored off-map to the east starting around x = 224. The brush allows painting beyond region edges, so keep the room area clear.
 
 At one metre per tile, 79 regions in a line cover 10,112 metres. Only create regions as needed. The picker is for editing separate scenes. It does not stitch edges, transfer players or stream regions at runtime. Plan matching road and river exits across neighbours. Keep gameplay systems and scene-loading work separate from the terrain authoring scenes until travel is integrated.
+
+
+## Random terrain without losing your work
+
+* For a fresh scene, choose World Studio → Regions → New region → Random map. Set a seed, landscape, water level and optional paths or groves. Click an unused coordinate. Green buttons only open existing scenes. Use the same seed and options for neighbouring regions. Generated terrain uses the region coordinates for its noise and roads. Scene borders still need inspection.
+* For an existing scene, open Tools → TidevaleEdit → Random Map. Check the Terrain field. Draw a rectangle in Scene view, or use North to move the rectangle up by its height. Fill empty land skips occupied cells. A full grass region has no empty cells.
+* Choose Protect this rectangle to keep a favourite area, even its empty cells. Protect a few extra tiles around a landmark if you want to preserve the blended edges. Draw the larger generation area again after protecting the smaller rectangle.
+* Shuffle picks a new seed. Also reroll untouched generated cells only replaces tiles the generator owns and that still match its records. Terrain Brush changes, including erasures and smoothing, are remembered. Unlock removes just the rectangle. Existing hand edits remain protected. Ctrl/Cmd+Z undoes the generation. Save the scene to keep the history.
+* Generation skips the bases of Tidevale props, doors and cliff bounds. Optional groves plant on newly filled ground. Existing trees, buildings and cliffs are never removed. Plant and erase trees separately in the Trees tab.
+* Wind starts in Play Mode for existing Tidevale and World Studio foliage. Motion is independent of flying leaf sprites. Each tree and bush varies in timing and strength. Only the Art child moves.
+* The new facility layouts use existing building sprites with different sizes, signs and tints. The chamber, medical supplies and merchant stock are visual props. Assign gameplay interactions separately. Existing homes keep their original layouts.

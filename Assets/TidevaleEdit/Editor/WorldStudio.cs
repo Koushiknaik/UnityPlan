@@ -13,6 +13,8 @@ public sealed class WorldStudio : EditorWindow {
     static readonly string[] fronts={"farm","inn","lab","Existing doorway"};
     readonly List<Transform> forest=new List<Transform>();
     readonly List<WorldHome> homes=new List<WorldHome>();
+    int worldSeed=4257,biome,waterLevel=38;
+    bool paths=true,plantGroves;
     int tab,tree,front,layout,floor,width=14,depth=10,item,rx,ry,fill=1;
     float spacing=2.4f,size=2.5f,radius;
     bool mix=true,snap=true;
@@ -101,6 +103,7 @@ public sealed class WorldStudio : EditorWindow {
     }
     void TreePanel(){
         GUILayout.Label("Forest brush",EditorStyles.boldLabel);
+        EditorGUILayout.HelpBox("Trees and bushes sway independently in Play Mode. The trunk colliders stay still.",MessageType.None);
         int next=GUILayout.SelectionGrid(tree,trees,3);
         if(next!=tree){tree=next;mix=false;}
         mix=EditorGUILayout.ToggleLeft("Mix all four tree types",mix);
@@ -123,7 +126,12 @@ public sealed class WorldStudio : EditorWindow {
     }
     void HomePanel(){
         GUILayout.Label("New home",EditorStyles.boldLabel);
-        layout=GUILayout.SelectionGrid(layout,RoomKit.Styles,4);
+        int choice=GUILayout.SelectionGrid(layout,RoomKit.Styles,3);
+        if(choice!=layout){
+            layout=choice;
+            front=new[]{0,1,0,0,2,1,2,0,1}[layout];
+            floor=layout==4||layout==6||layout==7?2:layout==1||layout==5?1:0;
+        }
         front=EditorGUILayout.Popup("Exterior",front,fronts);
         floor=EditorGUILayout.Popup("Floor finish",floor,RoomKit.Floors);
         width=EditorGUILayout.IntSlider("Width",width,12,26);
@@ -158,7 +166,7 @@ public sealed class WorldStudio : EditorWindow {
         }
         GUILayout.Label("Furniture",EditorStyles.boldLabel);
         int pick=-1;
-        for(int row=0;row<3;row++){
+        for(int row=0;row<RoomKit.Items.Length/3;row++){
             using(new EditorGUILayout.HorizontalScope()){
                 for(int i=row*3;i<row*3+3;i++){
                     string key=RoomKit.Items[i];
@@ -180,7 +188,12 @@ public sealed class WorldStudio : EditorWindow {
         GUILayout.Label("128 × 128 region scenes",EditorStyles.boldLabel);
         EditorGUILayout.HelpBox("Each button opens or creates a separate scene in Assets/WorldRegions. Coordinates are an authoring index. Gameplay travel between scenes is separate.",MessageType.Info);
         rx=Mathf.Clamp(EditorGUILayout.IntField("Centre X",rx),-9999,9999);ry=Mathf.Clamp(EditorGUILayout.IntField("Centre Y",ry),-9999,9999);
-        fill=EditorGUILayout.Popup("New region",fill,new[]{"Empty","Grass","Water","Deep sea","Forest","Stone","Sand","Autumn"});
+        fill=EditorGUILayout.Popup("New region",fill,new[]{"Empty","Grass","Water","Deep sea","Forest","Stone","Sand","Autumn","Random map"});
+        if(fill==8){
+            LandGenerator.Settings(ref worldSeed,ref biome,ref waterLevel,ref paths);
+            plantGroves=EditorGUILayout.ToggleLeft("Plant groves on new land",plantGroves);
+        }
+        if(GUILayout.Button("Random map in current scene")){Stop();LandGenerator.Open();}
         for(int y=ry+2;y>=ry-2;y--){
             using(new EditorGUILayout.HorizontalScope()){
                 for(int x=rx-2;x<=rx+2;x++){
@@ -198,7 +211,8 @@ public sealed class WorldStudio : EditorWindow {
                         }
                     }else{
                         if(!AssetDatabase.IsValidFolder("Assets/WorldRegions"))AssetDatabase.CreateFolder("Assets","WorldRegions");
-                        TidevaleBrush.NewRegion(path,fill);
+                        if(fill==8)LandGenerator.GenerateNew(path,worldSeed,biome,waterLevel,paths,plantGroves);
+                        else TidevaleBrush.NewRegion(path,fill);
                     }
                     GUIUtility.ExitGUI();
                 }

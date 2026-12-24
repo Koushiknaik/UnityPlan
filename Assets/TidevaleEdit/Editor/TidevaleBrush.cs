@@ -307,6 +307,7 @@ public sealed class TidevaleBrush : EditorWindow {
         EditorGUILayout.LabelField("TIDEVALE   /   TERRAIN",EditorStyles.boldLabel);
         if(creating){CreatePanel();return;}
         if(GUILayout.Button("World Studio   /   Trees, homes and regions"))WorldStudio.Open();
+        if(GUILayout.Button("Random Map")){StopBrush();LandGenerator.Open();return;}
         if(GUILayout.Button("New Terrain")){End();painting=false;creating=true;destination=0;initialFill=0;scroll=Vector2.zero;return;}
         var next=(Tilemap)EditorGUILayout.ObjectField("Paint on",target,typeof(Tilemap),true);
         if(next!=target){End();target=next;painting=false;}
@@ -359,7 +360,9 @@ public sealed class TidevaleBrush : EditorWindow {
     }
     void End(){
         if(!dragging)return;
-        dragging=false;Undo.CollapseUndoOperations(group);
+        dragging=false;
+        if(stroke==target&&target&&originals.Count>0)LandGenerator.Remember(target,originals.Keys);
+        Undo.CollapseUndoOperations(group);
         if(stroke&&originals.Count>0){
             EditorSceneManager.MarkSceneDirty(stroke.gameObject.scene);
             var surface=stroke.GetComponent<TidevaleSurface>();
