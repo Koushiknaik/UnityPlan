@@ -26,26 +26,48 @@ public sealed class TidevaleSurface : MonoBehaviour {
         terrain=GetComponent<Tilemap>();
         original=GetComponent<TilemapRenderer>();
 #if UNITY_EDITOR
+        EditorApplication.playModeStateChanged+=OnPlayChange;
         if(!Application.IsPlaying(gameObject)){
-            EditorApplication.update+=Tick;
-            EditorSceneManager.sceneSaving+=OnSave;
-            Tilemap.tilemapTileChanged+=Changed;
-            Undo.undoRedoPerformed+=RequestPreview;
-            PrefabStage.prefabSaving+=BeforePrefabSave;
-            EditorApplication.playModeStateChanged+=OnPlayChange;
-            Queue();
+            WatchEdits();
             return;
         }
-#endif
+        RestorePlaySurface();
+#else
         Display();
+#endif
     }
-    void OnDisable(){
 #if UNITY_EDITOR
+    void WatchEdits(){
+        StopWatching();
+        EditorApplication.update+=Tick;
+        EditorSceneManager.sceneSaving+=OnSave;
+        Tilemap.tilemapTileChanged+=Changed;
+        Undo.undoRedoPerformed+=RequestPreview;
+        PrefabStage.prefabSaving+=BeforePrefabSave;
+        Queue();
+    }
+    void StopWatching(){
         EditorApplication.update-=Tick;
         EditorSceneManager.sceneSaving-=OnSave;
         Tilemap.tilemapTileChanged-=Changed;
         Undo.undoRedoPerformed-=RequestPreview;
         PrefabStage.prefabSaving-=BeforePrefabSave;
+    }
+    void RestorePlaySurface(){
+        StopWatching();
+        // A scene reload may discard hidden preview meshes. Reuse the serialized
+        // textures, or build a missing cache only on the running editor instance.
+        if(draft||(patches.Count==0&&terrain.GetUsedTilesCount()>0)){
+            BakeInternal(false,true,true);
+            return;
+        }
+        queued=false;draft=false;
+        Display();
+    }
+#endif
+    void OnDisable(){
+#if UNITY_EDITOR
+        StopWatching();
         EditorApplication.playModeStateChanged-=OnPlayChange;
         draft=false;
 #endif
@@ -87,10 +109,11 @@ public sealed class TidevaleSurface : MonoBehaviour {
                 original.forceRenderingOff=false;
                 foreach(var item in patches)Release(item);
                 Debug.LogWarning("Smooth terrain unavailable at "+p.x+", "+p.y+
-                    ". Showing terrain tiles. Use Refresh smooth terrain.",this);
+                    ". Showing terrain tiles. Use Rebuild smooth terrain on TidevaleSurface.",this);
                 return;
             }
         }
+        foreach(var patch in patches)if(patch.view)patch.view.enabled=true;
         original.forceRenderingOff=true;
     }
     bool Show(Patch p,Material material){
@@ -183,7 +206,14 @@ public sealed class TidevaleSurface : MonoBehaviour {
         if(this&&root&&queued&&transform.IsChildOf(root.transform))Bake(false);
     }
     void OnPlayChange(PlayModeStateChange state){
-        if(this&&queued&&state==PlayModeStateChange.ExitingEditMode)Bake(false);
+        if(!this||!isActiveAndEnabled)return;
+        if(state==PlayModeStateChange.ExitingEditMode&&queued)Bake(false);
+        if(state==PlayModeStateChange.EnteredPlayMode&&Application.IsPlaying(gameObject))
+            RestorePlaySurface();
+        if(state==PlayModeStateChange.EnteredEditMode){
+            draft=false;
+            WatchEdits();
+        }
     }
     void Tick(){
         if(!queued||!this||!isActiveAndEnabled||EditorApplication.isCompiling||EditorApplication.isUpdating||
@@ -205,9 +235,9 @@ public sealed class TidevaleSurface : MonoBehaviour {
     [ContextMenu("Rebuild smooth terrain")]
     public void Rebuild(){Bake(true);}
     public void Bake(bool force){BakeInternal(force,true);}
-    void BakeInternal(bool force,bool preview){
+    void BakeInternal(bool force,bool preview,bool playPreview=false){
         bool road=edgeSamples!=null&&edgeSamples.Length==768;
-        if(!isActiveAndEnabled||!terrain||Application.IsPlaying(gameObject))return;
+        if(!isActiveAndEnabled||!terrain||(!playPreview&&Application.IsPlaying(gameObject)))return;
         queued=false;draft=false;
         // New maps and maps erased down to the last cell have no surface.
         if(terrain.GetUsedTilesCount()==0){
@@ -215,8 +245,8 @@ public sealed class TidevaleSurface : MonoBehaviour {
             if(patches.Count>0){
                 foreach(var obsolete in patches)Release(obsolete);
                 patches.Clear();
-                EditorUtility.SetDirty(this);
-                EditorSceneManager.MarkSceneDirty(gameObject.scene);
+                if(!playPreview)EditorUtility.SetDirty(this);
+                if(!playPreview)EditorSceneManager.MarkSceneDirty(gameObject.scene);
                 SceneView.RepaintAll();
             }
             return;
@@ -291,11 +321,8 @@ public sealed class TidevaleSurface : MonoBehaviour {
         }finally{Dispose(encoder);}
         foreach(var p in old.Values){Release(p);changed=true;}
         patches=fresh;
-        if(preview){
-            Display();
-            foreach(var patch in patches)if(patch.view)patch.view.enabled=true;
-        }
-        if(changed){
+        if(preview)Display();
+        if(changed&&!playPreview){
             EditorUtility.SetDirty(this);
             if(!EditorApplication.isPlayingOrWillChangePlaymode)EditorSceneManager.MarkSceneDirty(gameObject.scene);
         }

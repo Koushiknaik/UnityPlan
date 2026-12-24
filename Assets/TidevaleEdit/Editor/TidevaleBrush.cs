@@ -277,7 +277,6 @@ public sealed class TidevaleBrush : EditorWindow {
         var w=GetWindow<TidevaleBrush>("Terrain Brush");
         w.End();
         w.target=map;w.creating=false;w.custom=false;
-        w.smoothEdges=false;
         w.painting=false;
         w.minSize=new Vector2(310,450);
         w.Reload();
@@ -305,6 +304,13 @@ public sealed class TidevaleBrush : EditorWindow {
     }
     void DrawPanel(){
         EditorGUILayout.LabelField("TIDEVALE   /   TERRAIN",EditorStyles.boldLabel);
+        if(EditorApplication.isPlayingOrWillChangePlaymode){
+            EditorGUILayout.HelpBox("Terrain editing is paused during Play Mode. Your brush selection is kept.",MessageType.Info);
+            using(new EditorGUI.DisabledScope(true)){
+                GUILayout.Toolbar(custom?2:smoothEdges?1:0,new[]{"Paint","Smooth Edges","Custom tile"});
+            }
+            return;
+        }
         if(creating){CreatePanel();return;}
         if(GUILayout.Button("World Studio   /   Trees, homes and regions"))WorldStudio.Open();
         if(GUILayout.Button("Random Map")){StopBrush();LandGenerator.Open();return;}
