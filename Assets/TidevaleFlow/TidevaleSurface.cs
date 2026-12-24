@@ -25,7 +25,40 @@ public sealed class TidevaleSurface : MonoBehaviour {
     MaterialPropertyBlock properties;
     Tilemap terrain;
     TilemapRenderer original;
+    [System.NonSerialized] bool sourceDisabledBySurface;
+    [System.NonSerialized] bool checkedPlayFrame;
+    void RestoreSource(){
+        if(original){
+            original.forceRenderingOff=false;
+            if(sourceDisabledBySurface)original.enabled=true;
+        }
+        sourceDisabledBySurface=false;
+    }
+    void HideSource(){
+        if(!original)return;
+        original.forceRenderingOff=true;
+        // Keep the actual Tilemap and its collider active. Only disable
+        // the source renderer after the smooth meshes are available.
+        if(Application.IsPlaying(gameObject)&&original.enabled){
+            sourceDisabledBySurface=true;
+            original.enabled=false;
+        }
+    }
+    void LateUpdate(){
+        if(!Application.IsPlaying(gameObject)||!original)return;
+        if(!checkedPlayFrame){
+            checkedPlayFrame=true;
+#if UNITY_EDITOR
+            RestorePlaySurface();
+            Report(false);
+#else
+            Display();
+#endif
+        }
+        if(displayed.Count>0&&(original.enabled||!original.forceRenderingOff))HideSource();
+    }
     void OnEnable(){
+        checkedPlayFrame=false;
         detail=Resources.Load<Texture2D>("TidevaleGround");
         terrain=GetComponent<Tilemap>();
         original=GetComponent<TilemapRenderer>();
@@ -62,7 +95,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         StopWatching();
         // A scene reload may discard hidden preview meshes. Reuse the serialized
         // textures, or build a missing cache only on the running editor instance.
-        if(draft||(patches.Count==0&&terrain.GetUsedTilesCount()>0)){
+        if(queued||draft||(patches.Count==0&&terrain.GetUsedTilesCount()>0)){
             BakeInternal(false,true,true);
             return;
         }
@@ -77,7 +110,6 @@ public sealed class TidevaleSurface : MonoBehaviour {
         EditorApplication.playModeStateChanged-=OnPlayChange;
         draft=false;
 #endif
-        if(original)original.forceRenderingOff=false;
         ClearViews();
         Dispose(quad);quad=null;
     }
@@ -110,18 +142,17 @@ public sealed class TidevaleSurface : MonoBehaviour {
         foreach(var item in displayed)Release(item);
         displayed.Clear();
         foreach(var item in patches)Release(item);
-        if(original)original.forceRenderingOff=false;
+        RestoreSource();
     }
     void Display(){
         var current=new HashSet<Patch>(patches);
         foreach(var item in displayed)if(!current.Contains(item))Release(item);
         displayed.Clear();
         // Never hide the source tilemap if a preview fails to load.
-        if(patches.Count==0){original.forceRenderingOff=false;return;}
+        if(patches.Count==0){RestoreSource();return;}
         var material=original.sharedMaterial;
         foreach(var p in patches){
             if(!material||!Show(p,material)){
-                original.forceRenderingOff=false;
                 ClearViews();
                 Debug.LogWarning("Smooth terrain unavailable at "+p.x+", "+p.y+
                     ". Showing terrain tiles. Use Rebuild smooth terrain on TidevaleSurface.",this);
@@ -132,10 +163,11 @@ public sealed class TidevaleSurface : MonoBehaviour {
             displayed.Add(patch);
             patch.view.enabled=true;
         }
-        original.forceRenderingOff=true;
+        HideSource();
     }
     bool Show(Patch p,Material material){
-        if(p.view&&p.texture&&p.view.sharedMaterial==material)return true;
+        if(p.view&&p.texture&&p.view.sharedMaterial==material&&p.view.HasPropertyBlock()&&
+           p.view.gameObject.activeSelf&&p.view.TryGetComponent<MeshFilter>(out var filter)&&filter.sharedMesh)return true;
         Release(p);
         if(p.png==null||p.png.Length==0)return false;
         var texture=new Texture2D(2,2,TextureFormat.RGBA32,false);
@@ -229,7 +261,13 @@ public sealed class TidevaleSurface : MonoBehaviour {
         if(state==PlayModeStateChange.ExitingEditMode&&queued)Bake(false);
         if(state==PlayModeStateChange.EnteredPlayMode&&Application.IsPlaying(gameObject))
             RestorePlaySurface();
+        if(state==PlayModeStateChange.ExitingPlayMode){
+            RestoreSource();
+            checkedPlayFrame=false;
+        }
         if(state==PlayModeStateChange.EnteredEditMode){
+            RestoreSource();
+            checkedPlayFrame=false;
             draft=false;
             WatchEdits();
         }
@@ -311,13 +349,14 @@ public sealed class TidevaleSurface : MonoBehaviour {
         return "Smooth terrain • "+displayed.Count+" patches";
     }
     [ContextMenu("Diagnose smooth terrain")]
-    public void Diagnose(){
+    public void Diagnose(){Report(true);}
+    void Report(bool scanOverlaps){
         var map=GetComponent<Tilemap>();
         var renderer=GetComponent<TilemapRenderer>();
         int visible=0;
         foreach(var patch in displayed)if(patch.view&&patch.view.enabled&&patch.view.gameObject.activeInHierarchy)visible++;
         var overlaps=new List<string>();
-        if(gameObject.scene.isLoaded)
+        if(scanOverlaps&&gameObject.scene.isLoaded)
             foreach(var root in gameObject.scene.GetRootGameObjects())
                 foreach(var other in root.GetComponentsInChildren<TilemapRenderer>())
                     if(other!=renderer&&other.enabled&&!other.forceRenderingOff&&
@@ -326,8 +365,8 @@ public sealed class TidevaleSurface : MonoBehaviour {
         Debug.Log("[Tidevale] "+gameObject.scene.name+" / "+name+" | "+SurfaceStatus()+
             " | Active meshes "+visible+"/"+patches.Count+" | Bounds "+map.cellBounds+
             " | Material "+renderer.sharedMaterial+" | Layer "+renderer.sortingLayerName+
-            " | Order "+renderer.sortingOrder+" | Source hidden "+renderer.forceRenderingOff+
-            " | Overlapping tilemaps "+string.Join(", ",overlaps),this);
+            " | Order "+renderer.sortingOrder+" | Tilemap enabled "+renderer.enabled+" | Source hidden "+renderer.forceRenderingOff+
+            (scanOverlaps?" | Overlapping tilemaps "+string.Join(", ",overlaps):""),this);
     }
     static int Floor12(int v)=>Mathf.FloorToInt(v/12f)*12;
     static bool Same(byte[] a,byte[] b){
