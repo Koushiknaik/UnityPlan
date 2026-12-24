@@ -20,6 +20,151 @@ public sealed class TidevaleBrush : EditorWindow {
     readonly Dictionary<Vector3Int,TileBase> originals=new Dictionary<Vector3Int,TileBase>();
     readonly HashSet<Vector3Int> touched=new HashSet<Vector3Int>();
 
+    [MenuItem("Tools/TidevaleEdit/New Terrain")]
+    internal static void NewTerrain(){
+        var window=GetWindow<TidevaleBrush>("Terrain Brush");
+        window.End();window.painting=false;window.creating=true;window.destination=0;window.initialFill=0;
+        window.minSize=new Vector2(310,450);
+        window.scroll=Vector2.zero;
+        window.Show();
+    }
+    bool creating;
+    int initialFill, width=64, height=48, destination;
+    static readonly string[] Fills={"Empty","Grass","Water","Deep sea","Forest","Stone","Sand","Autumn"};
+    static readonly int[] Kinds={-1,2,1,0,3,5,6,4};
+
+    void CreatePanel(){
+        destination=GUILayout.Toolbar(destination,new[]{"New scene","Current scene"});
+        if(destination==0){
+            EditorGUILayout.HelpBox("Creates a separate map with a 2D camera. Choose a new scene filename. Your current map stays intact.",MessageType.Info);
+        }else{
+            EditorGUILayout.HelpBox("Adds an empty, independent grid at the Scene view centre. Frame an unused area first. Existing layers and buildings stay intact.",MessageType.Info);
+        }
+        if(destination==0){
+            initialFill=EditorGUILayout.Popup("Start with",initialFill,Fills);
+            if(initialFill!=0){
+                width=EditorGUILayout.IntSlider("Width",width,4,256);
+                height=EditorGUILayout.IntSlider("Height",height,4,256);
+            }
+        }
+        EditorGUILayout.HelpBox("Paint past any edge to expand. For an island, start with water and paint grass and sand over it.",MessageType.None);
+        using(new EditorGUI.DisabledScope(EditorApplication.isPlayingOrWillChangePlaymode)){
+            if(GUILayout.Button("Create and paint")){
+                try{CreateMap();}
+                catch(System.Exception ex){Debug.LogException(ex);EditorUtility.DisplayDialog("New terrain",ex.Message,"OK");}
+                finally{EditorUtility.ClearProgressBar();}
+                GUIUtility.ExitGUI();
+            }
+        }
+        if(GUILayout.Button("Cancel"))creating=false;
+    }
+
+    void CreateMap(){
+        bool fresh=destination==0;
+        string file=null;
+        if(fresh){
+            if(!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())return;
+            file=EditorUtility.SaveFilePanelInProject("Save new terrain","MyTerrain","unity","Use a new scene name.");
+            if(string.IsNullOrEmpty(file))return;
+            if(System.IO.File.Exists(file))file=AssetDatabase.GenerateUniqueAssetPath(file);
+            if(string.IsNullOrEmpty(file))throw new System.Exception("Choose a new scene filename.");
+        }
+        Reload();
+        if(System.Array.Exists(tiles,t=>!t))tiles=TidevaleTiles.Prepare();
+        if(System.Array.Exists(tiles,t=>!t))throw new System.Exception("Missing Tidevale tile assets.");
+        var view=SceneView.lastActiveSceneView;
+        var at=fresh||!view?Vector3.zero:view.pivot;
+        at=new Vector3(Mathf.Round(at.x),Mathf.Round(at.y),0);
+        if(fresh)EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
+        var root=new GameObject(fresh?"TidevaleEdit":"Custom Terrain");
+        root.transform.position=at;
+        var grid=new GameObject("Grid");
+        grid.transform.SetParent(root.transform,false);
+        grid.AddComponent<Grid>().cellSize=new Vector3(1,1,0);
+        var map=TidevaleEditBuilder.NewMap(grid.transform);
+        int objects=LayerMask.NameToLayer("Objects");
+        if(objects>=0&&LayerMask.NameToLayer("Obstacle")<0)map.gameObject.layer=objects;
+        if(!fresh)map.GetComponent<TilemapRenderer>().sortingOrder=1;
+        var water=AssetDatabase.LoadAssetAtPath<Material>("Assets/TidevaleContours/Water.mat");
+        if(water)map.GetComponent<TilemapRenderer>().sharedMaterial=water;
+        if(fresh&&initialFill>0){
+            var cells=new TileBase[width*height];
+            for(int i=0;i<cells.Length;i++)cells[i]=tiles[Kinds[initialFill]];
+            map.SetTilesBlock(new BoundsInt(-width/2,-height/2,0,width,height,1),cells);
+            map.RefreshAllTiles();
+        }
+        if(fresh){
+            var cam=new GameObject("Main Camera");
+            cam.tag="MainCamera";
+            cam.transform.position=Vector3.back*10;
+            var camera=cam.AddComponent<Camera>();
+            camera.orthographic=true;camera.orthographicSize=8;
+            camera.clearFlags=CameraClearFlags.SolidColor;
+            camera.backgroundColor=new Color32(35,117,162,255);
+        }else Undo.RegisterCreatedObjectUndo(root,"Create terrain grid");
+        target=map;creating=false;custom=false;painting=false;choice=2;radius=2;
+        autoBlend=true;smoothEdges=false;scroll=Vector2.zero;
+        Selection.activeGameObject=map.gameObject;
+        if(!view)view=GetWindow<SceneView>();
+        view.in2DMode=true;view.rotation=Quaternion.identity;view.orthographic=true;
+        view.pivot=at;view.size=16;view.Repaint();
+        if(!EnableBlend())throw new System.Exception("Select an active XY terrain grid to enable blending.");
+        EditorSceneManager.MarkSceneDirty(map.gameObject.scene);
+        if(fresh&&!EditorSceneManager.SaveScene(map.gameObject.scene,file))
+            throw new System.Exception("Terrain created. Please save the scene manually.");
+        painting=true;Repaint();
+    }
+
+    [SerializeField] bool custom;
+    [SerializeField] TileBase customTile;
+    Sprite source;
+    Tilemap stroke;
+    Tilemap Overlay(){
+        var sibling=target.transform.parent.Find("Custom tiles");
+        if(sibling){
+            var layer=sibling.GetComponent<Tilemap>();
+            if(!layer||layer==target||layer.GetComponent<TidevaleSurface>())return null;
+            return layer;
+        }
+        var go=new GameObject("Custom tiles");
+        var tr=go.transform;
+        tr.SetParent(target.transform.parent,false);
+        tr.localPosition=target.transform.localPosition;
+        tr.localRotation=target.transform.localRotation;
+        tr.localScale=target.transform.localScale;
+        var map=go.AddComponent<Tilemap>();
+        var renderer=go.AddComponent<TilemapRenderer>();
+        var original=target.GetComponent<TilemapRenderer>();
+        renderer.sortingLayerID=original.sortingLayerID;
+        renderer.sortingOrder=original.sortingOrder+1;
+        go.layer=target.gameObject.layer;
+        Undo.RegisterCreatedObjectUndo(go,"Create custom tile layer");
+        return map;
+    }
+    void CustomPanel(){
+        EditorGUILayout.HelpBox("Paint your own artwork on a separate visual layer. It has no automatic blending or collision. Shift erases this layer only.",MessageType.Info);
+        EditorGUI.BeginChangeCheck();
+        customTile=(TileBase)EditorGUILayout.ObjectField("Tile asset",customTile,typeof(TileBase),false);
+        if(EditorGUI.EndChangeCheck())painting=customTile!=null;
+        EditorGUILayout.LabelField("Or make a tile from a sprite",EditorStyles.boldLabel);
+        source=(Sprite)EditorGUILayout.ObjectField("Sprite",source,typeof(Sprite),false);
+        using(new EditorGUI.DisabledScope(!source)){
+            if(GUILayout.Button("Save as tile and paint")){
+                var file=EditorUtility.SaveFilePanelInProject("New tile","CustomTile","asset","Choose a new tile name.");
+                if(!string.IsNullOrEmpty(file)){
+                    var t=ScriptableObject.CreateInstance<Tile>();
+                    t.sprite=source;
+                    t.colliderType=Tile.ColliderType.None;
+                    var size=source.bounds.size;
+                    t.transform=Matrix4x4.Scale(new Vector3(1f/Mathf.Max(.001f,size.x),1f/Mathf.Max(.001f,size.y),1));
+                    AssetDatabase.CreateAsset(t,AssetDatabase.GenerateUniqueAssetPath(file));
+                    AssetDatabase.SaveAssets();
+                    customTile=t;painting=true;
+                }
+            }
+        }
+    }
+
     [MenuItem("Tools/TidevaleEdit/Smooth Map Editor")]
     static void OpenSmooth(){
         Open();
@@ -40,7 +185,7 @@ public sealed class TidevaleBrush : EditorWindow {
     bool EnableBlend(){
         if(!ValidMap())return false;
         var used=new TileBase[target.GetUsedTilesCount()];
-        int count=target.GetUsedTilesNonAlloc(used);
+        int count=used.Length==0 ? 0 : target.GetUsedTilesNonAlloc(used);
         for(int i=0;i<count;i++){
             if(used[i]&&!(used[i] is TidevaleTerrain)){
                 EditorUtility.DisplayDialog("Smooth Map Editor","Select the Tidevale Grid > Terrain tilemap. Other tile types need a separate layer.","OK");
@@ -108,6 +253,7 @@ public sealed class TidevaleBrush : EditorWindow {
         if(!selected||(!selected.GetComponent<TidevaleSurface>()&&selected.name!="Terrain")){
             var terrain=GameObject.Find("TidevaleEdit/Grid/Terrain");
             if(!terrain)terrain=GameObject.Find("TidevaleCoast/Grid/Terrain");
+            if(!terrain)terrain=GameObject.Find("Custom Terrain/Grid/Terrain");
             selected=terrain?terrain.GetComponent<Tilemap>():null;
         }
         OpenFor(selected);
@@ -115,7 +261,7 @@ public sealed class TidevaleBrush : EditorWindow {
     internal static void OpenFor(Tilemap map){
         var w=GetWindow<TidevaleBrush>("Terrain Brush");
         w.End();
-        w.target=map;
+        w.target=map;w.creating=false;w.custom=false;
         w.smoothEdges=false;
         w.painting=false;
         w.minSize=new Vector2(310,450);
@@ -143,6 +289,8 @@ public sealed class TidevaleBrush : EditorWindow {
     }
     void DrawPanel(){
         EditorGUILayout.LabelField("TIDEVALE   /   TERRAIN",EditorStyles.boldLabel);
+        if(creating){CreatePanel();return;}
+        if(GUILayout.Button("New Terrain")){End();painting=false;creating=true;destination=0;initialFill=0;scroll=Vector2.zero;return;}
         var next=(Tilemap)EditorGUILayout.ObjectField("Paint on",target,typeof(Tilemap),true);
         if(next!=target){End();target=next;painting=false;}
         if(!ValidMap()){
@@ -158,9 +306,11 @@ public sealed class TidevaleBrush : EditorWindow {
             if(GUILayout.Button("Enable live blending"))EnableBlend();
             autoBlend=EditorGUILayout.ToggleLeft("Enable blending on first stroke",autoBlend);
         }
-        int tool=GUILayout.Toolbar(smoothEdges?1:0,new[]{"Paint","Smooth Edges"});
-        if((tool==1)!=smoothEdges){smoothEdges=tool==1;painting=true;}
-        if(smoothEdges){
+        int previous=custom?2:smoothEdges?1:0;
+        int tool=GUILayout.Toolbar(previous,new[]{"Paint","Smooth Edges","Custom tile"});
+        if(tool!=previous){End();smoothEdges=tool==1;custom=tool==2;painting=!custom||customTile!=null;}
+        if(custom)CustomPanel();
+        else if(smoothEdges){
             EditorGUILayout.HelpBox("Drag across an uneven edge to soften it. This changes terrain cells and water collision. Repeat a stroke for another pass. Bridges and crops are protected.",MessageType.Info);
         }else{
             if(System.Array.Exists(tiles,t=>!t)){
@@ -193,19 +343,19 @@ public sealed class TidevaleBrush : EditorWindow {
     void End(){
         if(!dragging)return;
         dragging=false;Undo.CollapseUndoOperations(group);
-        if(target&&originals.Count>0){
-            EditorSceneManager.MarkSceneDirty(target.gameObject.scene);
-            var surface=target.GetComponent<TidevaleSurface>();
+        if(stroke&&originals.Count>0){
+            EditorSceneManager.MarkSceneDirty(stroke.gameObject.scene);
+            var surface=stroke.GetComponent<TidevaleSurface>();
             if(surface&&surface.isActiveAndEnabled)surface.Bake(false);
         }
-        originals.Clear();touched.Clear();
+        stroke=null;originals.Clear();touched.Clear();
     }
     void Draw(SceneView view){
         var e=Event.current;
         if(e.type==EventType.KeyDown && e.keyCode==KeyCode.Escape && painting){
             End();painting=false;GUIUtility.hotControl=0;Repaint();e.Use();return;
         }
-        if(!painting||!ValidMap()||(!smoothEdges&&!tiles[choice]))return;
+        if(!painting||!ValidMap()||(custom ? !customTile : !smoothEdges&&!tiles[choice]))return;
         int id=GUIUtility.GetControlID(FocusType.Passive);
         if(e.rawType==EventType.MouseUp&&dragging){
             End();GUIUtility.hotControl=0;e.Use();return;
@@ -224,10 +374,12 @@ public sealed class TidevaleBrush : EditorWindow {
         if(e.button!=0)return;
         if(e.type==EventType.MouseDown&&HandleUtility.nearestControl==id){
             var live=target.GetComponent<TidevaleSurface>();
-            if(autoBlend&&(!live||!live.isActiveAndEnabled)&&!EnableBlend()){painting=false;e.Use();return;}
+            if(!custom&&autoBlend&&(!live||!live.isActiveAndEnabled)&&!EnableBlend()){painting=false;e.Use();return;}
+            stroke=custom?Overlay():target;
+            if(!stroke){Debug.LogError("Select the base Terrain tilemap. Custom tiles needs a separate layer.");return;}
             GUIUtility.hotControl=id;
             Undo.IncrementCurrentGroup();group=Undo.GetCurrentGroup();
-            Undo.RegisterCompleteObjectUndo(target,"Paint Tidevale terrain");
+            Undo.RegisterCompleteObjectUndo(stroke,"Paint Tidevale terrain");
             dragging=true;last=p;
         }else if(e.type!=EventType.MouseDrag||!dragging||GUIUtility.hotControl!=id)return;
         int count=Mathf.Max(1,Mathf.Max(Mathf.Abs(last.x-p.x),Mathf.Abs(last.y-p.y)));
@@ -237,11 +389,11 @@ public sealed class TidevaleBrush : EditorWindow {
                 if(x*x+y*y>(radius+.45f)*(radius+.45f))continue;
                 var cell=at+new Vector3Int(x,y,0);
                 if(smoothEdges&&!touched.Add(cell))continue;
-                var old=target.GetTile(cell);
-                TileBase t=smoothEdges?Rounded(cell,old):(e.shift?null:tiles[choice]);
+                var old=stroke.GetTile(cell);
+                TileBase t=smoothEdges?Rounded(cell,old):(e.shift?null:custom?customTile:tiles[choice]);
                 if(old==t)continue;
                 if(!originals.ContainsKey(cell))originals.Add(cell,old);
-                target.SetTile(cell,t);
+                stroke.SetTile(cell,t);
             }
         }
         last=p;view.Repaint();e.Use();
