@@ -16,7 +16,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         public byte[] source,png;
         [System.NonSerialized] public MeshRenderer view;
         [System.NonSerialized] public GameObject decks;
-        [System.NonSerialized] public Texture2D texture,mask;
+        [System.NonSerialized] public Texture2D texture,mask,climate;
     }
     [SerializeField,HideInInspector] List<Patch> patches=new List<Patch>();
     // Undo can replace the serialized Patch records without destroying the
@@ -129,6 +129,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         }
         Dispose(p.texture);p.texture=null;
         Dispose(p.mask);p.mask=null;
+        Dispose(p.climate);p.climate=null;
     }
     Mesh PatchMesh(){
         if(quad)return quad;
@@ -184,7 +185,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
             // After a quarter turn the lower edge faces east.
             int lower=kind==9?stride:1;
             var face=CedarBridge.Face(!CedarBridge.IsDeck(cells[i+lower]),
-                                      !CedarBridge.IsDeck(cells[i-lower]));
+                                      !CedarBridge.IsDeck(cells[i-lower]),kind==11);
             if(!face)continue;
             if(!p.decks){
                 p.decks=new GameObject("Cedar crossing"){hideFlags=HideFlags.HideAndDontSave};
@@ -195,7 +196,6 @@ public sealed class TidevaleSurface : MonoBehaviour {
             var tile=new GameObject("Deck"){hideFlags=HideFlags.HideAndDontSave,layer=gameObject.layer};
             tile.transform.SetParent(p.decks.transform,false);
             tile.transform.localPosition=new Vector3(x+.5f,y+.5f,0);
-            if(kind==11)tile.transform.localRotation=Quaternion.Euler(0,0,90);
             var sr=tile.AddComponent<SpriteRenderer>();
             sr.sprite=face;
             sr.sortingLayerID=renderer.sortingLayerID;
@@ -252,6 +252,23 @@ public sealed class TidevaleSurface : MonoBehaviour {
             properties.SetTexture("_GroundDetail",detail);
             properties.SetTexture("_BiomeMasks",p.mask);
             properties.SetFloat("_HasDetail",1);
+        }
+        if(material.HasProperty("_Climate") && p.source!=null && p.source.Length==400 &&
+           System.Array.Exists(p.source,id=>id>=22 && id<=33)){
+            p.climate=new Texture2D(20,20,TextureFormat.RGBA32,false,true);
+            p.climate.hideFlags=HideFlags.HideAndDontSave;
+            p.climate.filterMode=FilterMode.Bilinear;
+            p.climate.wrapMode=TextureWrapMode.Clamp;
+            var flags=new Color32[400];
+            for(int i=0;i<400;i++){
+                int id=p.source[i];
+                flags[(19-i/20)*20+i%20]=new Color32(
+                    (byte)(id>=26&&id<=27?255:0),(byte)(id==28?255:0),
+                    (byte)(id>=30?255:0),(byte)(id>=22&&id<=25?255:0));
+            }
+            p.climate.SetPixels32(flags);p.climate.Apply(false,true);
+            properties.SetTexture("_Climate",p.climate);
+            properties.SetFloat("_LivingTerrain",1);
         }
         AddBridges(p,renderer);
         renderer.SetPropertyBlock(properties);
@@ -326,6 +343,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
     // a private byte snapshot and the pure C# FlowPaint renderer.
     sealed class Preview {
         public List<Patch> result;
+        public BiomeSheet sheet;
         public readonly Queue<Patch> jobs=new Queue<Patch>();
         public Task<byte[]> pixels;
         public Texture2D encoder;
@@ -367,7 +385,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
                 int x=item.x,y=item.y,offset=worldOffset;
                 bool road=edgeSamples!=null&&edgeSamples.Length==768;
                 byte[] snapshot=item.source;
-                lastWorker=work.pixels=Task.Run(()=>Pixels(new FlowPaint(),snapshot,offset,x,y,road));
+                lastWorker=work.pixels=Task.Run(()=>Pixels(new FlowPaint(work.sheet),snapshot,offset,x,y,road));
                 return;
             }
             CancelPreview();
@@ -454,7 +472,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
             if(!t){grid[i]=12;continue;}
             if(!palette.TryGetValue(t,out int k)){
                 k=Kind(t);
-                if(k<0||k==12||k>21){
+                if(k<0||k==12||k>33){
                     original.forceRenderingOff=false;
                     ClearViews();
                     Debug.LogError("Use only TidevaleEdit terrain tiles here. Move other tiles to a separate tilemap.",this);return;
@@ -466,8 +484,9 @@ public sealed class TidevaleSurface : MonoBehaviour {
         var old=new Dictionary<Vector2Int,Patch>();
         foreach(var p in patches)old[new Vector2Int(p.x,p.y)]=p;
         var fresh=new List<Patch>();
-        var work=background?new Preview{result=fresh}:null;
-        var brush=background?null:new FlowPaint();
+        var sheet=System.Array.Exists(grid,k=>k>=22)?BiomeSheet.Read():null;
+        var work=background?new Preview{result=fresh,sheet=sheet}:null;
+        var brush=background?null:new FlowPaint(sheet);
         bool changed=false;
         const int side=FlowPaint.Side,pad=FlowPaint.Pad,stride=FlowPaint.Stride;
         var input=new byte[stride*stride];

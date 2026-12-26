@@ -155,6 +155,7 @@ internal static class TerraceBake {
                 if(d<dist[n]){dist[n]=d;ids[n]=i;}
             }
         }
+        var sheet=(int)t.palette>=3?TidevaleFlow.BiomeSheet.Read():null;
         var pixels=new Color32[w*h];
         for(int k=0;k<ids.Length;k++){
             if(ids[k]<0)continue;
@@ -165,7 +166,7 @@ internal static class TerraceBake {
             float dx=x+left-v.p.x*16,dy=y+top+v.p.y*16;
             double d=dx*v.n.x-dy*v.n.y;
             double s=v.arc*16+dx*v.n.y+dy*v.n.x;
-            int rgb=CliffColor.Shade(x+left,y+top,s,d,half,facing[ids[k]].x,-facing[ids[k]].y,v.gap*16,(int)t.palette,rearScale,out int a);
+            int rgb=CliffColor.Shade(x+left,y+top,s,d,half,facing[ids[k]].x,-facing[ids[k]].y,v.gap*16,(int)t.palette,rearScale,out int a,sheet);
             pixels[(h-1-y)*w+x]=new Color32((byte)(rgb>>16),(byte)(rgb>>8),(byte)rgb,(byte)a);
         }
         if(chunk!=null&&!Array.Exists(pixels,c=>c.a>0))return null;

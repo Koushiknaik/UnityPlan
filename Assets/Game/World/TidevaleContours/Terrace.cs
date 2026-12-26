@@ -6,7 +6,7 @@ public sealed class Terrace:MonoBehaviour {
         public Vector2 point;
         public bool stairs;
     }
-    public enum Palette { Granite, Pine, Amber }
+    public enum Palette { Granite, Pine, Amber, Sandstone, IceWall, Volcanic, MossRuins }
     public Palette palette;
     [Tooltip("Lower the inside of this loop by one level, leaving its surroundings unchanged.")]
     public bool lowerInside;

@@ -9,7 +9,7 @@ internal static class CliffColor {
  static double fract(double v)=>v-floor(v);
  static double hash(double x,double y)=>fract(sin(x*127.1+y*311.7)*43758.5453);
  // Returns RRGGBB plus a separate opacity. d is positive downhill.
- internal static int Shade(double x,double y,double s,double d,double half,double nx,double ny,double gate,int style,double rearScale,out int alpha) {
+ internal static int Shade(double x,double y,double s,double d,double half,double nx,double ny,double gate,int style,double rearScale,out int alpha,TidevaleFlow.BiomeSheet sheet=null) {
     double q=hash(x,y),grain=hash(floor(x/3),floor(y/3));
     // Project the face along its normal without fading the rock.
     double front=min(1,max(0,(ny+1)/1.65));
@@ -76,13 +76,24 @@ internal static class CliffColor {
         if(foot> -3)tone-=27;
         if(side>.42&&side<.51&&seam>.33)tone-=11;
         if(seam>.7&&side<.4)tone-=13;
+        if(style>=3&&style<=6&&sheet!=null){
+            // UV follows the distance around the rim and the projected face height.
+            int face=style+9;
+            int texel=sheet.Sample(face,(int)floor(s*1.35),(int)min(95,max(0,z*95)));
+            color=texel;
+            tone=light+17-54*z+(grain-.5)*9;
+            if(foot> -4)tone-=26;
+            if(style==5&&((texel>>16)&255)>162)tone+=34;
+        }
         if(top<5)tone-=25;
         if(top<2+grain*4+max(0,sin(s*.37))*4){
             color=style==1?0x54762d:style==2?0x98632b:0x66545a;
+            if(style>=3)color=style==3?0x91472b:style==4?0x78a5c9:style==5?0x372c3a:0x425424;
             tone*=.35;
         }
         if(top<2){
             color=style==1?0x88b851:style==2?0xd5ad46:0xb49c80;
+            if(style>=3)color=style==3?0xf3b56b:style==4?0xe2faff:style==5?0x806363:0x9abb54;
             tone=light*.58+(q-.5)*23;
             if(top> -1)tone+=40;
             if(top< -2)alpha=155;

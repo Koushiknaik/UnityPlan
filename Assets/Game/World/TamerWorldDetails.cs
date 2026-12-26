@@ -77,7 +77,7 @@ public sealed class TamerWorldDetails : MonoBehaviour
 
     static int Kind(TileBase tile)=>tile is TidevaleTerrain t?t.kind:-1;
     static bool Bridge(int k)=>k==9||k==11;
-    static bool Water(int k)=>k==0||k==1;
+    static bool Water(int k)=>k==0||k==1||k>=30&&k<=33;
 
     void Locate()
     {
@@ -142,7 +142,7 @@ public sealed class TamerWorldDetails : MonoBehaviour
             if(Water(k))nearest=Mathf.Min(nearest,Vector2.Distance(pos,transform.position));
             if(Bridge(k))continue;
             int seed=unchecked((cell.x*73856093)^(cell.y*19349663))&0x7fffffff;
-            if(seed%(Water(k)||k==13?6:18)!=0)continue;
+            if(seed%(Water(k)||k==13||k>=26&&k<=28?6:18)!=0)continue;
             int slot=candidates++;
             if(slot>=motes.Length)slot=seed%candidates;
             if(slot>=motes.Length)continue;
@@ -150,7 +150,7 @@ public sealed class TamerWorldDetails : MonoBehaviour
             if(!motes[slot])motes[slot]=NewSprite("Weather");
             origin[slot]=pos;
             kinds[slot]=k;
-            bool drift=k==3||k==4||k==19;
+            bool drift=k==3||k==4||k==19||k>=22&&k<=24;
             Set(motes[slot],Water(k)&&slot%2==0?ripple:drift?leaf:art.gleam,pos,1,1,0,3);
         }
         for(int i=count;i<motes.Length;i++)if(motes[i])motes[i].enabled=false;
@@ -195,7 +195,7 @@ public sealed class TamerWorldDetails : MonoBehaviour
         for(int i=0;i<count;i++)
         {
             var r=motes[i];int k=kinds[i];
-            bool water=Water(k),fire=k==13||k==15,snow=k==16;
+            bool water=Water(k),fire=k==13||k==15||k>=26&&k<=28,snow=k==16||k==29;
             float t=Mathf.Repeat(Time.time*(water? .45f:fire? .68f:.23f)+i*.618f,1);
             float alpha=Mathf.Sin(t*Mathf.PI);
             var pos=origin[i];
@@ -204,7 +204,11 @@ public sealed class TamerWorldDetails : MonoBehaviour
             if(water)
             {
                 pos.x+=(t-.5f)*unit.x*.4f;
-                size=(i%2==0? .13f+t*.68f:.18f*alpha)*unit.x;
+                if(k>=30){
+                    pos.y+=(t-.5f)*unit.y*1.6f;
+                    pos.x+=Mathf.Sin(t*7+i)*.13f;
+                }
+                size=k>=30? .06f+t*.12f:(i%2==0? .13f+t*.68f:.18f*alpha)*unit.x;
                 color=new Color(.67f,1,1,.78f*alpha);
             }
             else
@@ -213,12 +217,12 @@ public sealed class TamerWorldDetails : MonoBehaviour
                 pos.y+=(snow?-1:1)*(t-.5f)*1.6f;
                 r.transform.rotation=Quaternion.Euler(0,0,i*31+t*240);
                 size=fire? .15f:snow? .12f:.2f;
-                color=fire?new Color(1,.36f,.05f):snow?Color.white:
+                color=k==28?new Color(.88f,.25f,1):k==25?new Color(.21f,1,1):fire?new Color(1,.36f,.05f):snow?Color.white:
                     k==3?new Color(.75f,1,.42f):new Color(1,.8f,.32f);
                 color.a=alpha*.86f;
             }
             r.transform.position=pos;
-            r.transform.localScale=new Vector3(size,water&&i%2==0?size*.41f:size,1);
+            r.transform.localScale=new Vector3(size,water&&k<30&&i%2==0?size*.41f:size,1);
             r.color=color;
         }
     }

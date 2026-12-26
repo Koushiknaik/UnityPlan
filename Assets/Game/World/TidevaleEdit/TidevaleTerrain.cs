@@ -29,15 +29,23 @@ public sealed class TidevaleTerrain : TileBase {
     public override void GetTileData(Vector3Int p, ITilemap map, ref TileData data){
         if(CedarBridge.IsDeck(kind)){
             var lower=kind==9?Vector3Int.down:Vector3Int.right;
-            var deck=CedarBridge.Face(!HasDeck(map,p+lower),!HasDeck(map,p-lower));
+            var deck=CedarBridge.Face(!HasDeck(map,p+lower),!HasDeck(map,p-lower),kind==11);
             if(deck){
                 data.sprite=deck;
-                data.transform=kind==9?Matrix4x4.identity:Matrix4x4.Rotate(Quaternion.Euler(0,0,90));
+                data.transform=Matrix4x4.identity;
                 data.color=Color.white;
                 data.flags=TileFlags.LockAll;
                 data.colliderType=Tile.ColliderType.None;
                 return;
             }
+        }
+        if(kind>=22 && variants!=null && variants.Length==16){
+            int x=p.x&7,y=p.y&7;
+            data.sprite=variants[(x<4?x:7-x)+4*(y<4?y:7-y)];
+            data.transform=Matrix4x4.Scale(new Vector3(x<4?1:-1,y<4?1:-1,1));
+            data.flags=TileFlags.LockAll;data.color=Color.white;
+            data.colliderType=kind>=26&&kind<=28?Tile.ColliderType.Grid:Tile.ColliderType.None;
+            return;
         }
         if(variants==null||variants.Length<263)return;
         int m=0;
@@ -48,7 +56,7 @@ public sealed class TidevaleTerrain : TileBase {
         data.transform=Matrix4x4.identity;
         data.color=Color.white;
         data.flags=TileFlags.LockAll;
-        data.colliderType=kind<=1||kind==13 ? Tile.ColliderType.Grid : Tile.ColliderType.None;
+        data.colliderType=kind<=1||kind==13||(kind>=26&&kind<=28) ? Tile.ColliderType.Grid : Tile.ColliderType.None;
     }
 }
 }

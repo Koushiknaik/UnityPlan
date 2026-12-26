@@ -4,6 +4,8 @@ Shader "Tidevale/Contour Water" {
   [PerRendererData] _GroundDetail ("Painted ground",2D) = "white" {}
   [PerRendererData] _BiomeMasks ("Terrain masks",2D) = "black" {}
   [PerRendererData] _HasDetail ("Detail enabled",Float) = 0
+  [PerRendererData] _Climate ("Biome animation",2D) = "black" {}
+  [PerRendererData] _LivingTerrain ("Living terrain",Float) = 0
   _Lava ("Lava flow",Range(0,2)) = 1
   _GroundStrength ("Surface texture",Range(0,1)) = .65
   _Speed ("Current speed",Range(0,2)) = 0.85
@@ -19,6 +21,8 @@ Shader "Tidevale/Contour Water" {
    #pragma vertex vert
    #pragma fragment frag
    #include "UnityCG.cginc"
+   sampler2D _Climate;
+   float _LivingTerrain;
    sampler2D _MainTex,_BiomeMasks,_GroundDetail;
    float _HasDetail,_Lava,_GroundStrength;
    float _Speed, _Intensity, _Foam;
@@ -76,6 +80,28 @@ Shader "Tidevale/Contour Water" {
         float2 spark=frac(w*float2(2.7,1.9)-float2(.08,t*.63))-.5;
         float ember=1-smoothstep(.015,.075,length(spark));
         col.rgb+=heat*float3(.19,.24,.06)*(pulse+ember);
+      }
+    }
+    if(_LivingTerrain>.5){
+      float4 region=tex2D(_Climate,.2+i.uv*.6);
+      float2 point=i.world;
+      float clockTime=_Time.y;
+      float wave=sin(point.x*1.7+point.y*3.1-clockTime*1.25+sin(point.x*.93+clockTime));
+      col.rgb*=1+region.a*wave*.075;
+      if(region.b>.01){
+        float2 q=point*3+float2(wave*.58,clockTime*.46);
+        float caustic=abs(sin(q.x+sin(q.y))+cos(q.y+sin(q.x+clockTime*.37)));
+        float edgeLight=1-smoothstep(.025,.16,caustic);
+        col.rgb*=1+region.b*wave*.09;
+        col.rgb+=region.b*float3(.048,.16,.19)*edgeLight*(.72+.28*wave);
+      }
+      if(region.r+region.g>.01){
+        float heatTime=clockTime*_Lava;
+        float flow=sin(point.x*5+sin(point.y*3+heatTime)+heatTime*1.2);
+        float pulse=.5+.5*sin(point.y*6+flow*2-heatTime*1.6);
+        float fire=region.r*smoothstep(.17,.65,rgb.r-rgb.b);
+        float violet=region.g*smoothstep(.18,.57,rgb.b-rgb.g);
+        col.rgb+=(float3(1,.46,.025)*fire+float3(.72,.14,1)*violet)*(.055+.34*pulse);
       }
     }
     return col*i.color;

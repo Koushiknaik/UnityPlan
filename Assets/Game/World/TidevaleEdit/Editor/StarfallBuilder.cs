@@ -91,7 +91,7 @@ internal static class StarfallBuilder {
             var cells=new TileBase[100*96];
             for(int y=0;y<96;y++)for(int x=0;x<100;x++){
                 int k=s.rows[y][x]-'A';
-                if(k==12||k<0||k>21)throw new InvalidDataException("Invalid ground code.");
+                if(k==12||k<0||k>33)throw new InvalidDataException("Invalid ground code.");
                 cells[100*y+x]=tiles[k<12?k:k-1];
             }
             map.SetTilesBlock(new BoundsInt(0,0,0,100,96,1),cells);
@@ -174,7 +174,7 @@ internal static class StarfallBuilder {
             foreach(var m in floors){
                 var terrain=m.GetTile(m.WorldToCell(point));
                 if(!terrain)continue;
-                if(terrain is TidevaleTerrain t&&(t.kind<=1||t.kind==13))continue;
+                if(terrain is TidevaleTerrain t&&(t.kind<=1||t.kind==13||(t.kind>=26&&t.kind<=28)))continue;
                 if(!m.HasTile(m.WorldToCell(point+Vector3.down*2)))continue;
                 valid=true;break;
             }

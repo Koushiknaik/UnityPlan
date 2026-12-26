@@ -31,8 +31,8 @@ public sealed class TidevaleBrush : EditorWindow {
     }
     bool creating;
     int initialFill, width=64, height=48, destination;
-    static readonly string[] Fills={"Empty","Grass","Water","Deep sea","Forest","Stone","Sand","Autumn"};
-    static readonly int[] Kinds={-1,2,1,0,3,5,6,4};
+    static readonly string[] Fills={"Empty","Grass","Water","Deep sea","Forest","Stone","Sand","Autumn","Clover","Sun Grass","Lavender","Moon Grass","Glacier","Lagoon","Coral Reef","Kelp","Abyss"};
+    static readonly int[] Kinds={-1,2,1,0,3,5,6,4,21,22,23,24,28,29,30,31,32};
 
     void CreatePanel(){
         destination=GUILayout.Toolbar(destination,new[]{"New scene","Current scene"});
@@ -282,6 +282,13 @@ public sealed class TidevaleBrush : EditorWindow {
         w.Reload();
         w.Show();
     }
+    [MenuItem("Tools/TidevaleEdit/Prepare Biomes")]
+    static void PrepareBiomes(){
+        if(EditorApplication.isPlayingOrWillChangePlaymode)return;
+        TidevaleTiles.Prepare();
+        Open();
+        Debug.Log("Terrain palette ready: 33 brushes. Choose Paint in the Terrain Brush.");
+    }
     void Reload(){
         tiles=new TidevaleTerrain[TidevaleTiles.Keys.Length];
         for(int i=0;i<tiles.Length;i++)tiles[i]=TidevaleTiles.Read(i);
@@ -355,10 +362,13 @@ public sealed class TidevaleBrush : EditorWindow {
             EditorGUILayout.HelpBox("Drag across an uneven edge to soften it. This changes terrain cells and water collision. Repeat a stroke for another pass. Bridges and crops are protected.",MessageType.Info);
         }else{
             if(System.Array.Exists(tiles,t=>!t)){
-                if(GUILayout.Button("Prepare tiles"))tiles=TidevaleTiles.Prepare();
+                EditorGUILayout.HelpBox("Install missing terrain brushes once. Existing painted cells are kept.",MessageType.Info);
+                if(GUILayout.Button("Prepare tiles + new biomes"))tiles=TidevaleTiles.Prepare();
                 return;
             }
             for(int i=0;i<tiles.Length;i++){
+                if(i==21)EditorGUILayout.LabelField("Grass, lava and glacier",EditorStyles.boldLabel);
+                if(i==27)EditorGUILayout.HelpBox("Lava blocks movement. The four seabed tiles are walkable.",MessageType.Info);
                 if(i%3==0)EditorGUILayout.BeginHorizontal();
                 var old=GUI.backgroundColor;
                 if(choice==i)GUI.backgroundColor=new Color(.46f,1f,.56f);
@@ -366,9 +376,9 @@ public sealed class TidevaleBrush : EditorWindow {
                 if(GUI.Button(rect,"")){choice=i;painting=true;}
                 GUI.backgroundColor=old;
                 var variants=tiles[i].variants;
-                var sp=variants!=null&&variants.Length>255?variants[255]:null;
+                var sp=variants!=null&&variants.Length>0?variants[variants.Length>255?255:0]:null;
                 if(sp){
-                    var src=sp.rect;
+                    var src=variants.Length==16?new Rect(0,0,sp.texture.width,sp.texture.height):sp.rect;
                     GUI.DrawTextureWithTexCoords(new Rect(rect.center.x-14,rect.y+3,28,28),sp.texture,
                         new Rect(src.x/sp.texture.width,src.y/sp.texture.height,src.width/sp.texture.width,src.height/sp.texture.height));
                 }

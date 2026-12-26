@@ -3,11 +3,12 @@ using System;
 namespace TidevaleFlow {
 internal sealed class FlowPaint {
     public const int Side=12, Pad=4, Size=Side*16, Stride=Side+2*Pad;
-    readonly double[] wt=new double[100], f=new double[22];
+    readonly double[] wt=new double[100], f=new double[34];
     readonly byte[] pixels=new byte[Size*Size*4];
     byte[] land;
     int x0,y0;
-    public FlowPaint(){for(int i=0;i<100;i++)wt[i]=Math.Exp(-i*i/376.0);}
+    readonly BiomeSheet sheet;
+    public FlowPaint(BiomeSheet art=null){sheet=art;for(int i=0;i<100;i++)wt[i]=Math.Exp(-i*i/376.0);}
     static int mod(int a,int b){return (a%b+b)%b;}
     static int div(int a,int b){return (a-mod(a,b))/b;}
     static double noise(int x,int y){
@@ -45,7 +46,7 @@ internal sealed class FlowPaint {
             double q=noise(x,y),m=n(x,y,5),l=n(x,y,23),r=n(x,y,71);
             double u=X+(m-.5)*2.6+(l-.5)*9,v=Y+(n(x+37,y,6)-.5)*3+(n(x,y+72,24)-.5)*9;
             double s=0;
-            for(int i=0;i<22;i++)f[i]=0;
+            for(int i=0;i<34;i++)f[i]=0;
             for(int j=-3;j<=3;j++){
                 double wy=wt[(int)Math.Abs(j*16+7.5-v)];
                 for(int i=-3;i<=3;i++){
@@ -55,7 +56,7 @@ internal sealed class FlowPaint {
                     s+=w;f[type]+=w;
                 }
             }
-            for(int i=0;i<22;i++)f[i]/=s;
+            for(int i=0;i<34;i++)f[i]/=s;
             double wet=f[0]+f[1],bridge=f[9]+f[11],road=f[7]+f[8]+bridge,g=f[2]+f[3]+f[4]+f[5]+.00001;
             double core=sat(1.15-Math.Sqrt((X-7.5)*(X-7.5)+(Y-7.5)*(Y-7.5))/8.0);
             if(kind<=1){
@@ -95,6 +96,22 @@ internal sealed class FlowPaint {
             if(f[19]>.01)c=mix(c,mix(0x72b74e,0xb1d961,l),(f[19]-.12)*1.6);
             if(f[20]>.01)c=mix(c,mix(0xd29854,0xffdd98,n(x,y*3,37)),(f[20]-.12)*1.6);
             if(f[21]>.01)c=mix(c,mix(0x515665,0x9ca486,l*.72+m*.39),(f[21]-.12)*1.6);
+            if(sheet!=null){
+                double total=0;int tint=0;
+                for(int biomeId=22;biomeId<=33;biomeId++){
+                    double weight=f[biomeId];
+                    if(weight<.001)continue;
+                    total+=weight;
+                    int sample=sheet.Sample(biomeId-22,x+(int)((l-.5)*7),y+(int)((r-.5)*8));
+                    tint=mix(tint,sample,weight/total);
+                }
+                if(total>0){
+                    double strength=sat((total-.12)*1.38+(m-.5)*.14);
+                    if(kind>=22)strength=Math.Max(strength,core*.91);
+                    c=mix(c,tint,strength);
+                    t=(int)(t*(1-.73*strength));
+                }
+            }
             if(f[6]>.02)c=mix(c,0xf3d38c,(f[6]+wet-.18)*1.65+(m-.5)*.28);
             double edge=road+.08*(q-.5)+.16*(m-.5);
             if(edge>.13){
@@ -144,7 +161,7 @@ internal sealed class FlowPaint {
                 c=mix(c,(i==0||j==0)?0x9c7657:j==1?0xf3d294:0xd6ad7b,(bridge-.025)*3.7);
             }
             put(px,py,c,t);
-            if(g>.57&&road<.37&&z<.16&&q>.987&&f[5]<.42&&kind!=10){
+            if(kind<22&&g>.57&&road<.37&&z<.16&&q>.987&&f[5]<.42&&kind!=10){
                 put(px,py,grass,-22);put(px-1,py-1,grass,-18);put(px+1,py-1,grass,-21);put(px,py-2,grass,30);
                 if(q>.998){put(px,py-2,0xffe58d,0);put(px-1,py-2,0xfff7cf,0);put(px,py-3,0xfff9ce,0);}
             }

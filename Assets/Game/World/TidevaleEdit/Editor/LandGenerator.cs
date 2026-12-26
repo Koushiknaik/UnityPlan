@@ -16,7 +16,7 @@ public sealed class LandGenerator : EditorWindow {
     Vector3Int start;
     Vector2 scroll;
     string status;
-    static readonly string[] Styles={"Mixed wilds","Autumn forest","Volcanic","Snow country","Wetlands","Flower meadow","Palm islands","Cherry valley","Rocky highlands","Volcano caldera"};
+    static readonly string[] Styles={"Mixed wilds","Autumn forest","Volcanic","Snow country","Wetlands","Flower meadow","Palm islands","Cherry valley","Rocky highlands","Volcano caldera","Clover hills","Lavender fields","Moon forest","Ember rift","Violet caldera","Glacier shelf","Coral lagoon","Abyssal kelp forest"};
     [MenuItem("Tools/TidevaleEdit/Random Map")]
     internal static void Open(){
         var window=GetWindow<LandGenerator>("Random Map");
@@ -192,9 +192,27 @@ public sealed class LandGenerator : EditorWindow {
             if(rim<33)return detail>.6f?17:13;
 
         }
+        // Generator uses palette indices, not serialized terrain kinds.
+        // Underwater trails use sandy seabed, with no dry roads or trees.
+        if(style==16||style==17){
+            if(roads&&(east||north))return 29;
+            float depth=.52f*climate+.48f*ground+(level-.38f)*.35f;
+            if(style==17)return detail>.56f?31:depth>.42f?32:30;
+            return depth<.44f?29:detail>.61f?31:depth>.66f?32:30;
+        }
+        if(style==13||style==14){
+            bool molten=river<.04f||ground<level-.06f;
+            if(roads&&(east||north))return molten?(east?9:11):7;
+            if(molten)return style==14?27:detail>.52f?26:25;
+            return detail>.6f?14:13;
+        }
         if(roads&&(east||north))return wet?(east?9:11):7;
         if(wet)return ground<level-.085f?0:1;
         if(ground<level+.035f||river<.043f)return 6;
+        if(style==10)return detail>.54f?22:21;
+        if(style==11)return detail>.44f?23:22;
+        if(style==12)return detail>.36f?24:3;
+        if(style==15)return detail>.46f?28:15;
         int zone=style;
         if(zone==0)zone=climate<.29f?3:climate>.72f?2:ground<.43f?4:climate>.56f?1:0;
         if(zone==5)return detail>.77f?3:18;

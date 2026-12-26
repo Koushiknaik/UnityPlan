@@ -23,7 +23,7 @@ internal sealed class Scenery {
             return n^(n>>16);
         }
     }
-    static bool Dry(int k)=>k>=2&&k<=6||k>=14&&k<=21;
+    static bool Dry(int k)=>k>=2&&k<=6||k>=14&&k<=25||k==29;
     public string Build(Tilemap map,List<Vector3Int> cells,int seed,Vector2Int offset,int zone){
         int count=0,ledges=0;
         var free=new HashSet<Vector3Int>();
@@ -70,7 +70,11 @@ internal sealed class Scenery {
                 if(layer>=0)obj.layer=layer;
                 var t=obj.AddComponent<Terrace>();
                 t.rise=2.25f-pass*.36f;t.stairWidth=3.5f;
-                t.palette=ground.kind==4||ground.kind==18?Terrace.Palette.Amber:
+                t.palette=ground.kind==29||zone==15?Terrace.Palette.IceWall:
+                    zone==13||zone==14?Terrace.Palette.Volcanic:
+                    ground.kind>=22&&ground.kind<=25?Terrace.Palette.MossRuins:
+                    ground.kind==18?Terrace.Palette.Sandstone:
+                    ground.kind==4?Terrace.Palette.Amber:
                     ground.kind==2||ground.kind==3?Terrace.Palette.Pine:Terrace.Palette.Granite;
                 t.rim=new Terrace.Knot[12];
                 for(int j=0;j<12;j++){
@@ -90,12 +94,12 @@ internal sealed class Scenery {
             uint code=Hash(p.x+offset.x,p.y+offset.y,seed^835723);
             int kind=((TidevaleTerrain)map.GetTile(p)).kind;
             bool hot=kind==14||kind==15||kind==18;
-            bool grass=kind==2||kind==3||kind==4||kind==17||kind==19;
+            bool grass=kind==2||kind==3||kind==4||kind==17||kind==19||kind>=22&&kind<=25;
             int roll=(int)(code%10000);
             string key;
             bool flower=false;
             if(roll<rocks*(hot||kind==5||kind==21?18:3))key=hot?"cinder":code%13==0?"crystal":kind==18||code%3==0?"granite":"rock";
-            else if(roll>=2000&&roll<2000+trees*(kind==3||kind==4?28:kind==6||kind==20?4:12)&&!hot&&kind!=5&&kind!=21){
+            else if(roll>=2000&&roll<2000+trees*(kind==3||kind==4?28:kind==6||kind==20?4:12)&&!hot&&kind!=5&&kind!=21&&kind!=29){
                 key=kind==6||kind==20||zone==6?"palm":kind==16?"frost":kind==17?"willow":code%5==0?"bush":
                     zone==7?"pink":kind==4?"maple":PaintedArt.Plants[(int)((code>>8)%6)];
             }else if(grass&&roll>=5000&&roll<5000+flowers*(zone==5?24:9)){
