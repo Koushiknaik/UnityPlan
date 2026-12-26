@@ -123,7 +123,7 @@ internal static class BuildContours {
             CheckEditor();
             var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
             var root=scene.GetRootGameObjects().FirstOrDefault(g=>g.name=="TidevaleEdit"||g.name=="TidevaleCoast");
-            Require(root,"Open Assets/TidevaleEdit/TidevaleEdit.unity. The active scene '"+scene.name+
+            Require(root,"Open Assets/Game/World/TidevaleEdit/TidevaleEdit.unity. The active scene '"+scene.name+
                 "' has no TidevaleEdit or TidevaleCoast root.");
             var existing=root.transform.Find("Elevations");
             if(existing){
@@ -144,7 +144,7 @@ internal static class BuildContours {
             Require(data!=null&&data.zones!=null&&data.zones.Length>0,"Contours.json contains no terraces.");
             if(!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())return;
             stage="Save island copy";
-            string destination=AssetDatabase.GenerateUniqueAssetPath("Assets/TidevaleEdit/ContourIsland.unity");
+            string destination=AssetDatabase.GenerateUniqueAssetPath("Assets/Game/World/TidevaleEdit/ContourIsland.unity");
             Require(!string.IsNullOrEmpty(destination)&&!File.Exists(destination),"Could not choose a new scene filename.");
             Require(EditorSceneManager.SaveScene(scene,destination)&&scene.path==destination,
                 "Could not switch to the new scene at "+destination+". Check the Console.");

@@ -11,9 +11,9 @@ using TidevaleFlow;
 
 namespace Era.TidevaleEdit {
 internal static class StarfallBuilder {
-    const string Source="Assets/Scenes/village_sample.unity";
-    const string Destination="Assets/Scenes/StarfallVillage.unity";
-    const string Data="Assets/TidevaleEdit/Editor/StarfallRoad.bytes";
+    const string Source="Assets/Game/Scenes/village_sample.unity";
+    const string Destination="Assets/Game/Scenes/StarfallVillage.unity";
+    const string Data="Assets/Game/World/TidevaleEdit/Editor/StarfallRoad.bytes";
     const string Folder="Assets/Resources/StarfallRoad";
     [System.Serializable] internal class Layout {public Reach[] sections;}
     [System.Serializable] internal class Reach {public string name;public int road;public string[] rows;public Hill[] hills;public Camp[] camps;public Prop[] props;}
@@ -37,9 +37,9 @@ internal static class StarfallBuilder {
         return value;
     }
     static Material Water(){
-        const string path="Assets/TidevaleContours/Water.mat";
+        const string path="Assets/Game/World/TidevaleContours/Water.mat";
         if(File.Exists(path))return Need<Material>(path);
-        var mat=new Material(Need<Shader>("Assets/TidevaleContours/ContourWater.shader"));
+        var mat=new Material(Need<Shader>("Assets/Game/World/TidevaleContours/ContourWater.shader"));
         AssetDatabase.CreateAsset(mat,path);return mat;
     }
     [MenuItem("Tools/TidevaleEdit/Build Starfall Road (10 km)")]

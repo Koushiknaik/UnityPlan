@@ -25,7 +25,7 @@ Use Paint scenery. A radius of zero places individual trees. Increase the radius
 
 ## Planning a large map
 
-Region scenes are indexed under Assets/WorldRegions. Each starts with a local 128 × 128 area, except Empty which starts blank. Keep outdoor terrain near the origin and within the intended bounds of -64 through 63 on each axis. Rooms are stored off-map to the east starting around x = 224. The brush allows painting beyond region edges, so keep the room area clear.
+Region scenes are indexed under Assets/Game/World/Regions. Each starts with a local 128 × 128 area, except Empty which starts blank. Keep outdoor terrain near the origin and within the intended bounds of -64 through 63 on each axis. Rooms are stored off-map to the east starting around x = 224. The brush allows painting beyond region edges, so keep the room area clear.
 
 At one metre per tile, 79 regions in a line cover 10,112 metres. Only create regions as needed. The picker is for editing separate scenes. It does not stitch edges, transfer players or stream regions at runtime. Plan matching road and river exits across neighbours. Keep gameplay systems and scene-loading work separate from the terrain authoring scenes until travel is integrated.
 
@@ -48,4 +48,4 @@ At one metre per tile, 79 regions in a line cover 10,112 metres. Only create reg
 3. Select a generated cliff under Elevations to drag the outline or edit its stair openings. Only sufficiently large clear patches receive cliffs. Move and erase individual props from the Trees tab. Flowers have no colliders.
 4. On older scenes, press Prepare tiles if shown. Enable painted ground and animated water / lava assigns the Tidevale water material to active smooth terrain. Press Play to see wind, flowers, tree motion and gusts. The volcano is editable lava and basalt terrain with a moving glow and sparks.
 5. To update an existing World Studio home, select the house, choose Exterior and Floor finish, then click Update this house with selected exterior, floor and furniture art. For Research choose Research and Research steel. Apply floor finish replaces only the floor. Native village_sample tilemap rooms are separate.
-6. Use Update existing trees and rocks for old World Studio props. Check the result and save the scene. Generated .asset sprite sheets under Assets/TidevaleEdit/Painted and their .meta files should be committed alongside the scene.
+6. Use Update existing trees and rocks for old World Studio props. Check the result and save the scene. Generated .asset sprite sheets under Assets/Game/World/TidevaleEdit/Painted and their .meta files should be committed alongside the scene.

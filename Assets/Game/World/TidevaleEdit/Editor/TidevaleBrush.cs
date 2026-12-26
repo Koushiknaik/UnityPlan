@@ -92,12 +92,12 @@ public sealed class TidevaleBrush : EditorWindow {
         int objects=LayerMask.NameToLayer("Objects");
         if(objects>=0&&LayerMask.NameToLayer("Obstacle")<0)map.gameObject.layer=objects;
         if(!fresh)map.GetComponent<TilemapRenderer>().sortingOrder=1;
-        var water=AssetDatabase.LoadAssetAtPath<Material>("Assets/TidevaleContours/Water.mat");
+        var water=AssetDatabase.LoadAssetAtPath<Material>("Assets/Game/World/TidevaleContours/Water.mat");
         if(!water){
-            var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/TidevaleContours/ContourWater.shader");
-            if(shader&&!System.IO.File.Exists("Assets/TidevaleContours/Water.mat")){
+            var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/Game/World/TidevaleContours/ContourWater.shader");
+            if(shader&&!System.IO.File.Exists("Assets/Game/World/TidevaleContours/Water.mat")){
                 water=new Material(shader);
-                AssetDatabase.CreateAsset(water,"Assets/TidevaleContours/Water.mat");
+                AssetDatabase.CreateAsset(water,"Assets/Game/World/TidevaleContours/Water.mat");
             }
         }
         if(water)map.GetComponent<TilemapRenderer>().sharedMaterial=water;

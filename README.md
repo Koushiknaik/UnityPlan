@@ -1,6 +1,18 @@
 # Era of Tamers
 
-Open the repository root in Unity Hub. For a full playthrough, start with [MainMenu](Assets/Scenes/MainMenu.unity). Open [village_sample](Assets/Scenes/village_sample.unity) to work directly on gameplay.
+Open the repository root in Unity Hub. For a full playthrough, start with [MainMenu](Assets/Game/Scenes/MainMenu.unity). Open [village_sample](Assets/Game/Scenes/village_sample.unity) to work directly on gameplay.
+
+## Project folders
+
+| Folder | Contents |
+| --- | --- |
+| [Game](Assets/Game) | Scenes, gameplay, UI, art, audio, prefabs and world tools |
+| [Plugins](Assets/Plugins) | Unity plugins with special compilation requirements |
+| [Resources](Assets/Resources) | Runtime databases and assets loaded by key |
+| [Settings](Assets/Settings) | Build profiles, input actions, rendering and volume profiles |
+| [ThirdParty](Assets/ThirdParty) | Environment packs, fonts, UI and visual effects |
+
+World Studio creates regions in `Assets/Game/World/Regions` and also opens existing local scenes from the older WorldRegions folder. AllIn1 exports default to `Assets/Game/Art/AllIn1Exports`. When updating AllIn1, check the export path in GlobalConstants.cs. Package updates can restore the vendor defaults.
 
 ## Finding game files
 
@@ -18,7 +30,7 @@ Open the repository root in Unity Hub. For a full playthrough, start with [MainM
 | Monster, item, effect and UI prefabs | [Prefabs](Assets/Game/Prefabs) |
 | Tile assets | [Tiles](Assets/Game/World/Tiles) |
 | Runtime data and databases | [Resources](Assets/Resources) |
-| Terrain, cliffs and water tools | [TidevaleEdit](Assets/TidevaleEdit), [TidevaleContours](Assets/TidevaleContours), [TidevaleFlow](Assets/TidevaleFlow) |
+| Terrain, cliffs and water tools | [TidevaleEdit](Assets/Game/World/TidevaleEdit), [TidevaleContours](Assets/Game/World/TidevaleContours), [TidevaleFlow](Assets/Game/World/TidevaleFlow) |
 
 ## Working in Unity
 

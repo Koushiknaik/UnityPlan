@@ -7,7 +7,7 @@ using UnityEngine.Tilemaps;
 
 namespace Era.TidevaleEdit {
 public sealed class VillageInteriorEditor : EditorWindow {
-    const string Village = "Assets/Scenes/village_sample.unity";
+    const string Village = "Assets/Game/Scenes/village_sample.unity";
     static readonly string[] Names = { "InsideHouseGround", "InsideHouseGround 2", "InsideHouseWall", "Tilemap" };
     static readonly string[] Labels = { "Floor", "Details", "Walls", "Furniture" };
     static readonly string[] Modes = { "Paint", "Erase", "Pick", "Copy area" };

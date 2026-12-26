@@ -99,11 +99,11 @@ public sealed class WorldStudio : EditorWindow {
         }
         if(GUILayout.Button("Enable painted ground and animated water / lava")){
             Stop();
-            var mat=AssetDatabase.LoadAssetAtPath<Material>("Assets/TidevaleContours/Water.mat");
+            var mat=AssetDatabase.LoadAssetAtPath<Material>("Assets/Game/World/TidevaleContours/Water.mat");
             if(!mat){
-                var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/TidevaleContours/ContourWater.shader");
+                var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/Game/World/TidevaleContours/ContourWater.shader");
                 if(!shader)throw new System.Exception("ContourWater.shader is missing");
-                mat=new Material(shader);AssetDatabase.CreateAsset(mat,"Assets/TidevaleContours/Water.mat");
+                mat=new Material(shader);AssetDatabase.CreateAsset(mat,"Assets/Game/World/TidevaleContours/Water.mat");
             }
             foreach(var root in SceneManager.GetActiveScene().GetRootGameObjects())
             foreach(var surface in root.GetComponentsInChildren<TidevaleFlow.TidevaleSurface>()){
@@ -199,7 +199,7 @@ public sealed class WorldStudio : EditorWindow {
             using(new EditorGUILayout.HorizontalScope()){
                 for(int i=row*3;i<row*3+3&&i<RoomKit.Items.Length;i++){
                     string key=RoomKit.Items[i];
-                    var icon=AssetDatabase.LoadAssetAtPath<PaintedSheet>("Assets/TidevaleEdit/Painted/Interiors.asset");
+                    var icon=AssetDatabase.LoadAssetAtPath<PaintedSheet>("Assets/Game/World/TidevaleEdit/Painted/Interiors.asset");
                     var old=GUI.backgroundColor;
                     if(mode==Action.Furniture&&i==item)GUI.backgroundColor=Color.green;
                     if(GUILayout.Button(key,GUILayout.Height(56),GUILayout.MinWidth(80)))pick=i;
@@ -220,7 +220,7 @@ public sealed class WorldStudio : EditorWindow {
     }
     void Regions(){
         GUILayout.Label("128 × 128 region scenes",EditorStyles.boldLabel);
-        EditorGUILayout.HelpBox("Each button opens or creates a separate scene in Assets/WorldRegions. Coordinates are an authoring index. Gameplay travel between scenes is separate.",MessageType.Info);
+        EditorGUILayout.HelpBox("Each button opens or creates a separate scene in Assets/Game/World/Regions. Coordinates are an authoring index. Gameplay travel between scenes is separate.",MessageType.Info);
         rx=Mathf.Clamp(EditorGUILayout.IntField("Centre X",rx),-9999,9999);ry=Mathf.Clamp(EditorGUILayout.IntField("Centre Y",ry),-9999,9999);
         fill=EditorGUILayout.Popup("New region",fill,new[]{"Empty","Grass","Water","Deep sea","Forest","Stone","Sand","Autumn","Random map"});
         if(fill==8){
@@ -231,7 +231,9 @@ public sealed class WorldStudio : EditorWindow {
         for(int y=ry+2;y>=ry-2;y--){
             using(new EditorGUILayout.HorizontalScope()){
                 for(int x=rx-2;x<=rx+2;x++){
-                    string path="Assets/WorldRegions/Region_"+x+"_"+y+".unity";
+                    string path="Assets/Game/World/Regions/Region_"+x+"_"+y+".unity";
+                    string legacy="Assets/WorldRegions/Region_"+x+"_"+y+".unity";
+                    if(!System.IO.File.Exists(path)&&System.IO.File.Exists(legacy))path=legacy;
                     bool exists=System.IO.File.Exists(path);
                     var old=GUI.backgroundColor;
                     if(exists)GUI.backgroundColor=Color.green;
@@ -244,7 +246,7 @@ public sealed class WorldStudio : EditorWindow {
                             EditorSceneManager.OpenScene(path);EditorApplication.ExecuteMenuItem("Tools/TidevaleEdit/Smooth Map Editor");
                         }
                     }else{
-                        if(!AssetDatabase.IsValidFolder("Assets/WorldRegions"))AssetDatabase.CreateFolder("Assets","WorldRegions");
+                        if(!AssetDatabase.IsValidFolder("Assets/Game/World/Regions"))AssetDatabase.CreateFolder("Assets/Game/World","Regions");
                         if(fill==8)LandGenerator.GenerateNew(path,worldSeed,biome,waterLevel,paths,scenery);
                         else TidevaleBrush.NewRegion(path,fill);
                     }

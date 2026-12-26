@@ -8,7 +8,7 @@ using System.IO;
 
 namespace Era.TidevaleEdit {
 public static class TidevaleEditBuilder {
- const string Root="Assets/TidevaleEdit/";
+ const string Root="Assets/Game/World/TidevaleEdit/";
  [System.Serializable] class Prop { public string n; public int x,y; public float w,b,h; }
  [System.Serializable] class World { public int W,H; public string[] names; public int[] ids,wet,paths; public Prop[] props,anchors; }
  static GameObject Node(string n,Transform parent,Vector3 at){

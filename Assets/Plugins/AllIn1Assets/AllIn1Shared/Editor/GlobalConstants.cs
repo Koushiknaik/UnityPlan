@@ -16,7 +16,7 @@ namespace AllIn1Assets
 		public const string FOLDER_NAME_MATERIALS = "Materials";
 		public const string FOLDER_NAME_SCRIPTS = "Scripts";
 		public const string FOLDER_NAME_ALLIN1_SHARED = "AllIn1Shared";
-		public const string FOLDER_NAME_EXPORTS = "AllIn1Exports";
+		public const string FOLDER_NAME_EXPORTS = "Game/Art/AllIn1Exports";
 
 		//The customer manuals. Pages keep the paths they had on the old GitBook site
 		public const string URL_DOCS_SITE = "https://docs.seasidegamestudios.com";

@@ -8,7 +8,7 @@ internal static class RoomKit {
     public static readonly string[] Items={"Bed","Table","Chair","Shelf","Rug","Chest","Plant","Counter","Lamp","Chamber","Console","Elixirs","Produce","Forge","Anvil","First Aid"};
     public static readonly string[] Styles={"Cottage","Inn","Shop","Empty","Research","Library","Clinic","Smithy","Guild"};
     public static readonly string[] Floors={"Oak boards","Walnut","Flagstone","Research steel","Ivory marble","Terracotta","Meadow","Sand","Basalt"};
-    const string Root="Assets/TidevaleEdit/";
+    const string Root="Assets/Game/World/TidevaleEdit/";
     public static GameObject Node(string name,Transform parent,float x=0,float y=0){
         var go=new GameObject(name);
         go.transform.SetParent(parent,false);

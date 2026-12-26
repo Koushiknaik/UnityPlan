@@ -6,7 +6,7 @@ namespace Era.TidevaleEdit {
 internal static class PaintedArt {
     internal static readonly string[] Plants={"oak","pine","maple","pink","willow","birch","frost","palm","bush","poppy","iris","daisy","rock","granite","cinder","crystal"};
     internal static readonly string[] Buildings={"Cottage","Inn","Shop","Research","Library","Clinic","Smithy","Guild","Coastal","Lodge","Pavilion","Wizard","Existing doorway"};
-    const string Dir="Assets/TidevaleEdit/Painted/";
+    const string Dir="Assets/Game/World/TidevaleEdit/Painted/";
     static readonly Dictionary<string,PaintedSheet> sheets=new Dictionary<string,PaintedSheet>();
     public static Sprite Prop(string key)=>Get("Wildwood",System.Array.IndexOf(Plants,key),Plants,4,4);
     public static Sprite Front(int index)=>Get("Village",index,Buildings,4,3);

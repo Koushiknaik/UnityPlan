@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace Era.TidevaleEdit {
 internal static class TidevaleTiles {
-    public const string Root="Assets/TidevaleEdit/";
+    public const string Root="Assets/Game/World/TidevaleEdit/";
     public static readonly string[] Keys={"sea","water","grass","pine","gold","stone","sand","path","plaza","bridge","crop","vertical","lava","basalt","ash","snow","marsh","badlands","meadow","dunes","highland"};
     public static readonly string[] Labels={"Deep sea","Water","Grass","Forest","Autumn","Stone","Sand","Path","Plaza","Bridge H","Crops","Bridge V","Lava","Basalt","Ash","Snow","Marsh","Badlands","Meadow","Dunes","Highland"};
     public static TidevaleTerrain Read(int i) => AssetDatabase.LoadAssetAtPath<TidevaleTerrain>(Root+"Tiles/"+Labels[i]+".asset");
@@ -26,7 +26,7 @@ internal static class TidevaleTiles {
         imp.SaveAndReimport();
         var tex=AssetDatabase.LoadAssetAtPath<Texture2D>(file);
         if(tex.width!=1024||tex.height!=1024)throw new System.Exception("Set CoastTiles texture resolution to 1024.");
-        if(!AssetDatabase.IsValidFolder(Root+"Tiles"))AssetDatabase.CreateFolder("Assets/TidevaleEdit","Tiles");
+        if(!AssetDatabase.IsValidFolder(Root+"Tiles"))AssetDatabase.CreateFolder("Assets/Game/World/TidevaleEdit","Tiles");
         var arr=new TidevaleTerrain[Keys.Length];
         var masks=new List<int>();
         for(int m=0;m<256;m++)if(Canon(m)==m)masks.Add(m);

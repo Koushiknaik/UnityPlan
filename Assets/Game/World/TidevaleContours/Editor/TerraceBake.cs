@@ -6,7 +6,7 @@ using System;
 namespace TidevaleContours {
 internal static class TerraceBake {
     const int Samples=40;
-    internal const string Dir="Assets/TidevaleContours/";
+    internal const string Dir="Assets/Game/World/TidevaleContours/";
     [Serializable] internal class Node {
         public Vector2 p,n;
         public int segment;
