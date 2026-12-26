@@ -19,23 +19,9 @@ public sealed class ValleyMenu : MonoBehaviour
     bool modal;
 
     TamerMenuArt art;
-    Image hero, pet;
+    float opened;
+    Vector2 target;
     AudioSource click;
-
-    Image Actor(string label,float x,float h)
-    {
-        var go=new GameObject(label,typeof(RectTransform),typeof(Image));
-        go.layer=gameObject.layer;
-        var actor=go.GetComponent<Image>();
-        actor.raycastTarget=false;
-        actor.preserveAspect=true;
-        var rt=actor.rectTransform;
-        rt.SetParent(backdrop,false);
-        rt.anchorMin=rt.anchorMax=new Vector2(x,.196f);
-        rt.pivot=new Vector2(.5f,0);
-        rt.sizeDelta=new Vector2(h,h);
-        return actor;
-    }
 
     void Style(Transform parent,string path,Sprite face,string caption,bool dark=false)
     {
@@ -84,11 +70,6 @@ public sealed class ValleyMenu : MonoBehaviour
         art=Resources.Load<TamerMenuArt>("TamerMenuArt");
         if(art)
         {
-            hero=Actor("Adventurer",.665f,450);
-            pet=Actor("Slime",.786f,132);
-            Style(actions,"New Demo",art.accept,"NEW DEMO",true);
-            Style(actions,"Continue Demo",art.choice,"CONTINUE DEMO");
-            Style(actions,"Quit",art.action,"QUIT");
             var box=prompt.GetComponent<Image>();
             box.sprite=art.royal;
             box.type=Image.Type.Sliced;
@@ -103,6 +84,18 @@ public sealed class ValleyMenu : MonoBehaviour
                 });
         }
         canvasRect = (RectTransform)transform;
+        opened=Time.unscaledTime;
+        var fxObject=new GameObject("Starfall",typeof(RectTransform),typeof(CanvasRenderer));
+        fxObject.layer=gameObject.layer;
+        var fxRect=(RectTransform)fxObject.transform;
+        fxRect.SetParent(backdrop,false);
+        fxRect.anchorMin=Vector2.zero;
+        fxRect.anchorMax=Vector2.one;
+        fxRect.offsetMin=fxRect.offsetMax=Vector2.zero;
+        var fx=fxObject.AddComponent<MoonlitEncounter>();
+        fx.raycastTarget=false;
+        fx.bond=new Vector2(1155f/1672,450f/941);
+        fx.rune=new Vector2(1222f/1672,294f/941);
         group = actions.gameObject.AddComponent<CanvasGroup>();
         foreach(var button in GetComponentsInChildren<Button>(true))
             if (!button.GetComponent<Era.Hud.TamerPress>()) button.gameObject.AddComponent<Era.Hud.TamerPress>();
@@ -116,8 +109,8 @@ public sealed class ValleyMenu : MonoBehaviour
             var shine=crest.gameObject.AddComponent<Era.Hud.TamerGlint>();
             shine.enabled=false;
             shine.star=spark;
-            shine.sparkleAnchor=new Vector2(.50f,.76f);
-            shine.diameter=106;
+            shine.sparkleAnchor=new Vector2(.50f,.846f);
+            shine.diameter=68;
             shine.enabled=true;
         }
         lights = new Image[fireflies];
@@ -139,27 +132,32 @@ public sealed class ValleyMenu : MonoBehaviour
         safe = Screen.safeArea;
         size = canvasRect.rect.size;
         if (size.x<=0 || size.y<=0) return;
-        float aspect=1672f/941f;
+        var sprite=backdrop.GetComponent<Image>().sprite;
+        float aspect=sprite ? sprite.rect.width/sprite.rect.height : 1672f/941f;
         float width = Mathf.Max(size.x, size.y*aspect);
         backdrop.sizeDelta = new Vector2(width,width/aspect);
-        // Keep the companions visible on wide screens.
-        backdrop.anchoredPosition = Vector2.up * (backdrop.sizeDelta.y-size.y)*.04f;
+        // Protect the point of contact when the background is cropped on tablets.
+        backdrop.anchoredPosition = new Vector2((size.x-width)*.18f,0);
         float inset = safe.xMin*size.x/Mathf.Max(1,Screen.width);
         float scale = Mathf.Min(size.y/1080f, (size.x-inset)/1920f);
         actions.localScale = Vector3.one * scale;
-        actions.anchoredPosition = new Vector2(inset+(size.x-inset)*.221f,0);
+        target = new Vector2(inset+(size.x-inset)*.221f,0);
+        actions.anchoredPosition=target;
         prompt.localScale = Vector3.one*Mathf.Min(1,size.x*.92f/1000f);
     }
 
     void LateUpdate()
     {
         if (safe!=Screen.safeArea || size!=canvasRect.rect.size) Fit();
-        if(art)
+        float elapsed=Time.unscaledTime-opened;
+        float entry=Mathf.SmoothStep(0,1,elapsed/.65f);
+        if (elapsed<1 || group.alpha<1)
         {
-            float h=Mathf.Min(backdrop.rect.height,canvasRect.rect.height*1.24f);
-            art.Animate(hero,art.adventurer,h*.415f,8);
-            art.Animate(pet,art.slime,h*.12f,6);
+            group.alpha=entry;
+            actions.anchoredPosition=target-Vector2.up*((1-entry)*32);
         }
+        float zoom=1f+.011f*(1-Mathf.Cos(elapsed*.26f));
+        backdrop.localScale=new Vector3(zoom,zoom,1);
         bool open = prompt.gameObject.activeInHierarchy;
         if (open!=modal)
         {
