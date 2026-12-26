@@ -102,7 +102,7 @@ internal sealed class FlowPaint {
                     double weight=f[biomeId];
                     if(weight<.001)continue;
                     total+=weight;
-                    int sample=sheet.Sample(biomeId-22,x+(int)((l-.5)*7),y+(int)((r-.5)*8));
+                    int sample=sheet.Ground(biomeId-22,x,y);
                     tint=mix(tint,sample,weight/total);
                 }
                 if(total>0){

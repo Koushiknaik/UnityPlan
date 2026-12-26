@@ -13,7 +13,16 @@ internal static class TidevaleTiles {
             if((bits&(1<<i))==0 || (bits&(1<<((i+1)%4)))==0)bits &= ~(16<<i);
         return bits;
     }
-    public static TidevaleTerrain[] Prepare(){
+    static void FillGround(Texture2D sheet,TidevaleFlow.BiomeSheet art,int face){
+        var data=new Color32[96*96];
+        for(int y=0;y<96;y++)for(int x=0;x<96;x++){
+            int rgb=art.TilePixel(face,x,95-y);
+            data[y*96+x]=new Color32((byte)(rgb>>16),(byte)(rgb>>8),(byte)rgb,255);
+        }
+        sheet.SetPixels32(data);sheet.Apply();
+        EditorUtility.SetDirty(sheet);
+    }
+    public static TidevaleTerrain[] Prepare(bool refreshGround=false){
         string file=Root+"CoastTiles.png";
         var imp=(TextureImporter)AssetImporter.GetAtPath(file);
         if(imp==null)throw new System.Exception("Keep TidevaleEdit inside Assets.");
@@ -33,7 +42,20 @@ internal static class TidevaleTiles {
         for(int m=0;m<256;m++)if(Canon(m)==m)masks.Add(m);
         for(int k=0;k<arr.Length;k++){
             arr[k]=Read(k);
-            if(arr[k])continue;
+            if(arr[k]){
+                // Update the generated subasset in place to retain tile and sprite GUIDs.
+                if(refreshGround&&k>=21&&arr[k].kind==k+1){
+                    var parts=arr[k].variants;
+                    if(parts!=null&&parts.Length==16&&parts[0]){
+                        var existing=parts[0].texture;
+                        if(existing&&existing.name==Keys[k]&&existing.isReadable&&existing.width==96&&existing.height==96&&
+                            AssetDatabase.GetAssetPath(existing)==AssetDatabase.GetAssetPath(arr[k]))
+                            FillGround(existing,art,k-21);
+                        else Debug.LogWarning("Skipped custom texture on "+Labels[k],arr[k]);
+                    }
+                }
+                continue;
+            }
             var tile=ScriptableObject.CreateInstance<TidevaleTerrain>();
             // 12 is reserved for empty cells in existing Flow patch saves.
             tile.kind=k<12?k:k+1;
@@ -41,16 +63,11 @@ internal static class TidevaleTiles {
             string path=Root+"Tiles/"+Labels[k]+".asset";
             AssetDatabase.CreateAsset(tile,path);
             if(k>=21){
-                // Four by four source tiles mirror across an eight-cell period.
+                // Retain the original sixteen sprite slots for existing palettes.
                 const int size=24;
                 var sheet=new Texture2D(96,96,TextureFormat.RGBA32,false);
                 sheet.name=Keys[k];sheet.filterMode=FilterMode.Point;
-                var data=new Color32[96*96];
-                for(int y=0;y<96;y++)for(int x=0;x<96;x++){
-                    int rgb=art.Sample(k-21,x,95-y);
-                    data[y*96+x]=new Color32((byte)(rgb>>16),(byte)(rgb>>8),(byte)rgb,255);
-                }
-                sheet.SetPixels32(data);sheet.Apply();
+                FillGround(sheet,art,k-21);
                 AssetDatabase.AddObjectToAsset(sheet,tile);
                 tile.variants=new Sprite[16];
                 for(int j=0;j<16;j++){

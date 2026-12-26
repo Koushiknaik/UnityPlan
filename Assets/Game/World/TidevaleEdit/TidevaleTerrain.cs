@@ -40,9 +40,8 @@ public sealed class TidevaleTerrain : TileBase {
             }
         }
         if(kind>=22 && variants!=null && variants.Length==16){
-            int x=p.x&7,y=p.y&7;
-            data.sprite=variants[(x<4?x:7-x)+4*(y<4?y:7-y)];
-            data.transform=Matrix4x4.Scale(new Vector3(x<4?1:-1,y<4?1:-1,1));
+            data.sprite=variants[(p.x&3)+4*(p.y&3)];
+            data.transform=Matrix4x4.identity;
             data.flags=TileFlags.LockAll;data.color=Color.white;
             data.colliderType=kind>=26&&kind<=28?Tile.ColliderType.Grid:Tile.ColliderType.None;
             return;

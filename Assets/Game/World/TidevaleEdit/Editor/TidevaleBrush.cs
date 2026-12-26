@@ -285,7 +285,13 @@ public sealed class TidevaleBrush : EditorWindow {
     [MenuItem("Tools/TidevaleEdit/Prepare Biomes")]
     static void PrepareBiomes(){
         if(EditorApplication.isPlayingOrWillChangePlaymode)return;
-        TidevaleTiles.Prepare();
+        TidevaleTiles.Prepare(true);
+        foreach(var map in Object.FindObjectsByType<Tilemap>(FindObjectsSortMode.None)){
+            if(map.TryGetComponent<TidevaleSurface>(out var surface)){
+                map.RefreshAllTiles();
+                surface.RequestPreview();
+            }
+        }
         Open();
         Debug.Log("Terrain palette ready: 33 brushes. Choose Paint in the Terrain Brush.");
     }
@@ -363,7 +369,7 @@ public sealed class TidevaleBrush : EditorWindow {
         }else{
             if(System.Array.Exists(tiles,t=>!t)){
                 EditorGUILayout.HelpBox("Install missing terrain brushes once. Existing painted cells are kept.",MessageType.Info);
-                if(GUILayout.Button("Prepare tiles + new biomes"))tiles=TidevaleTiles.Prepare();
+                if(GUILayout.Button("Prepare tiles + new biomes"))tiles=TidevaleTiles.Prepare(true);
                 return;
             }
             for(int i=0;i<tiles.Length;i++){

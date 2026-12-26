@@ -14,6 +14,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
     [System.Serializable] class Patch {
         public int x,y;
         public byte[] source,png;
+        public int biomeRevision;
         [System.NonSerialized] public MeshRenderer view;
         [System.NonSerialized] public GameObject decks;
         [System.NonSerialized] public Texture2D texture,mask,climate;
@@ -511,12 +512,15 @@ public sealed class TidevaleSurface : MonoBehaviour {
                 var key=new Vector2Int(x,y);
                 if(!old.TryGetValue(key,out Patch p))p=new Patch{x=x,y=y};
                 old.Remove(key);
-                if(force||!Same(p.source,input)||p.png==null||p.png.Length==0){
+                bool needsGroundUpdate=p.biomeRevision<1 &&
+                    System.Array.Exists(input,id=>id>=22 && id<=33);
+                if(force||needsGroundUpdate||!Same(p.source,input)||p.png==null||p.png.Length==0){
                     if(background){
-                        p=new Patch{x=x,y=y,source=(byte[])input.Clone()};
+                        p=new Patch{x=x,y=y,biomeRevision=1,source=(byte[])input.Clone()};
                         work.jobs.Enqueue(p);
                     }else{
                         p.png=Encode(ref encoder,Pixels(brush,input,worldOffset,x,y,road));
+                        p.biomeRevision=1;
                         p.source=(byte[])input.Clone();
                         Release(p);
                     }
