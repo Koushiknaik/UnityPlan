@@ -6,7 +6,7 @@ using UnityEngine.UI;
 
 namespace Era.Hud
 {
-    // Keep the touch surface stationary while the visible pad follows the finger.
+    // Place the pad once per press. Only the thumb moves during a drag.
     public sealed class TamerFloatingStick : OnScreenControl, IPointerDownHandler,
         IInitializePotentialDragHandler, IDragHandler, IPointerUpHandler, IEndDragHandler, ICanvasRaycastFilter
     {
@@ -120,8 +120,6 @@ namespace Era.Hud
             float travel = Mathf.Max(1f, rim - Radius(thumb));
             Vector2 delta = point - Center(bg);
             Vector2 offset = Vector2.ClampMagnitude(delta, travel);
-            // Beyond full tilt the base slides, so reversing needs no backtracking.
-            pad.position += pad.TransformVector((Vector3)(delta - offset));
             PlaceThumb(offset);
             SendValueToControl(offset / travel);
         }
