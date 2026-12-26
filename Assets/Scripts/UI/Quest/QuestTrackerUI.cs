@@ -52,7 +52,8 @@ public class QuestTrackerUI : MonoBehaviour
         if (trackerPanel == null)
             return;
 
-        if (questManager == null ||
+        if (!Era.Hud.TamerPreferences.Tracker ||
+            questManager == null ||
             questManager.ActiveQuest == null ||
             questManager.QuestCompleted ||
             questManager.CurrentObjective == null)

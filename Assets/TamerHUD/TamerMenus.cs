@@ -1,0 +1,479 @@
+using System;
+using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
+
+namespace Era.Hud
+{
+    // A scene-local overlay. The gameplay scene and the title screen use the
+    // same settings, including when the project is started from the editor.
+    public sealed class TamerMenus : MonoBehaviour
+    {
+        enum Page { Closed, Settings, Journal, Confirm }
+        Page page;
+        TamerMenuArt art;
+        bool home, paused, leaving, history;
+        float previousScale;
+        RectTransform shade, card;
+        Rect lastSafe;
+        GameObject selection;
+        Button gear, book;
+        AudioSource clicks, menuMusic;
+        QuestManager quests;
+        ValleyMenu valley;
+        CanvasGroup inputShield;
+        bool previousInteractable;
+        int offset;
+        TMP_Text error;
+        static readonly Color32 Gold = new Color32(255,218,140,255);
+        static readonly Color32 White = new Color32(244,248,255,255);
+        static readonly Color32 Ice = new Color32(131,237,233,255);
+        static readonly Color32 Dim = new Color32(186,204,223,255);
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+        static void Listen()
+        {
+            SceneManager.sceneLoaded -= Install;
+            SceneManager.sceneLoaded += Install;
+        }
+        static void Install(Scene scene,LoadSceneMode mode)
+        {
+            if (scene.name!="village_sample" && scene.name!="MainMenu") return;
+            foreach (var root in scene.GetRootGameObjects())
+                if (root.GetComponent<TamerMenus>()) return;
+            var go=new GameObject("Tamer menus",typeof(RectTransform),typeof(Canvas),
+                typeof(CanvasScaler),typeof(GraphicRaycaster));
+            if (go.scene!=scene) SceneManager.MoveGameObjectToScene(go,scene);
+            go.AddComponent<TamerMenus>();
+        }
+        void Start()
+        {
+            art=Resources.Load<TamerMenuArt>("TamerMenuArt");
+            if (!art) { Debug.LogError("Missing Resources/TamerMenuArt"); enabled=false; return; }
+            home=gameObject.scene.name=="MainMenu";
+            var canvas=GetComponent<Canvas>();
+            canvas.renderMode=RenderMode.ScreenSpaceOverlay;
+            canvas.sortingOrder=31000;
+            var scaler=GetComponent<CanvasScaler>();
+            scaler.uiScaleMode=CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution=new Vector2(1920,1080);
+            scaler.screenMatchMode=CanvasScaler.ScreenMatchMode.Expand;
+            clicks=gameObject.AddComponent<AudioSource>();
+            clicks.playOnAwake=false;
+            if (home)
+            {
+                valley=UnityEngine.Object.FindFirstObjectByType<ValleyMenu>();
+                if (!AudioManager.Instance && art.music)
+                {
+                    menuMusic=gameObject.AddComponent<AudioSource>();
+                    menuMusic.clip=art.music;
+                    menuMusic.loop=true;
+                    menuMusic.volume=TamerPreferences.Music;
+                    menuMusic.Play();
+                }
+                gear=ButtonAt(transform,"Settings",art.socket,0,0,108,108,OpenSettings);
+                gear.GetComponentInChildren<TMP_Text>().enabled=false;
+                Picture(gear.transform,"Gear",art.gear,0,0,68,68);
+                FitGear();
+                if (valley) BindInput(valley.gameObject);
+            }
+            else
+            {
+                quests=QuestManager.Instance;
+                if (quests) quests.OnQuestUpdated+=QuestChanged;
+                foreach(var root in gameObject.scene.GetRootGameObjects())
+                {
+                    foreach(var cv in root.GetComponentsInChildren<Canvas>(true))
+                    {
+                        var main=cv.transform.Find("MainScreen");
+                        if (!main) continue;
+                        var row=main.Find("Gameplay HUD/04  Navigation/MenuHolder");
+                        if (!row) row=main.Find("MenuHolder");
+                        if (!row) continue;
+                        BindInput(cv.gameObject);
+                        gear=FindButton(row,"Menu");
+                        book=FindButton(row,"Map"); // Serialized first tile is labelled Quest.
+                        if (gear) gear.onClick.AddListener(OpenSettings);
+                        if (book) book.onClick.AddListener(OpenJournal);
+                        break;
+                    }
+                    if (gear && book) break;
+                }
+                if (!gear || !book) Debug.LogWarning("Check MainScreen/MenuHolder quest and settings bindings.");
+            }
+        }
+
+        void BindInput(GameObject root)
+        {
+            inputShield=root.GetComponent<CanvasGroup>();
+            if (!inputShield) inputShield=root.AddComponent<CanvasGroup>();
+        }
+
+        static Button FindButton(Transform row,string name)
+        {
+            var t=row.Find(name);
+            return t ? t.GetComponent<Button>() : null;
+        }
+        void FitGear()
+        {
+            lastSafe=Screen.safeArea;
+            var rt=(RectTransform)gear.transform;
+            rt.anchorMin=rt.anchorMax=new Vector2(lastSafe.xMax/Mathf.Max(1,Screen.width),
+                lastSafe.yMax/Mathf.Max(1,Screen.height));
+            rt.anchoredPosition=new Vector2(-83,-83);
+        }
+        void Update()
+        {
+            if (home && gear)
+            {
+                if (lastSafe!=Screen.safeArea) FitGear();
+                bool prompt=valley && valley.prompt && valley.prompt.gameObject.activeInHierarchy;
+                if (gear.gameObject.activeSelf==prompt) gear.gameObject.SetActive(!prompt);
+            }
+            if (leaving) return;
+#if ENABLE_INPUT_SYSTEM
+            bool back=Keyboard.current!=null && Keyboard.current.escapeKey.wasPressedThisFrame;
+#elif ENABLE_LEGACY_INPUT_MANAGER
+            bool back=Input.GetKeyDown(KeyCode.Escape);
+#else
+            bool back=false;
+#endif
+            if (back && page!=Page.Closed)
+            {
+                if (page==Page.Confirm) Show(Page.Settings);
+                else Close();
+            }
+        }
+
+        void Click()
+        {
+            if (AudioManager.Instance) AudioManager.Instance.PlaySound(SoundType.UIButton);
+            else if (art.preview) clicks.PlayOneShot(art.preview,.31f*TamerPreferences.Effects);
+        }
+        bool CanOpen()
+        {
+            return page==Page.Closed && !leaving && (home ||
+                (Time.timeScale>0 && (!DialogueUI.Instance || !DialogueUI.Instance.IsOpen) &&
+                (!ScreenTransition.Instance || !ScreenTransition.Instance.IsTransitioning)));
+        }
+        void OpenSettings() { if (CanOpen()) Show(Page.Settings); }
+        void OpenJournal()
+        {
+            if (!CanOpen()) return;
+            offset=0;
+            history=quests && quests.QuestCompleted;
+            Show(Page.Journal);
+        }
+        void QuestChanged()
+        {
+            if (page!=Page.Journal) return;
+            offset=0;
+            history=quests && quests.QuestCompleted;
+            Show(Page.Journal);
+        }
+        void Show(Page next)
+        {
+            if (page==Page.Closed)
+            {
+                selection=EventSystem.current ? EventSystem.current.currentSelectedGameObject : null;
+                if (inputShield)
+                {
+                    previousInteractable=inputShield.interactable;
+                    inputShield.interactable=false;
+                }
+                if (!home)
+                {
+                    previousScale=Time.timeScale;
+                    paused=true;
+                    Time.timeScale=0;
+                }
+                shade=Picture(transform,"Modal shade",null,0,0,0,0).rectTransform;
+                shade.anchorMin=Vector2.zero; shade.anchorMax=Vector2.one;
+                var dim=shade.GetComponent<Image>();
+                dim.color=new Color(.01f,.035f,.085f,.82f);
+                dim.raycastTarget=true;
+            }
+            if (EventSystem.current) EventSystem.current.SetSelectedGameObject(null);
+            if (card) { card.gameObject.SetActive(false); Destroy(card.gameObject); }
+            page=next;
+            bool confirm=next==Page.Confirm;
+            float h=confirm?474:780;
+            float w=confirm?882:1180;
+            card=Picture(shade,next.ToString(),art.royal,0,-22,w,h).rectTransform;
+            var title=next==Page.Settings?art.settings:confirm?art.leave:art.journalTitle;
+            var banner=Picture(card,"Title",title,0,h/2-9,confirm?614:656,139);
+            var glint=banner.gameObject.AddComponent<TamerGlint>();
+            glint.enabled=false; glint.star=art.gleam; glint.enabled=true;
+            if (confirm) Confirm();
+            else
+            {
+                ButtonAt(card,"Close",art.action,472,316,155,63,Close);
+                if (page==Page.Settings) Settings();
+                else Journal();
+            }
+        }
+
+        void Resume()
+        {
+            if (inputShield && page!=Page.Closed) inputShield.interactable=previousInteractable;
+            if (paused) { Time.timeScale=previousScale; paused=false; }
+        }
+        void Close()
+        {
+            if (leaving) return;
+            PlayerPrefs.Save();
+            if (shade) { shade.gameObject.SetActive(false); Destroy(shade.gameObject); }
+            shade=null; card=null;
+            Resume();
+            page=Page.Closed;
+            if (EventSystem.current) EventSystem.current.SetSelectedGameObject(selection);
+        }
+        void OnApplicationPause(bool pausedByOS) { if (pausedByOS) PlayerPrefs.Save(); }
+        void OnDisable()
+        {
+            if (quests) quests.OnQuestUpdated-=QuestChanged;
+            if (gear) gear.onClick.RemoveListener(OpenSettings);
+            if (book) book.onClick.RemoveListener(OpenJournal);
+            Resume();
+        }
+
+        void Settings()
+        {
+            var sound=Picture(card,"Sound",art.inset,0,117,1090,317).transform;
+            TextAt(sound,"Audio",-345,115,300,48,32,Gold);
+            ButtonAt(sound,TamerPreferences.Muted?"Unmute":"Mute all",art.action,379,111,231,60,()=>
+            {
+                TamerPreferences.SetMute(!TamerPreferences.Muted);
+                Show(Page.Settings);
+            });
+            Volume(sound,"Master",46,TamerPreferences.Master,TamerPreferences.SetMaster);
+            Volume(sound,"Music",-31,TamerPreferences.Music,v=>
+            {
+                TamerPreferences.SetMusic(v);
+                if (menuMusic) menuMusic.volume=v;
+            });
+            Volume(sound,"Effects",-108,TamerPreferences.Effects,TamerPreferences.SetEffects);
+            var options=Picture(card,"Preferences",art.inset,0,-143,1090,167).transform;
+            TextAt(options,"Frame rate",-345,36,300,46,28,White);
+            int[] caps={0,30,60,90};
+            for(int i=0;i<caps.Length;i++)
+            {
+                int value=caps[i];
+                ButtonAt(options,value==0?"Auto":value.ToString(),TamerPreferences.Frames==value?art.choice:art.action,
+                    -83+i*165,36,153,61,()=>{TamerPreferences.SetFrames(value);Show(Page.Settings);});
+            }
+            TextAt(options,"Quest tracker",-345,-37,300,46,28,White);
+            ButtonAt(options,TamerPreferences.Tracker?"Shown":"Hidden",TamerPreferences.Tracker?art.choice:art.action,
+                -44,-37,231,58,()=>{ TamerPreferences.SetTracker(!TamerPreferences.Tracker); Show(Page.Settings); });
+            ButtonAt(options,"Test sound",art.action,325,-37,264,58,()=>{});
+            ButtonAt(card,"Reset settings",art.action,-351,-299,303,78,()=>
+            {
+                TamerPreferences.SetMaster(1);
+                TamerPreferences.SetMusic(.236f);
+                TamerPreferences.SetEffects(.8f);
+                TamerPreferences.SetMute(false);
+                TamerPreferences.SetTracker(true);
+                TamerPreferences.SetFrames(0);
+                if (menuMusic) menuMusic.volume=TamerPreferences.Music;
+                Show(Page.Settings);
+            });
+            if (!home) ButtonAt(card,"Return to menu",art.danger,0,-299,324,78,()=>Show(Page.Confirm));
+            ButtonAt(card,home?"Done":"Resume",art.accept,351,-299,303,78,Close);
+        }
+
+        void Volume(Transform parent,string name,float y,float value,Action<float> changed)
+        {
+            TextAt(parent,name,-345,y,300,48,28,White);
+            var number=TextAt(parent,Percent(value),441,y,116,48,26,Ice,TextAlignmentOptions.Center);
+            var hit=Picture(parent,name+" slider",null,91,y,536,72);
+            hit.color=Color.clear;
+            hit.raycastTarget=true;
+            Picture(hit.transform,"Rail",art.cell,0,0,484,24);
+            var bar=Picture(hit.transform,"Fill",null,0,0,476,10);
+            bar.color=new Color32(61,213,219,255);
+            bar.rectTransform.pivot=new Vector2(0,.5f);
+            bar.rectTransform.anchoredPosition=new Vector2(-238,0);
+            var handleArea=CreateRect("Travel",hit.transform,0,0,476,56);
+            var thumb=Picture(handleArea,"Thumb",art.thumb,0,0,56,0);
+            var slider=hit.gameObject.AddComponent<Slider>();
+            slider.targetGraphic=thumb;
+            slider.transition=Selectable.Transition.None;
+            slider.handleRect=thumb.rectTransform;
+            slider.SetValueWithoutNotify(value);
+            bar.rectTransform.sizeDelta=new Vector2(476*value,10);
+            slider.onValueChanged.AddListener(v=>
+            {
+                bar.rectTransform.sizeDelta=new Vector2(476*v,10);
+                number.text=Percent(v);
+                changed(v);
+            });
+        }
+        static string Percent(float v) => Mathf.RoundToInt(v*100)+"%";
+
+        void Confirm()
+        {
+            TextAt(card,"Save your progress and return to the main menu?",0,80,776,85,33,White,TextAlignmentOptions.Center);
+            error=TextAt(card,"Choose Continue Demo to pick up where you left off.",0,-9,758,86,25,Dim,TextAlignmentOptions.Center);
+            ButtonAt(card,"Cancel",art.action,-183,-141,318,82,()=>Show(Page.Settings));
+            ButtonAt(card,"Save and return",art.accept,183,-141,346,82,ReturnToMenu);
+        }
+        void ReturnToMenu()
+        {
+            if (leaving) return;
+            if (!Application.CanStreamedLevelBeLoaded("MainMenu"))
+            {
+                error.text="MainMenu is missing from the build. Your game is still open.";
+                return;
+            }
+            var save=SaveManager.Instance;
+            if (!save || !save.TrySaveForMenu())
+            {
+                error.text="Could not save. Stay in game and try again after loading or a transition finishes.";
+                return;
+            }
+            try
+            {
+                PlayerPrefs.Save();
+                leaving=true;
+                var load=SceneManager.LoadSceneAsync("MainMenu",LoadSceneMode.Single);
+                if (load==null) throw new InvalidOperationException("MainMenu could not load");
+                if (AudioManager.Instance) AudioManager.Instance.StopAllSounds();
+                // Keep gameplay frozen while the next scene loads. OnDisable
+                // restores the previous time scale as this overlay is unloaded.
+            }
+            catch(Exception e)
+            {
+                leaving=false;
+                error.text="Your game was saved, but the menu could not open. Please retry.";
+                Debug.LogException(e);
+            }
+        }
+
+        void Journal()
+        {
+            ButtonAt(card,"Current quest",history?art.action:art.choice,-280,221,492,76,()=>
+            { history=false;offset=0;Show(Page.Journal); });
+            ButtonAt(card,"Completed",history?art.choice:art.action,280,221,492,76,()=>
+            { history=true;offset=0;Show(Page.Journal); });
+            if (!quests) { Empty("Quest information is unavailable."); return; }
+            if (history)
+            {
+                var list=new List<QuestData>(quests.CompletedQuests());
+                if (list.Count==0) { Empty("You haven’t completed a quest yet."); return; }
+                offset=Mathf.Clamp(offset,0,list.Count-1);
+                var complete=list[offset];
+                QuestCard(complete,"Completed",complete.description,1f,"All objectives complete");
+                Pager(list.Count,"Quest");
+                return;
+            }
+            var quest=quests.ActiveQuest;
+            var objective=quests.CurrentObjective;
+            if (!quest || quests.QuestCompleted || objective==null)
+            {
+                Empty("No active quest. Check Completed for your past adventures.");
+                return;
+            }
+            int current=quests.CurrentObjectiveIndex;
+            offset=Mathf.Clamp(offset,0,current);
+            int index=current-offset;
+            var step=quest.objectives[index];
+            int total=quest.objectives.Count;
+            int required=Mathf.Max(1,step.requiredAmount);
+            int progress=offset==0?Mathf.Clamp(quests.CurrentProgress,0,required):required;
+            string status=offset==0?"Current objective":"Completed objective";
+            QuestCard(quest,step.objectiveName,step.tutorialInstruction,
+                (current+Mathf.Clamp01((float)quests.CurrentProgress/Mathf.Max(1,objective.requiredAmount)))/total,
+                status+"   "+(index+1)+" / "+total+"      •      "+progress+" / "+required);
+            ButtonAt(card,"Previous",art.action,-335,-296,270,72,()=>{offset++;Show(Page.Journal);}).interactable=index>0;
+            ButtonAt(card,"Current",art.choice,0,-296,270,72,()=>{offset=0;Show(Page.Journal);}).interactable=offset>0;
+            ButtonAt(card,"Next",art.action,335,-296,270,72,()=>{offset--;Show(Page.Journal);}).interactable=offset>0;
+        }
+        void Empty(string message)
+        {
+            Picture(card,"Scroll",art.scroll,0,29,132,132);
+            TextAt(card,message,0,-118,892,135,32,Dim,TextAlignmentOptions.Center);
+        }
+        void QuestCard(QuestData data,string title,string detail,float fraction,string status)
+        {
+            Picture(card,"Journal page",art.inset,0,-31,1050,383);
+            Picture(card,"Scroll",art.scroll,-422,75,115,115);
+            TextAt(card,data.questName,-2,103,688,56,36,Gold);
+            TextAt(card,status,-2,48,688,44,25,Ice);
+            Picture(card,"Progress track",art.cell,0,-10,922,22);
+            var fill=Picture(card,"Quest progress",null,0,-10,910,9);
+            fill.color=Ice;
+            fill.rectTransform.pivot=new Vector2(0,.5f);
+            fill.rectTransform.anchoredPosition=new Vector2(-455,-10);
+            fill.rectTransform.sizeDelta=new Vector2(910*Mathf.Clamp01(fraction),9);
+            TextAt(card,title,0,-77,910,54,34,White);
+            TextAt(card,detail??"",0,-153,910,88,27,Dim);
+        }
+        void Pager(int count,string name)
+        {
+            ButtonAt(card,"Previous",art.action,-335,-296,270,72,()=>{offset--;Show(Page.Journal);}).interactable=offset>0;
+            TextAt(card,name+" "+(offset+1)+" / "+count,0,-296,290,72,26,Gold,TextAlignmentOptions.Center);
+            ButtonAt(card,"Next",art.action,335,-296,270,72,()=>{offset++;Show(Page.Journal);}).interactable=offset<count-1;
+        }
+
+        static RectTransform CreateRect(string name,Transform parent,float x,float y,float w,float h)
+        {
+            var go=new GameObject(name,typeof(RectTransform));
+            go.layer=parent.gameObject.layer;
+            var rt=(RectTransform)go.transform;
+            rt.SetParent(parent,false);
+            rt.anchorMin=rt.anchorMax=rt.pivot=Vector2.one*.5f;
+            rt.sizeDelta=new Vector2(w,h);
+            rt.anchoredPosition=new Vector2(x,y);
+            return rt;
+        }
+        static Image Picture(Transform parent,string name,Sprite sprite,float x,float y,float w,float h)
+        {
+            var image=CreateRect(name,parent,x,y,w,h).gameObject.AddComponent<Image>();
+            image.sprite=sprite;
+            image.raycastTarget=false;
+            if (sprite && sprite.border.sqrMagnitude>0) image.type=Image.Type.Sliced;
+            else image.preserveAspect=sprite!=null;
+            return image;
+        }
+        static TMP_Text TextAt(Transform parent,string content,float x,float y,float width,float height,
+            float size,Color32 ink,TextAlignmentOptions align=TextAlignmentOptions.Left)
+        {
+            var label=CreateRect("Caption",parent,x,y,width,height).gameObject.AddComponent<TextMeshProUGUI>();
+            label.raycastTarget=false;
+            label.text=content;
+            label.alignment=align;
+            label.color=ink;
+            label.fontSize=size;
+            label.enableAutoSizing=true;
+            label.fontSizeMin=size*.68f;
+            label.fontSizeMax=size;
+            label.overflowMode=TextOverflowModes.Ellipsis;
+            return label;
+        }
+        Button ButtonAt(Transform parent,string text,Sprite sprite,float x,float y,float w,float h,
+            Action action,bool sound=true)
+        {
+            var image=Picture(parent,text,sprite,x,y,w,h);
+            image.raycastTarget=true;
+            var button=image.gameObject.AddComponent<Button>();
+            button.targetGraphic=image;
+            image.gameObject.AddComponent<TamerPress>();
+            var label=TextAt(image.transform,text,0,0,w-26,h-10,27,
+                sprite==art.accept?new Color32(59,32,12,255):White,TextAlignmentOptions.Center);
+            label.fontStyle=FontStyles.Bold;
+            button.onClick.AddListener(()=>
+            {
+                if (leaving) return;
+                if (sound) Click();
+                action();
+            });
+            return button;
+        }
+    }
+}

@@ -441,6 +441,15 @@ public class QuestManager : MonoBehaviour
             completedQuestIDs.Contains(quest.questID);
     }
 
+    public IEnumerable<QuestData> CompletedQuests()
+    {
+        if (IsQuestCompleted(startingQuest)) yield return startingQuest;
+        if (additionalQuests == null) yield break;
+        var seen = new HashSet<QuestData> { startingQuest };
+        foreach (var quest in additionalQuests)
+            if (IsQuestCompleted(quest) && seen.Add(quest)) yield return quest;
+    }
+
     private QuestData ResolveQuest(string questID)
     {
         QuestData result = null;

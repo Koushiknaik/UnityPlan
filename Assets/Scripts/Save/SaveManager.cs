@@ -500,6 +500,19 @@ evolutionDatabase == null ||
         };
     }
 
+    public bool TrySaveForMenu()
+    {
+        // SaveGame can defer a save during a transition. Never carry a prior
+        // success into this request or unload the scene on a deferred save.
+        if (isLoading || isSaving || !isInitialized || evolutionRestorePending ||
+            (ScreenTransition.Instance && ScreenTransition.Instance.IsTransitioning))
+            return false;
+
+        lastSaveSuccessful = false;
+        SaveGame();
+        return lastSaveSuccessful;
+    }
+
     public void SaveGame()
     {
         if (!isInitialized ||
