@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e68c82532143c409856a23888d7e2a, type: 3}
+  m_Name: Cinderkit_Card
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Cinderkit Card
+  description: Reconstruct Cinderkit at the Research Center before this card expires.
+  icon: {fileID: 2049684262452845757, guid: 8b680b2c970089c469cf11b8951acc5d, type: 2}
+  itemID: cinderkit_card
+  stackable: 1
+  maxStack: 9
+  groundPickupPrefab: {fileID: 8113791107615391263, guid: 4fb757ecfdd6e56448d7501325e0f186, type: 3}
+  monsterData: {fileID: 11400000, guid: 15ebd2cf91251d84381c6b8b7b76e1a3, type: 2}
+  reconstructionTime: 25
+  recoveryType: 0
+  recoveryTarget: 2
+  recoveryPercent: 0
+  itemType: 2
+  canUse: 0
+  canDiscard: 1
+  rarity: 0

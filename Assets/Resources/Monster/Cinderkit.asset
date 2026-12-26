@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba3e765d00adc694fa5d49cb61fc1ad6, type: 3}
+  m_Name: Cinderkit
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  rarity: 0
+  defense: 3
+  monsterID: cinderkit_01
+  monsterName: Cinderkit
+  description: A quick little fox that sleeps beside warm vents. Its tail flares just before it strikes.
+  icon: {fileID: 2049684262452845757, guid: 8b680b2c970089c469cf11b8951acc5d, type: 2}
+  monsterPrefab: {fileID: 5025662769889586879, guid: dba6861aa20a2ce42a720767fab27b81, type: 3}
+  monsterLevel: 1
+  maxHealth: 44
+  damage: 7
+  walkSpeed: 1.25
+  runSpeed: 3.2
+  moveSpeed: 2.5
+  detectionRange: 5
+  attackRange: 1.05
+  attackCooldown: 1.15
+  attackImpactProgress: 0.5
+  attackPreparationProgress: 0.2
+  lungeStopDistance: 0.65
+  attackStyle: 0
+  lungeDistance: 2
+  patrolRadius: 3
+  patrolWaitTime: 2
+  monsterCardPrefab: {fileID: 8113791107615391263, guid: 4fb757ecfdd6e56448d7501325e0f186, type: 3}
+  monsterCardItem: {fileID: 11400000, guid: 226e62db5490e6644a5131ca16f98941, type: 2}
+  cardLifetime: 90
+  materialDropTable: []
+  displaySprite: {fileID: 2049684262452845757, guid: 8b680b2c970089c469cf11b8951acc5d, type: 2}
+  displayBackground: {fileID: 21300000, guid: 05d9b1c595a9db54fa27aa66ff8ab44b, type: 3}
+  element: 1
+  monsterType: Beast
+  growthRank: C
+  speed: 12
+  criticalChance: 8
+  criticalDamage: 150
+  maxLevel: 40
+  requiredExperience: 50
+  skillDescription: Ember Fang, Flare Bolt, Cinder Veil and Wildfire Ring
+  learnableSkills:
+  - skillData: {fileID: 11400000, guid: 1b60d4753d1a7b049b34cc2ccc7cea84, type: 2}
+    requiredMonsterLevel: 1
+  - skillData: {fileID: 11400000, guid: c984e73b11aa7c24c838b6041f92a2f2, type: 2}
+    requiredMonsterLevel: 3
+  - skillData: {fileID: 11400000, guid: c4191f78e50e2624eb5e265c011dcf3e, type: 2}
+    requiredMonsterLevel: 5
+  - skillData: {fileID: 11400000, guid: f11bce867221f714c94f509cc2aa526b, type: 2}
+    requiredMonsterLevel: 7
+  companionPrefab: {fileID: 5648672558063374536, guid: 5af548021a812a34c813d5976e0a1918, type: 3}
+  evolutionPaths: []
+  wildStatGrowthPercent: 10
