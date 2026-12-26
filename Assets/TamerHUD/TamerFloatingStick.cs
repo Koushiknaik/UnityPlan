@@ -48,7 +48,9 @@ namespace Era.Hud
                 rect.SetParent(main, false);
                 rect.SetAsFirstSibling();
                 rect.anchorMin = Vector2.zero;
-                rect.anchorMax = Vector2.one;
+                // Only new presses in the lower-left quarter can start movement.
+                // Unity keeps sending drags to the original pointer outside this rect.
+                rect.anchorMax = new Vector2(.5f, .5f);
                 rect.offsetMin = rect.offsetMax = Vector2.zero;
                 var hit = go.AddComponent<Image>();
                 hit.color = Color.clear;
