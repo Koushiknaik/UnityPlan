@@ -217,7 +217,7 @@ namespace Era.Hud
             target.sprite = sprite;
             target.type = sprite.border.sqrMagnitude > 0 ? Image.Type.Sliced : Image.Type.Simple;
             target.pixelsPerUnitMultiplier = 1;
-            target.preserveAspect = false;
+            target.preserveAspect = target.type == Image.Type.Simple;
             target.useSpriteMesh = false;
             target.fillCenter = true;
             target.color = Color.white;
@@ -352,8 +352,10 @@ namespace Era.Hud
             if (!label) return;
             var image=Decoration(target.parent,"Title artwork");
             Paint(image,Artwork("Laurel"));
-            Place(image.rectTransform,0,y,width,104);
-            Place(label.rectTransform,0,y-39,width*.66f,44);
+            float height = 104f;
+            float bannerWidth = Mathf.Min(width,height*image.sprite.rect.width/image.sprite.rect.height);
+            Place(image.rectTransform,0,y,bannerWidth,height);
+            Place(label.rectTransform,0,y-39,bannerWidth*.665f,44);
             Undo.RecordObject(label,Action);
             label.alignment=TextAlignmentOptions.Center;
             label.enableAutoSizing=true;
@@ -454,13 +456,29 @@ namespace Era.Hud
                     if (role=="Accept" || role=="Choice" ||
                         (role=="Action" && image.GetComponent<Button>() && image.GetComponentInChildren<TextMeshProUGUI>(true) && image.rectTransform.sizeDelta.x>=140))
                     {
-                        string name=role=="Accept" ? "Golden" : "Lapis";
-                        Paint(image,Artwork(name));
+                        // Reserve a full jewel at both ends. Narrow and icon-bearing
+                        // controls use the compact nine-slice at its original proportions.
+                        Rect box = image.rectTransform.rect;
+                        bool wide = box.height > 0 && box.width >= 4.45f*box.height &&
+                            node.childCount==1 && !node.GetComponentInParent<LayoutGroup>(true);
+                        if (wide)
+                        {
+                            Paint(image,Artwork(role=="Accept" ? "Golden" : "Lapis"));
+                            // Sprite is 200 PPU. Match the horizontal cap scale to
+                            // the rendered height, including the canvas reference PPU.
+                            var canvasScaler = canvas.GetComponent<CanvasScaler>();
+                            float reference = canvasScaler ? canvasScaler.referencePixelsPerUnit : 100f;
+                            image.pixelsPerUnitMultiplier = image.sprite.rect.height * reference /
+                                (box.height * image.sprite.pixelsPerUnit);
+                            Finish(image);
+                        }
+                        else Paint(image,sprite);
                         var label=image.GetComponentInChildren<TextMeshProUGUI>(true);
                         if (label && label.transform.parent==node && node.childCount==1)
                         {
                             Undo.RecordObject(label,Action);
-                            label.margin=new Vector4(12,0,12,0);
+                            float inset=wide ? box.height*1.02f : 10f;
+                            label.margin=new Vector4(inset,0,inset,0);
                             label.enableAutoSizing=true;
                             label.fontSizeMin=14;
                             label.fontSizeMax=Mathf.Clamp(label.fontSize,20,30);

@@ -58,6 +58,17 @@ namespace Era.Hud
                 var body=Need(panel,"QuestHolder");
                 Place(body,TL,26,-73,456,154);
                 Label(Need(body,"Text (TMP) (2)"),22,120,400,28,20,Gold);
+                // Apply the same fit to installations that already have the HUD.
+                foreach (var image in hud.GetComponentsInChildren<Image>(true))
+                {
+                    if (!image.sprite || image.type != Image.Type.Simple || image.preserveAspect) continue;
+                    string path = AssetDatabase.GetAssetPath(image.sprite);
+                    if (!path.StartsWith(Art,StringComparison.Ordinal) ||
+                        path==Art+"Track.png" || path==Art+"Xp.png" || path==Art+"Journey.png") continue;
+                    Undo.RecordObject(image,Action);
+                    image.preserveAspect = true;
+                    PrefabUtility.RecordPrefabInstancePropertyModifications(image);
+                }
                 TamerScreenTheme.Navigation(canvas);
                 if (full) TamerScreenTheme.Apply(canvas);
                 Undo.FlushUndoRecordObjects();
@@ -155,7 +166,7 @@ namespace Era.Hud
                 image.fillOrigin = (int)Image.OriginHorizontal.Left;
             }
             image.useSpriteMesh = false;
-            image.preserveAspect = false;
+            image.preserveAspect = !filled && asset!="Track" && asset!="Xp" && asset!="Journey";
             image.color = Color.white;
             image.SetAllDirty();
             PrefabUtility.RecordPrefabInstancePropertyModifications(image);

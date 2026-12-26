@@ -22,6 +22,10 @@ public sealed class ValleyMenu : MonoBehaviour
         group = actions.gameObject.AddComponent<CanvasGroup>();
         foreach(var button in GetComponentsInChildren<Button>(true))
             if (!button.GetComponent<Era.Hud.TamerPress>()) button.gameObject.AddComponent<Era.Hud.TamerPress>();
+        foreach (var img in actions.GetComponentsInChildren<Image>(true))
+            if (img.type==Image.Type.Simple && img.sprite) img.preserveAspect=true;
+        foreach (var img in prompt.GetComponentsInChildren<Image>(true))
+            if (img.type==Image.Type.Simple && img.sprite) img.preserveAspect=true;
         var crest=actions.Find("Title");
         if (crest && !crest.GetComponent<Era.Hud.TamerGlint>())
         {
