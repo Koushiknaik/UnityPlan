@@ -273,6 +273,156 @@ namespace Era.Hud
             }
         }
 
+        static Sprite Artwork(string key)
+        {
+            var art=AssetDatabase.LoadAssetAtPath<Sprite>(Folder+key+".png");
+            if (!art) throw new InvalidOperationException("Missing artwork: "+key);
+            return art;
+        }
+
+        static void Accent(Transform node,float size)
+        {
+            var glow=node.GetComponent<TamerGlint>();
+            if (!glow) glow=Undo.AddComponent<TamerGlint>(node.gameObject);
+            Undo.RecordObject(glow,Action);
+            glow.star=Artwork("Gleam");
+            glow.diameter=size;
+            Finish(glow);
+        }
+
+        static void Place(RectTransform rt,float x,float y,float width,float height)
+        {
+            Undo.RecordObject(rt,Action);
+            rt.anchorMin=rt.anchorMax=rt.pivot=new Vector2(.5f,1);
+            rt.sizeDelta=new Vector2(width,height);
+            rt.anchoredPosition=new Vector2(x,y);
+            Finish(rt);
+        }
+
+        static Image Decoration(Transform parent,string name)
+        {
+            var child=parent.Find(name);
+            if (child) return child.GetComponent<Image>();
+            var go=new GameObject(name,typeof(RectTransform),typeof(CanvasRenderer),typeof(Image),typeof(LayoutElement));
+            go.layer=parent.gameObject.layer;
+            Undo.RegisterCreatedObjectUndo(go,Action);
+            Undo.SetTransformParent(go.transform,parent,Action);
+            go.transform.localScale=Vector3.one;
+            go.transform.localRotation=Quaternion.identity;
+            go.GetComponent<LayoutElement>().ignoreLayout=true;
+            go.transform.SetAsFirstSibling();
+            var image=go.GetComponent<Image>();
+            image.raycastTarget=false;
+            return image;
+        }
+
+        static void Banner(Transform root,string path,string art,float w,float h,float y)
+        {
+            var host=Child(root,path);
+            if (!host) { Debug.LogWarning("Missing title "+path,root); return; }
+            var label=host.GetComponentInChildren<TextMeshProUGUI>(true);
+            if (!label) return;
+            Image image=host.GetComponent<Image>();
+            if (!image) image=Decoration(host,"Title artwork");
+            Paint(image,Artwork(art));
+            var rt=image.rectTransform;
+            if (art=="Monsters")
+            {
+                Undo.RecordObject(rt,Action);
+                rt.sizeDelta=new Vector2(w,h);
+                Finish(rt);
+            }
+            else Place(rt,0,y,w,h);
+            Undo.RecordObject(label,Action);
+            label.enabled=false;
+            Finish(label);
+            if (art=="Reconstruction" && host.Find("Image") is Transform badge)
+            {
+                var old=badge.GetComponent<Image>();
+                if (old) { Undo.RecordObject(old,Action); old.enabled=false; Finish(old); }
+            }
+            Accent(rt,h*.39f);
+        }
+
+        static void LiveHeading(Transform root,string path,float width,float y)
+        {
+            var target=Child(root,path);
+            if (!target) return;
+            var label=target.GetComponent<TextMeshProUGUI>();
+            if (!label) return;
+            var image=Decoration(target.parent,"Title artwork");
+            Paint(image,Artwork("Laurel"));
+            Place(image.rectTransform,0,y,width,104);
+            Place(label.rectTransform,0,y-39,width*.66f,44);
+            Undo.RecordObject(label,Action);
+            label.alignment=TextAlignmentOptions.Center;
+            label.enableAutoSizing=true;
+            label.fontSizeMin=15;
+            label.fontSizeMax=31;
+            label.margin=Vector4.zero;
+            Finish(label);
+            Accent(image.transform,34);
+        }
+
+        static void Polish(Transform root,string key)
+        {
+            switch (key)
+            {
+                case "Invotory": Banner(root,"Frame/Heading","Inventory",526,128,80); break;
+                case "MonsterContener": Banner(root,"Title","Monsters",369,91,0); break;
+                case "MonsterReconstructionPanel": Banner(root,"Frame/Heading","Reconstruction",806,144,18); break;
+                case "EvolutionUI": Banner(root,"Background/Frame/Tittle","Evolution",740,132,73); break;
+                case "CombatTacticsPanel": Banner(root,"Image/Title","Tactics",382,73,10); break;
+                case "DeathPanel": Banner(root,"Image (1)","Defeat",804,196,-299); break;
+                case "Conformation": LiveHeading(root,"Confromation/Text (TMP) (1)",498,39); break;
+                case "EvolutionResultUI": LiveHeading(root,"ResultPanel/TittleText",578,42); break;
+                case "TargetSelection":
+                    var heading=Child(root,"Image/Image");
+                    if (heading && heading.TryGetComponent<Image>(out var header))
+                    {
+                        Paint(header,Artwork("Laurel"));
+                        var title=header.GetComponentInChildren<TextMeshProUGUI>(true);
+                        if (title)
+                        {
+                            Undo.RecordObject(title,Action);
+                            title.text="Select Target";
+                            title.alignment=TextAlignmentOptions.Center;
+                            title.fontSizeMax=22;
+                            title.fontSizeMin=14;
+                            title.enableAutoSizing=true;
+                            Place(title.rectTransform,0,-25,216,30);
+                            Finish(title);
+                        }
+                        Accent(header.transform,25);
+                    }
+                    break;
+            }
+            if (key=="CompanionSkillWheel") return;
+            foreach (var button in root.GetComponentsInChildren<Button>(true))
+            {
+                if (button.GetComponentInParent<ScrollRect>(true) || button.GetComponent<TamerPress>()) continue;
+                Undo.AddComponent<TamerPress>(button.gameObject);
+            }
+        }
+
+        public static void Navigation(Transform canvas)
+        {
+            var menu=canvas.Find("MainScreen/Gameplay HUD/04  Navigation/MenuHolder");
+            if (!menu) return;
+            string[] names={"Map","Map (1)","Map (2)","Map (3)","Menu"};
+            string[] assets={"Scroll","Bestiary","Bag","Atlas","Gear"};
+            for (int i=0;i<names.Length;i++)
+            {
+                var obj=menu.Find(names[i]+"/Image");
+                if (!obj || !obj.TryGetComponent<Image>(out var img)) continue;
+                Paint(img,Artwork(assets[i]));
+                float d=i==4?68:56;
+                Place(img.rectTransform,0,i==4?-11:-6,d,d);
+                if (!obj.parent.GetComponent<TamerPress>() && obj.parent.GetComponent<Button>())
+                    Undo.AddComponent<TamerPress>(obj.parent.gameObject);
+            }
+        }
+
         public static void Apply(Transform canvas)
         {
             var art = new Dictionary<string,Sprite>();
@@ -301,7 +451,23 @@ namespace Era.Hud
                         if (!sprite) throw new InvalidOperationException("Missing UI sprite " + role);
                         art.Add(role,sprite);
                     }
-                    Paint(image,sprite);
+                    if (role=="Accept" || role=="Choice" ||
+                        (role=="Action" && image.GetComponent<Button>() && image.GetComponentInChildren<TextMeshProUGUI>(true) && image.rectTransform.sizeDelta.x>=140))
+                    {
+                        string name=role=="Accept" ? "Golden" : "Lapis";
+                        Paint(image,Artwork(name));
+                        var label=image.GetComponentInChildren<TextMeshProUGUI>(true);
+                        if (label && label.transform.parent==node && node.childCount==1)
+                        {
+                            Undo.RecordObject(label,Action);
+                            label.margin=new Vector4(12,0,12,0);
+                            label.enableAutoSizing=true;
+                            label.fontSizeMin=14;
+                            label.fontSizeMax=Mathf.Clamp(label.fontSize,20,30);
+                            Finish(label);
+                        }
+                    }
+                    else Paint(image,sprite);
                     if (role=="Accept") primary.Add(node);
                     if (role=="Wheel")
                     {
@@ -316,6 +482,7 @@ namespace Era.Hud
                     count++;
                 }
                 Typography(root,primary);
+                Polish(root,key);
                 screens++;
             }
             var scalerCanvas = canvas.GetComponent<Canvas>();
@@ -325,7 +492,7 @@ namespace Era.Hud
                 scalerCanvas.pixelPerfect = true;
                 Finish(scalerCanvas);
             }
-            Debug.Log($"Full UI applied to {screens}/{Panels.Count} screen groups and {count} images. Skipped {missing} objects. Save the scene to keep these changes.",canvas);
+            Debug.Log($"Winged UI applied to {screens}/{Panels.Count} screen groups and {count} images. Skipped {missing} objects. Save the scene to keep these changes.",canvas);
         }
     }
 }

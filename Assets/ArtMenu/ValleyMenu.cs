@@ -20,6 +20,18 @@ public sealed class ValleyMenu : MonoBehaviour
     {
         canvasRect = (RectTransform)transform;
         group = actions.gameObject.AddComponent<CanvasGroup>();
+        foreach(var button in GetComponentsInChildren<Button>(true))
+            if (!button.GetComponent<Era.Hud.TamerPress>()) button.gameObject.AddComponent<Era.Hud.TamerPress>();
+        var crest=actions.Find("Title");
+        if (crest && !crest.GetComponent<Era.Hud.TamerGlint>())
+        {
+            var shine=crest.gameObject.AddComponent<Era.Hud.TamerGlint>();
+            shine.enabled=false;
+            shine.star=spark;
+            shine.sparkleAnchor=new Vector2(.50f,.76f);
+            shine.diameter=106;
+            shine.enabled=true;
+        }
         lights = new Image[fireflies];
         for (int i=0; i<lights.Length; ++i)
         {

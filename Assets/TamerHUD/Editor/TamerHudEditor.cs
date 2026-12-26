@@ -53,12 +53,18 @@ namespace Era.Hud
                 if (!full || !existing || !existing.enabled || !existing.sprite ||
                     AssetDatabase.GetAssetPath(existing.sprite) != Art + "Journal.png")
                     Upgrade(canvas,hud);
+                var panel=Need(hud,"02  Quest journal/Questimage/GameObject");
+                Label(Need(panel,"Title/Heading"),80,22,348,42,27,Gold,TextAlignmentOptions.Center);
+                var body=Need(panel,"QuestHolder");
+                Place(body,TL,26,-73,456,154);
+                Label(Need(body,"Text (TMP) (2)"),22,120,400,28,20,Gold);
+                TamerScreenTheme.Navigation(canvas);
                 if (full) TamerScreenTheme.Apply(canvas);
                 Undo.FlushUndoRecordObjects();
                 Undo.CollapseUndoOperations(group);
                 EditorSceneManager.MarkSceneDirty(scene);
                 Selection.activeGameObject = main.Find(RootName).gameObject;
-                if (!full) Debug.Log("Gameplay HUD v2 applied. Preview in Game view, then save or Undo.");
+                if (!full) Debug.Log("Winged HUD applied. Preview in Game view, then save or Undo.");
             }
             catch (Exception e)
             {
