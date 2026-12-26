@@ -36,23 +36,18 @@ namespace Era.Hud
             }
             var canvas = candidates[0].transform;
             var main = Need(canvas, "MainScreen");
-            if (main.Find(RootName))
-            {
-                Selection.activeGameObject = main.Find(RootName).gameObject;
-                Debug.Log("Gameplay HUD is already installed. Existing layout kept.");
-                return;
-            }
             Undo.IncrementCurrentGroup();
             int group = Undo.GetCurrentGroup();
             Undo.SetCurrentGroupName(Action);
             try
             {
-                Build(canvas, main);
+                if (!main.Find(RootName)) Build(canvas, main);
+                Upgrade(canvas, Need(main,RootName));
                 Undo.FlushUndoRecordObjects();
                 Undo.CollapseUndoOperations(group);
                 EditorSceneManager.MarkSceneDirty(scene);
                 Selection.activeGameObject = main.Find(RootName).gameObject;
-                Debug.Log("Gameplay HUD applied. Preview in Game view, then save or Undo.");
+                Debug.Log("Gameplay HUD v2 applied. Preview in Game view, then save or Undo.");
             }
             catch (Exception e)
             {
@@ -124,37 +119,149 @@ namespace Era.Hud
             PrefabUtility.RecordPrefabInstancePropertyModifications(label);
         }
 
-        static void Enamel(RectTransform host,bool journal)
+        const string Art = "Assets/TamerHUD/Art/";
+
+        static Image Skin(RectTransform rt,string asset,bool filled=false)
         {
-            var old = host.GetComponent<Image>();
-            if (old)
+            var sprite = AssetDatabase.LoadAssetAtPath<Sprite>(Art + asset + ".png");
+            if (!sprite) throw new InvalidOperationException("Sprite import missing for " + asset);
+            var image = rt.GetComponent<Image>();
+            if (!image) throw new InvalidOperationException("Missing Image on " + rt.name);
+            Undo.RecordObject(image,Action);
+            image.enabled = true;
+            image.overrideSprite = null;
+            image.sprite = sprite;
+            image.type = filled ? Image.Type.Filled : Image.Type.Simple;
+            if (filled)
             {
-                Undo.RecordObject(old,Action);
-                old.enabled = false;
-                PrefabUtility.RecordPrefabInstancePropertyModifications(old);
+                image.fillMethod = Image.FillMethod.Horizontal;
+                image.fillOrigin = (int)Image.OriginHorizontal.Left;
             }
-            var bg = Group(host,"Enamel");
-            bg.SetAsFirstSibling();
-            var plate = Undo.AddComponent<TamerHudPlate>(bg.gameObject);
-            Undo.RecordObject(plate,Action);
-            plate.raycastTarget = false;
-            plate.journal = journal;
-            plate.SetVerticesDirty();
+            image.useSpriteMesh = false;
+            image.preserveAspect = false;
+            image.color = Color.white;
+            image.SetAllDirty();
+            PrefabUtility.RecordPrefabInstancePropertyModifications(image);
+            return image;
         }
 
-        static void Journal(RectTransform quest)
+        static void Hide(RectTransform parent,string name)
         {
-            Place(quest,TL,38,-204,494,236);
+            var t = parent.Find(name);
+            if (!t || !t.gameObject.activeSelf) return;
+            Undo.RecordObject(t.gameObject,Action);
+            t.gameObject.SetActive(false);
+        }
+
+        static void Bar(RectTransform player,string name,float y,string sprite)
+        {
+            var holder = Need(player,name);
+            Place(holder,TL,170,-y,372,42);
+            var bar = Need(holder,"Health Bar");
+            Place(bar,TL,0,0,372,42);
+            var track = Need(bar,"BGFIller");
+            Skin(track,"Track");
+            Place(track,TL,0,0,372,42);
+            var fill = Need(bar,"Filler");
+            Skin(fill,sprite,true);
+            Place(fill,TL,8,-7,356,28);
+            Place(Need(bar,"Icon"),TL,-14,2,46,46);
+            Label(bar.GetComponentInChildren<TMP_Text>(true).rectTransform,38,2,300,38,24,Cream,TextAlignmentOptions.Center);
+        }
+
+        static void Upgrade(Transform canvas,RectTransform root)
+        {
+            var player = Need(root,"01  Player and XP/BG");
+            Hide(player,"Enamel");
+            Skin(player,"Vitals").raycastTarget = false;
+            Place(player,TL,38,-28,554,158);
+            Hide(player,"Saprator");
+            Hide(player,"Saprator (1)");
+            Place(Need(player,"Image"),TL,-13,10,184,178);
+            Label(Need(player,"Player Level"),172,4,100,36,27,Gold,TextAlignmentOptions.Center);
+            Label(Need(player,"PlayerName"),285,4,245,36,29,Cream);
+            Bar(player,"Heath",47,"Life");
+            Bar(player,"Stamina",98,"Energy");
+
+            var quest = Need(root,"02  Quest journal/Questimage");
             var panel = Need(quest,"GameObject");
-            Enamel(panel,true);
-            var title = Need(panel,"Title");
-            Label(Need(title,"Heading"),76,8,390,43,29,Gold);
+            Hide(panel,"Enamel");
+            Skin(panel,"Journal").raycastTarget = false;
+            Place(quest,TL,38,-204,508,240);
+            Hide(Need(panel,"Title"),"Exptnatinarly mark bg");
+            Label(Need(panel,"Title/Heading"),68,10,410,44,29,Gold);
             var body = Need(panel,"QuestHolder");
-            Place(body,TL,24,-70,446,152);
-            Label(Need(body,"Quest Title"),0,0,350,38,29,Cream);
-            Label(Need(body,"Text (TMP) (1)"),354,0,92,38,27,Ice,TextAlignmentOptions.Right);
-            Label(Need(body,"Text (TMP)"),0,40,446,82,23,new Color32(213,234,237,255),TextAlignmentOptions.TopLeft,true);
-            Label(Need(body,"Text (TMP) (2)"),0,124,446,26,20,Gold,TextAlignmentOptions.Left);
+            Place(body,TL,26,-69,456,156);
+            Label(Need(body,"Quest Title"),0,0,354,40,30,Cream);
+            Label(Need(body,"Text (TMP) (1)"),359,0,97,40,28,Ice,TextAlignmentOptions.Right);
+            Label(Need(body,"Text (TMP)"),0,44,456,82,24,new Color32(222,239,245,255),TextAlignmentOptions.TopLeft,true);
+            Label(Need(body,"Text (TMP) (2)"),0,124,456,28,21,Gold);
+
+            var xp = Need(root,"01  Player and XP/Exp Bar");
+            Place(xp,new Vector2(.5f,0),0,20,772,44);
+            var track = Need(xp,"Frame");
+            Skin(track,"Journey");
+            Place(track,TL,0,0,772,44);
+            Undo.RegisterFullObjectHierarchyUndo(xp.gameObject,Action);
+            track.SetAsFirstSibling();
+            var mask = Need(xp,"Masking");
+            Place(mask,TL,14,-9,744,26);
+            Skin(mask,"Xp");
+            var clip = mask.GetComponent<Mask>();
+            if (clip) { Undo.RecordObject(clip,Action); clip.showMaskGraphic = false; }
+            var fill = Need(mask,"Filler");
+            Skin(fill,"Xp",true);
+            Place(fill,TL,0,0,744,26);
+            Label(Need(xp,"Text (TMP)"),236,2,300,40,23,Cream,TextAlignmentOptions.Center);
+            Label(Need(xp,"Text (TMP) (1)"),40,1,78,42,21,Cream,TextAlignmentOptions.Center);
+
+            foreach (var name in new[]{"Coin Holder","Gem Holder"})
+            {
+                var pill = Need(root,"03  Currency/"+name);
+                Skin(pill,"Wallet");
+                Place(pill,new Vector2(.5f,1),name=="Coin Holder"?-111:111,-24,210,58);
+                Label(Need(pill,"Text (TMP)"),49,6,112,46,25,Cream,TextAlignmentOptions.Center);
+            }
+            var menu = Need(root,"04  Navigation/MenuHolder");
+            foreach (RectTransform tile in menu)
+            {
+                if (!tile.GetComponent<Button>()) continue;
+                Skin(tile,"Menu");
+                var caption = tile.GetComponentInChildren<TMP_Text>(true);
+                if (caption) Label(caption.rectTransform,4,59,87,26,21,Cream,TextAlignmentOptions.Center);
+                var icon = tile.Find("Image") as RectTransform;
+                if (icon) Place(icon,TL,caption?23:19,caption?-10:-17,caption?49:57,caption?49:57);
+            }
+            var map = Need(root,"04  Navigation/MiniMap");
+            var ring = Need(map,"Srouding");
+            Skin(ring,"Compass");
+            Place(ring,Vector2.one*.5f,0,0,300,300);
+            Place(Need(map,"Plus"),Vector2.zero,13,13,62,62);
+            Place(Need(map,"Minus"),BR,-13,13,62,62);
+
+            var stick = Need(root,"05  Movement/JoystickArea/Joystikc");
+            Skin(Need(stick,"BG"),"Pad");
+            Skin(Need(stick,"Handle"),"Thumb");
+            var attack = Need(root,"06  Combat and interaction/AttackButton");
+            var plate = Need(attack,"BG ");
+            Skin(plate,"Strike").raycastTarget = true;
+            Place(plate,TL,0,0,198,198);
+            var blade = Need(attack,"Icon");
+            Skin(blade,"Blade");
+            Place(blade,TL,33,-33,132,132);
+            Hide(attack,"Frame");
+            for (int i=1;i<=3;i++)
+            {
+                var slot = (RectTransform)Need(root,"07  Companions/Slot "+i).GetChild(0);
+                Skin(Need(slot,"BG "),"Medal");
+                Label(Need(slot,"Text (TMP)"),8,47,67,21,16,Cream,TextAlignmentOptions.Center);
+            }
+            var tactics = canvas.Find("Companion tactics/CombotTaticButton") as RectTransform;
+            if (tactics)
+            {
+                Skin(tactics,"Guard");
+                Hide(tactics,"Image");
+            }
         }
 
         static void Build(Transform canvas, RectTransform main)
@@ -178,12 +285,11 @@ namespace Era.Hud
             var overlays = Group(root,"08  Skill wheel and evolution");
 
             var player = Move(Need(main,"BG"),stats,TL,40,-32,.94f);
-            Enamel(player,false);
             Label(Need(player,"Player Level"),175,0,112,38,30,Gold,TextAlignmentOptions.Center);
             Label(Need(player,"PlayerName"),294,0,240,38,28,Cream);
             var xp = Move(Need(main,"Exp Bar"),stats,new Vector2(.5f,0),0,15,.81f);
             Label(Need(xp,"Text (TMP)"),290,8,290,44,26,Cream,TextAlignmentOptions.Center);
-            Journal(Move(Need(main,"Questimage"),quests,TL,38,-204));
+            Move(Need(main,"Questimage"),quests,TL,38,-204);
 
             foreach (string name in new[]{"Coin Holder","Gem Holder"})
             {
