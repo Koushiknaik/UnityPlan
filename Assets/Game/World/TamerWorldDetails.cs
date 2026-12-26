@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.Tilemaps;
-using System.Collections.Generic;
 using Era.TidevaleEdit;
 using Era.Hud;
 
@@ -18,15 +17,14 @@ public sealed class TamerWorldDetails : MonoBehaviour
     Vector3Int center, foot;
     float stride, check, nearest=100, nextStep;
     float lastZoom,lastAspect;
-    int surface=-1, used, count;
+    int surface=-1, count;
     bool dirty=true;
     Transform pool;
-    readonly List<SpriteRenderer> boards=new List<SpriteRenderer>();
     readonly SpriteRenderer[] motes=new SpriteRenderer[44];
     readonly Vector3[] origin=new Vector3[44];
     readonly int[] kinds=new int[44];
     readonly TileBase[] tiles=new TileBase[65*65];
-    Sprite ripple,rail,leaf;
+    Sprite ripple,leaf;
     Vector2 unit;
 
     void Start()
@@ -44,10 +42,10 @@ public sealed class TamerWorldDetails : MonoBehaviour
         stream.volume=0;
         stream.loop=true;
         stream.clip=art.river;
-        ripple=Shape(0); rail=Shape(1); leaf=Shape(2);
+        ripple=Shape(0); leaf=Shape(2);
     }
 
-    // Shared small masks. Rail edges have a dark contact shadow and brass studs.
+    // Shared small masks. Bridge drawing belongs to the terrain.
     Sprite Shape(int mode)
     {
         const int n=64;
@@ -124,30 +122,10 @@ public sealed class TamerWorldDetails : MonoBehaviour
         r.transform.localScale=new Vector3(w/s.bounds.size.x,h/s.bounds.size.y,1);
         r.enabled=true;
     }
-    void Board(Sprite sprite,Vector3 pos,float w,float h,float angle,int order)
-    {
-        if(used==boards.Count)boards.Add(NewSprite("Cedar"));
-        Set(boards[used++],sprite,pos,w,h,angle,order);
-    }
-    void Deck(Vector3Int cell,Vector3 pos,int k)
-    {
-        bool across=k==9;
-        float length=across?unit.x:unit.y, width=across?unit.y:unit.x;
-        float rot=across?0:90;
-        Board(art.cedar,pos,length*1.001f,width*1.001f,rot,1);
-        for(int side=-1;side<=1;side+=2)
-        {
-            var normal=across?Vector3Int.up:Vector3Int.right;
-            if(Bridge(Kind(map.GetTile(cell+normal*side))))continue;
-            var edge=pos+(Vector3)normal*(side*width*.445f);
-            Board(rail,edge,length,width*.11f,rot,2);
-        }
-    }
-
     void Rebuild()
     {
         dirty=false;
-        used=count=0;
+        count=0;
         nearest=100;
         int ry=Mathf.Clamp(Mathf.CeilToInt(view.orthographicSize/unit.y)+4,9,32);
         int rx=Mathf.Clamp(Mathf.CeilToInt(view.orthographicSize*view.aspect/unit.x)+4,9,32);
@@ -162,7 +140,7 @@ public sealed class TamerWorldDetails : MonoBehaviour
             var cell=start+new Vector3Int(i%w,i/w,0);
             var pos=map.GetCellCenterWorld(cell);
             if(Water(k))nearest=Mathf.Min(nearest,Vector2.Distance(pos,transform.position));
-            if(Bridge(k)){if(art.cedar)Deck(cell,pos,k);continue;}
+            if(Bridge(k))continue;
             int seed=unchecked((cell.x*73856093)^(cell.y*19349663))&0x7fffffff;
             if(seed%(Water(k)||k==13?6:18)!=0)continue;
             int slot=candidates++;
@@ -175,7 +153,6 @@ public sealed class TamerWorldDetails : MonoBehaviour
             bool drift=k==3||k==4||k==19;
             Set(motes[slot],Water(k)&&slot%2==0?ripple:drift?leaf:art.gleam,pos,1,1,0,3);
         }
-        for(int i=used;i<boards.Count;i++)boards[i].enabled=false;
         for(int i=count;i<motes.Length;i++)if(motes[i])motes[i].enabled=false;
     }
 
@@ -249,7 +226,7 @@ public sealed class TamerWorldDetails : MonoBehaviour
     void OnDisable(){if(pool)pool.gameObject.SetActive(false);if(stream)stream.Stop();map=null;}
     void OnDestroy()
     {
-        foreach(var s in new[]{ripple,rail,leaf})if(s){Destroy(s.texture);Destroy(s);}
+        foreach(var s in new[]{ripple,leaf})if(s){Destroy(s.texture);Destroy(s);}
         if(pool)Destroy(pool.gameObject);
         if(stream)Destroy(stream);
     }

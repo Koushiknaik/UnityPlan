@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Tilemaps;
+using Era.TidevaleEdit;
 using System.Collections.Generic;
 #if UNITY_EDITOR
 using UnityEditor;
@@ -14,6 +15,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
         public int x,y;
         public byte[] source,png;
         [System.NonSerialized] public MeshRenderer view;
+        [System.NonSerialized] public GameObject decks;
         [System.NonSerialized] public Texture2D texture,mask;
     }
     [SerializeField,HideInInspector] List<Patch> patches=new List<Patch>();
@@ -120,8 +122,10 @@ public sealed class TidevaleSurface : MonoBehaviour {
     static void Release(Patch p){
         if(p.view){
             p.view.enabled=false;
+            if(p.decks)p.decks.SetActive(false);
             Dispose(p.view.gameObject);
             p.view=null;
+            p.decks=null;
         }
         Dispose(p.texture);p.texture=null;
         Dispose(p.mask);p.mask=null;
@@ -162,8 +166,41 @@ public sealed class TidevaleSurface : MonoBehaviour {
         foreach(var patch in patches){
             displayed.Add(patch);
             patch.view.enabled=true;
+            if(patch.decks)patch.decks.SetActive(true);
         }
         HideSource();
+    }
+    // Saved previews contain the original low resolution bridge pixels. Read
+    // their cell IDs so existing maps upgrade without a rebake or new paint.
+    void AddBridges(Patch p,MeshRenderer renderer){
+        const int stride=20, side=12, pad=4;
+        var cells=p.source;
+        if(cells==null||cells.Length!=stride*stride)return;
+        for(int y=0;y<side;y++)for(int x=0;x<side;x++){
+            // Source is stored north to south with a four-cell border.
+            int i=(pad+side-1-y)*stride+pad+x;
+            int kind=cells[i];
+            if(!CedarBridge.IsDeck(kind))continue;
+            // After a quarter turn the lower edge faces east.
+            int lower=kind==9?stride:1;
+            var face=CedarBridge.Face(!CedarBridge.IsDeck(cells[i+lower]),
+                                      !CedarBridge.IsDeck(cells[i-lower]));
+            if(!face)continue;
+            if(!p.decks){
+                p.decks=new GameObject("Cedar crossing"){hideFlags=HideFlags.HideAndDontSave};
+                p.decks.transform.SetParent(renderer.transform,false);
+                var scale=renderer.transform.localScale;
+                p.decks.transform.localScale=new Vector3(1f/scale.x,1f/scale.y,1);
+            }
+            var tile=new GameObject("Deck"){hideFlags=HideFlags.HideAndDontSave,layer=gameObject.layer};
+            tile.transform.SetParent(p.decks.transform,false);
+            tile.transform.localPosition=new Vector3(x+.5f,y+.5f,0);
+            if(kind==11)tile.transform.localRotation=Quaternion.Euler(0,0,90);
+            var sr=tile.AddComponent<SpriteRenderer>();
+            sr.sprite=face;
+            sr.sortingLayerID=renderer.sortingLayerID;
+            sr.sortingOrder=renderer.sortingOrder+1;
+        }
     }
     bool Show(Patch p,Material material){
         if(p.view&&p.texture&&p.view.sharedMaterial==material&&p.view.HasPropertyBlock()&&
@@ -216,6 +253,7 @@ public sealed class TidevaleSurface : MonoBehaviour {
             properties.SetTexture("_BiomeMasks",p.mask);
             properties.SetFloat("_HasDetail",1);
         }
+        AddBridges(p,renderer);
         renderer.SetPropertyBlock(properties);
         properties.Clear();
         return true;
@@ -245,7 +283,10 @@ public sealed class TidevaleSurface : MonoBehaviour {
         if(draft)return;
         draft=true;
         original.forceRenderingOff=false;
-        foreach(var patch in displayed)if(patch.view)patch.view.enabled=false;
+        foreach(var patch in displayed){
+            if(patch.view)patch.view.enabled=false;
+            if(patch.decks)patch.decks.SetActive(false);
+        }
     }
     void Changed(Tilemap map,Tilemap.SyncTile[] changes){
         if(map==terrain&&changes!=null&&changes.Length>0)RequestPreview();

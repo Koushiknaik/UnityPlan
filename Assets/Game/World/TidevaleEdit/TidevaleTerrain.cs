@@ -22,7 +22,23 @@ public sealed class TidevaleTerrain : TileBase {
         if(kind<=1||kind==6) return n<=1||bridge;
         return kind==7&&(n==8||bridge);
     }
+    static bool HasDeck(ITilemap map,Vector3Int cell){
+        var tile=map.GetTile(cell) as TidevaleTerrain;
+        return tile && CedarBridge.IsDeck(tile.kind);
+    }
     public override void GetTileData(Vector3Int p, ITilemap map, ref TileData data){
+        if(CedarBridge.IsDeck(kind)){
+            var lower=kind==9?Vector3Int.down:Vector3Int.right;
+            var deck=CedarBridge.Face(!HasDeck(map,p+lower),!HasDeck(map,p-lower));
+            if(deck){
+                data.sprite=deck;
+                data.transform=kind==9?Matrix4x4.identity:Matrix4x4.Rotate(Quaternion.Euler(0,0,90));
+                data.color=Color.white;
+                data.flags=TileFlags.LockAll;
+                data.colliderType=Tile.ColliderType.None;
+                return;
+            }
+        }
         if(variants==null||variants.Length<263)return;
         int m=0;
         for(int i=0;i<8;i++)
