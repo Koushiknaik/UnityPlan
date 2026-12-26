@@ -44,6 +44,9 @@ public class EvolutionResultUI : MonoBehaviour
 
     private void Awake()
     {
+        originalMonsterImage.preserveAspect = evolvedMonsterImage.preserveAspect = true;
+        Era.Hud.TamerScreenLayout.Caption(originalMonsterName,22,13);
+        Era.Hud.TamerScreenLayout.Caption(evolvedMonsterName,22,13);
         resultPanel.SetActive(false);
 
         unsummonButton.onClick.AddListener(

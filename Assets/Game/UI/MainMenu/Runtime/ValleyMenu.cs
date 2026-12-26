@@ -46,6 +46,7 @@ public sealed class ValleyMenu : MonoBehaviour
         tmp.characterSpacing=4;
         tmp.fontSizeMax=36;
         tmp.fontSizeMin=19;
+        tmp.textWrappingMode=TextWrappingModes.NoWrap;
         tmp.enableAutoSizing=true;
         tmp.raycastTarget=false;
     }
@@ -60,6 +61,7 @@ public sealed class ValleyMenu : MonoBehaviour
         label.rectTransform.sizeDelta=new Vector2(880,124);
         label.text=message;
         label.fontSize=size;
+        TamerScreenLayout.Caption(label,size,size*.7f,true);
         label.color=color;
         label.alignment=TextAlignmentOptions.Center;
         label.raycastTarget=false;
@@ -138,12 +140,16 @@ public sealed class ValleyMenu : MonoBehaviour
         backdrop.sizeDelta = new Vector2(width,width/aspect);
         // Protect the point of contact when the background is cropped on tablets.
         backdrop.anchoredPosition = new Vector2((size.x-width)*.18f,0);
-        float inset = safe.xMin*size.x/Mathf.Max(1,Screen.width);
-        float scale = Mathf.Min(size.y/1080f, (size.x-inset)/1920f);
+        Vector2 units = size/new Vector2(Mathf.Max(1,Screen.width),Mathf.Max(1,Screen.height));
+        Vector2 area = safe.size*units;
+        Vector2 center = safe.center*units-size*.5f;
+        if (area.x<=0 || area.y<=0) { area=size; center=Vector2.zero; }
+        float scale = Mathf.Min(area.y/1080f,area.x/1920f);
         actions.localScale = Vector3.one * scale;
-        target = new Vector2(inset+(size.x-inset)*.221f,0);
+        target = new Vector2((size.x-area.x)*.5f+center.x+area.x*.221f,center.y);
         actions.anchoredPosition=target;
-        prompt.localScale = Vector3.one*Mathf.Min(1,size.x*.92f/1000f);
+        prompt.anchoredPosition=center;
+        prompt.localScale = Vector3.one*Mathf.Min(1,area.x*.92f/1000f,area.y*.9f/530f);
     }
 
     void LateUpdate()
@@ -151,14 +157,14 @@ public sealed class ValleyMenu : MonoBehaviour
         if (safe!=Screen.safeArea || size!=canvasRect.rect.size) Fit();
         float elapsed=Time.unscaledTime-opened;
         float entry=Mathf.SmoothStep(0,1,elapsed/.65f);
-        if (elapsed<1 || group.alpha<1)
+        bool open = prompt.gameObject.activeInHierarchy;
+        if (elapsed<1 || open!=modal || (!open && group.alpha<1))
         {
-            group.alpha=entry;
+            group.alpha=open ? 0 : entry;
             actions.anchoredPosition=target-Vector2.up*((1-entry)*32);
         }
         float zoom=1f+.011f*(1-Mathf.Cos(elapsed*.26f));
         backdrop.localScale=new Vector3(zoom,zoom,1);
-        bool open = prompt.gameObject.activeInHierarchy;
         if (open!=modal)
         {
             modal=open;

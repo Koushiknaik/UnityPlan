@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b9a129a2561e08e499efe9a9d1a8147a, type: 3}
-  m_Name: WaterBurst - Area Delivery
+  m_Name: Wildfire Ring - Area Delivery
   m_EditorClassIdentifier: Assembly-CSharp::AreaSkillDeliveryData
   obstacleLayers:
     serializedVersion: 2
@@ -41,7 +41,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 26a3c64e249d9ea468de062604354c55, type: 3}
-  m_Name: WaterBurst - Damage Effect
+  m_Name: Wildfire Ring - Damage Effect
   m_EditorClassIdentifier: Assembly-CSharp::DamageSkillEffectData
   scale: 0
   baseAmount: 140
@@ -71,7 +71,7 @@ MonoBehaviour:
   autoMaxTargetHealthPercent: 100
   autoMinimumTargets: 1
   autoRepeatMultiplier: 0.55
-  description: Release a ring of flame that strikes nearby enemies.
+  description: Release a ring of fire that slows nearby enemies by 25% for 1.5 seconds.
   useModularRuntime: 1
   targetingProfile: {fileID: 227749125029839387}
   deliveryProfile: {fileID: -7173244650374296421}
@@ -81,6 +81,11 @@ MonoBehaviour:
     recipient: 0
     radius: 2
     includeCaster: 1
+  - effect: {fileID: 852123147163139599}
+    trigger: 1
+    recipient: 0
+    radius: 0
+    includeCaster: 0
   presentationProfile: {fileID: 7212590361321346471}
   skillType: 0
   element: 1
@@ -93,7 +98,7 @@ MonoBehaviour:
   basePowerPercent: 140
   powerIncreasePerLevel: 10
   maxSkillLevel: 5
-  animationName: Cast
+  animationName: FoxWildfireRing
   impactProgress: 0.5
   castDuration: 0.8
   lungeDistance: 2
@@ -119,7 +124,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
-  m_Name: WaterBurst - Targeting
+  m_Name: Wildfire Ring - Targeting
   m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
   aimMode: 1
   targetTeam: 0
@@ -138,9 +143,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
-  m_Name: WaterBurst - Presentation
+  m_Name: Wildfire Ring - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Cast
+  animationName: FoxWildfireRing
   castDuration: 0.8
   impactProgress: 0.5
   castVFX: {fileID: 0}
@@ -151,3 +156,25 @@ MonoBehaviour:
   castSound: {fileID: 0}
   hitSound: {fileID: 0}
   expireSound: {fileID: 0}
+--- !u!114 &852123147163139599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2d7484a576b82344b9711367a7334c9, type: 3}
+  m_Name: Wildfire Ring - Status
+  m_EditorClassIdentifier: Assembly-CSharp::StatusSkillEffectData
+  statusID: cinderkit_wildfire_ring_status
+  kind: 2
+  magnitude: -25
+  magnitudePerLevel: 0
+  duration: 1.5
+  tickInterval: 1
+  stackRule: 0
+  maxStacks: 1
+  statusIcon: {fileID: 8162195615880135165, guid: f09c44b02bfad1c43b6aeab2df6d5d75, type: 2}
+  persistentVFX: {fileID: 0}

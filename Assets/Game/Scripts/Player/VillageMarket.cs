@@ -119,6 +119,9 @@ public sealed class VillageMarket : MonoBehaviour
             (!ScreenTransition.Instance || !ScreenTransition.Instance.IsTransitioning);
     }
 
+    RectTransform marketCard;
+    Rect marketSafe;
+    Vector2 marketSize;
     void Update()
     {
         if (!bag) { Close(); return; }
@@ -129,6 +132,12 @@ public sealed class VillageMarket : MonoBehaviour
         }
         if (trading)
         {
+            if (marketCard && (marketSafe!=Screen.safeArea || marketSize!=((RectTransform)modal.transform).rect.size))
+            {
+                marketSafe=Screen.safeArea;
+                marketSize=((RectTransform)modal.transform).rect.size;
+                TamerScreenLayout.FitWindow(marketCard,Vector2.zero,92);
+            }
             if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) Close();
             return;
         }
@@ -309,7 +318,7 @@ public sealed class VillageMarket : MonoBehaviour
         var scaler = canvas.gameObject.AddComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
         scaler.referenceResolution = new Vector2(1920, 1080);
-        scaler.matchWidthOrHeight = .5f;
+        scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
         canvas.gameObject.AddComponent<GraphicRaycaster>();
         action = Tap(canvas.transform, "Mine", art.action, 0, -315, 395, 102, Interact);
         caption = action.GetComponentInChildren<TMP_Text>();
@@ -322,8 +331,9 @@ public sealed class VillageMarket : MonoBehaviour
         shade.color = new Color(.02f, .04f, .09f, .78f);
         modal = shade.gameObject;
         Transform card = Panel(shade.transform, "Lantern Market", art.royal, 0, 0, 1210, 790).transform;
-        Label(card, "Lantern Market", 0, 301, 540, 80, 48, Sun);
-        balance = Label(card, "", -390, 297, 268, 65, 32, Sun);
+        marketCard=(RectTransform)card;
+        Label(card, "Lantern Market", 0, 301, 484, 80, 48, Sun);
+        balance = Label(card, "", -401, 297, 260, 65, 32, Sun);
         Tap(card, "Close", art.action, 433, 297, 174, 70, Close);
         Tap(card, "Buy supplies", art.action, -157, 206, 290, 78, () => Switch(false));
         Tap(card, "Sell ore", art.choice, 157, 206, 290, 78, () => Switch(true));
@@ -367,7 +377,7 @@ public sealed class VillageMarket : MonoBehaviour
         return label;
     }
 
-    static Button Tap(Transform parent, string value, Sprite sprite, float x, float y, float w, float h, Action callback)
+    Button Tap(Transform parent, string value, Sprite sprite, float x, float y, float w, float h, Action callback)
     {
         var face = Panel(parent, value, sprite, x, y, w, h);
         face.raycastTarget = true;
@@ -378,7 +388,9 @@ public sealed class VillageMarket : MonoBehaviour
             AudioManager.Instance?.PlaySound(SoundType.UIButton);
             callback();
         });
-        Label(face.transform, value, 0, 0, w * .84f, h * .7f, 28, Color.white);
+        var label=Label(face.transform, value, 0, 0, w * .84f, h * .7f, 28,
+            sprite==art.accept ? new Color32(59,32,12,255) : Color.white);
+        label.textWrappingMode=TextWrappingModes.NoWrap;
         return button;
     }
 }

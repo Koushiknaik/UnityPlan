@@ -31,9 +31,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
   m_Name: Stone Eruption - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Attack
-  castDuration: 1.2
-  impactProgress: 0.5
+  animationName: GolemStoneEruption
+  castDuration: 1.25
+  impactProgress: 0.3333333
   castVFX: {fileID: 0}
   castVFXDuration: 3
   hitVFX: {fileID: 5333360942703687587, guid: a3dfab4e161b78344a3d99699f5b8168, type: 3}
@@ -63,7 +63,7 @@ MonoBehaviour:
   autoMaxTargetHealthPercent: 100
   autoMinimumTargets: 1
   autoRepeatMultiplier: 0.4
-  description: Erupts jagged stone spikes beneath an enemy, dealing heavy Earth damage to surrounding enemies.
+  description: Raise spikes beneath the target after 0.4 seconds, rooting enemies for 1 second.
   useModularRuntime: 1
   targetingProfile: {fileID: -4332647647732328877}
   deliveryProfile: {fileID: 5220832339935783915}
@@ -73,6 +73,11 @@ MonoBehaviour:
     recipient: 0
     radius: 2
     includeCaster: 1
+  - effect: {fileID: 852123147163139599}
+    trigger: 1
+    recipient: 0
+    radius: 0
+    includeCaster: 0
   presentationProfile: {fileID: -1178564949214202794}
   skillType: 0
   element: 3
@@ -85,9 +90,9 @@ MonoBehaviour:
   basePowerPercent: 100
   powerIncreasePerLevel: 10
   maxSkillLevel: 5
-  animationName: 
-  impactProgress: 0.5
-  castDuration: 0.8
+  animationName: GolemStoneEruption
+  impactProgress: 0.3333333
+  castDuration: 1.25
   lungeDistance: 2
   lungeStopDistance: 0.65
   skillVFX: {fileID: 0}
@@ -151,3 +156,25 @@ MonoBehaviour:
   startRadius: 0
   maxTargets: 0
   requireClearPath: 1
+--- !u!114 &852123147163139599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2d7484a576b82344b9711367a7334c9, type: 3}
+  m_Name: Stone Eruption - Status
+  m_EditorClassIdentifier: Assembly-CSharp::StatusSkillEffectData
+  statusID: golem_13_debuff
+  kind: 13
+  magnitude: 0
+  magnitudePerLevel: 0
+  duration: 1
+  tickInterval: 1
+  stackRule: 0
+  maxStacks: 1
+  statusIcon: {fileID: 21300000, guid: 595691bb1b206174ab094b26cba067aa, type: 3}
+  persistentVFX: {fileID: 0}

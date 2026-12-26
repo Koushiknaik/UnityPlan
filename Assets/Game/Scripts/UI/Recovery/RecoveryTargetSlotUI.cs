@@ -25,6 +25,10 @@ public class RecoveryTargetSlotUI : MonoBehaviour
         Action onUse)
     {
         targetIcon.sprite = icon;
+        targetIcon.preserveAspect = true;
+        Era.Hud.TamerScreenLayout.Caption(targetNameText,21,14);
+        Era.Hud.TamerScreenLayout.Caption(buttonText,20,14);
+        Era.Hud.TamerScreenLayout.Caption(healthText,14,10);
         targetIcon.enabled = icon != null;
 
         targetNameText.text = targetName;

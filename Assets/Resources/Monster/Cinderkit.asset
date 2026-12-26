@@ -49,7 +49,7 @@ MonoBehaviour:
   criticalDamage: 150
   maxLevel: 40
   requiredExperience: 50
-  skillDescription: Ember Fang, Flare Bolt, Cinder Veil and Wildfire Ring
+  skillDescription: Ember Fang, Flare Bolt, Cinder Veil, Wildfire Ring, Flamethrower, Sunlit Volley, Wisp Dance, Briarflame, Blue Comet, Phoenix Fall
   learnableSkills:
   - skillData: {fileID: 11400000, guid: 1b60d4753d1a7b049b34cc2ccc7cea84, type: 2}
     requiredMonsterLevel: 1
@@ -59,6 +59,18 @@ MonoBehaviour:
     requiredMonsterLevel: 5
   - skillData: {fileID: 11400000, guid: f11bce867221f714c94f509cc2aa526b, type: 2}
     requiredMonsterLevel: 7
+  - skillData: {fileID: 11400000, guid: c80fd952c0694228bbceb83daa91ece9, type: 2}
+    requiredMonsterLevel: 10
+  - skillData: {fileID: 11400000, guid: 173c3a76db2641c39288ae2a46a4b67d, type: 2}
+    requiredMonsterLevel: 13
+  - skillData: {fileID: 11400000, guid: 7a13fcc9a07c42358671fc2b14a36f38, type: 2}
+    requiredMonsterLevel: 16
+  - skillData: {fileID: 11400000, guid: db941f7fde544a6592b2bab881e6d5b6, type: 2}
+    requiredMonsterLevel: 20
+  - skillData: {fileID: 11400000, guid: 53dec28e3b7043038ecc2a633ef389f3, type: 2}
+    requiredMonsterLevel: 25
+  - skillData: {fileID: 11400000, guid: d2385cc955c54d91bc1b6e722b4dfcbc, type: 2}
+    requiredMonsterLevel: 30
   companionPrefab: {fileID: 5648672558063374536, guid: 5af548021a812a34c813d5976e0a1918, type: 3}
   evolutionPaths: []
   wildStatGrowthPercent: 10

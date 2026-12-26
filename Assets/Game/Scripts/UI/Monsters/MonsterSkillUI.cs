@@ -471,8 +471,7 @@ public class MonsterSkillUI : MonoBehaviour
 
             SetText(
                 changeSkillStatusText,
-                "Replacing: " + originalName +
-                "\nSelect an available active skill."
+                "Choose a replacement for " + originalName
             );
         }
         else

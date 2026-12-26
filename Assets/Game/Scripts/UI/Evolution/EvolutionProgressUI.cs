@@ -197,9 +197,13 @@ public class EvolutionProgressUI : MonoBehaviour
 
     private void UpdatePanelState()
     {
+        int count=evolutionManager.ActiveCount;
+        var label=toggleButton.GetComponentInChildren<TMP_Text>(true);
+        if(label) label.text="Evolution ("+count+")";
+        toggleButtonObject.SetActive(count>0 && !isExpanded);
         progressPanel.SetActive(
             isExpanded &&
-            evolutionManager.ActiveCount > 0
+            count > 0
         );
 
         if (arrowIcon != null)

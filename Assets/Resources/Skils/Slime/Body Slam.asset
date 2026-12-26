@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
   m_Name: Body Slam - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: 
+  animationName: SlimeBodySlam
   castDuration: 0.8
   impactProgress: 0.5
   castVFX: {fileID: 0}
@@ -56,7 +56,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
   m_Name: Body Slam - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Attack
+  animationName: SlimeBodySlam
   castDuration: 0.8
   impactProgress: 0.5
   castVFX: {fileID: 0}
@@ -110,7 +110,7 @@ MonoBehaviour:
   basePowerPercent: 100
   powerIncreasePerLevel: 10
   maxSkillLevel: 5
-  animationName: 
+  animationName: SlimeBodySlam
   impactProgress: 0.5
   castDuration: 0.8
   lungeDistance: 2

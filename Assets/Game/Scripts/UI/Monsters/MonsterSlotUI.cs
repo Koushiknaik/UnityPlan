@@ -37,6 +37,12 @@ public class MonsterSlotUI : MonoBehaviour
         MonsterData data = monster.monsterData;
 
         monsterIcon.sprite = data.icon;
+        monsterIcon.preserveAspect = true;
+        Era.Hud.TamerScreenLayout.Box(monsterIcon.rectTransform,0,13,128,100);
+        if (nameText) Era.Hud.TamerScreenLayout.Box(nameText.rectTransform,0,-51,146,25);
+        if (levelText) Era.Hud.TamerScreenLayout.Box(levelText.rectTransform,4,82,64,28);
+        Era.Hud.TamerScreenLayout.Caption(nameText, 21, 13);
+        Era.Hud.TamerScreenLayout.Caption(levelText, 18, 12);
         monsterIcon.enabled = data.icon != null;
 
         if (nameText != null)

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
   m_Name: Echo Bubble - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Attack
+  animationName: SlimeEchoBubble
   castDuration: 0.6
   impactProgress: 0.5
   castVFX: {fileID: 1547224259172067929, guid: 65afde1d28a21a8478859eabd39f63f1, type: 3}
@@ -119,7 +119,7 @@ MonoBehaviour:
   basePowerPercent: 86
   powerIncreasePerLevel: 9
   maxSkillLevel: 5
-  animationName: 
+  animationName: SlimeEchoBubble
   impactProgress: 0.5
   castDuration: 0.8
   lungeDistance: 2

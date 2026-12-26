@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a2d7484a576b82344b9711367a7334c9, type: 3}
-  m_Name: RockArmor - Status Effect
+  m_Name: Cinder Veil - Status Effect
   m_EditorClassIdentifier: Assembly-CSharp::StatusSkillEffectData
   statusID: cinderkit_cinder_veil
   kind: 6
@@ -32,7 +32,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
-  m_Name: RockArmor - Targeting
+  m_Name: Cinder Veil - Targeting
   m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
   aimMode: 1
   targetTeam: 1
@@ -51,7 +51,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b9a129a2561e08e499efe9a9d1a8147a, type: 3}
-  m_Name: RockArmor - Area Delivery
+  m_Name: Cinder Veil - Area Delivery
   m_EditorClassIdentifier: Assembly-CSharp::AreaSkillDeliveryData
   obstacleLayers:
     serializedVersion: 2
@@ -115,9 +115,9 @@ MonoBehaviour:
   basePowerPercent: 100
   powerIncreasePerLevel: 10
   maxSkillLevel: 5
-  animationName: Cast
-  impactProgress: 0.5
-  castDuration: 0.8
+  animationName: FoxCinderVeil
+  impactProgress: 0.4444444
+  castDuration: 0.9
   lungeDistance: 2
   lungeStopDistance: 0.65
   skillVFX: {fileID: 0}
@@ -141,11 +141,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
-  m_Name: RockArmor - Presentation
+  m_Name: Cinder Veil - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Cast
-  castDuration: 0.8
-  impactProgress: 0.5
+  animationName: FoxCinderVeil
+  castDuration: 0.9
+  impactProgress: 0.4444444
   castVFX: {fileID: 0}
   castVFXDuration: 0.1
   hitVFX: {fileID: 0}

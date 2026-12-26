@@ -56,6 +56,9 @@ public class EvolutionProgressSlotUI : MonoBehaviour
     public void Setup(EvolutionSession session)
     {
         Session = session;
+        if (monsterIcon) monsterIcon.preserveAspect = true;
+        Era.Hud.TamerScreenLayout.Caption(evolutionNameText,18,13);
+        Era.Hud.TamerScreenLayout.Caption(evolutionTimerText,17,12);
 
         if (Session == null)
             return;

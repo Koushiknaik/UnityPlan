@@ -22,6 +22,16 @@ public class InventorySlotUI : MonoBehaviour
         Action<int> onSelected)
     {
         slotIndex = index;
+        itemIcon.preserveAspect = true;
+        if (selectionHighlight && selectionHighlight.transform is RectTransform outline)
+            outline.sizeDelta = new Vector2(104,104);
+        var badge = quantityText.transform.parent as RectTransform;
+        if (badge && badge != transform)
+        {
+            Era.Hud.TamerScreenLayout.Box(badge, 20, -31, 52, 26);
+            Era.Hud.TamerScreenLayout.Box(quantityText.rectTransform, 0, 0, 46, 23);
+        }
+        Era.Hud.TamerScreenLayout.Caption(quantityText, 18, 12);
 
         slotButton.onClick.RemoveAllListeners();
 

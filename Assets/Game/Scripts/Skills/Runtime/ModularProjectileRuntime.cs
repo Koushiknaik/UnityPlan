@@ -481,6 +481,8 @@ public static class ModularProjectileRuntime
                 status,
                 level
             );
+            if (status.kind == SkillStatusKind.Stun && CombatStatus.Stunned(actor))
+                GolemCrystalFX.Dazed(skill, actor.transform, status.duration);
 
             return;
         }

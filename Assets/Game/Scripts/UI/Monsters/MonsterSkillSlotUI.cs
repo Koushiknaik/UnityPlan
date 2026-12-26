@@ -39,6 +39,7 @@ public class MonsterSkillSlotUI : MonoBehaviour
 
         if (skillIcon != null)
         {
+            skillIcon.preserveAspect = true;
             skillIcon.sprite = hasSkill
                 ? skill.skillData.skillIcon
                 : null;

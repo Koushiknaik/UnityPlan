@@ -21,6 +21,8 @@ namespace Era.Hud
         bool home, paused, leaving, history;
         float previousScale;
         RectTransform shade, card;
+        Rect windowSafe;
+        Vector2 windowSize;
         Rect lastSafe;
         GameObject selection;
         Button gear, book;
@@ -47,6 +49,11 @@ namespace Era.Hud
         static void Install(Scene scene,LoadSceneMode mode)
         {
             if (scene.name!="village_sample" && scene.name!="MainMenu") return;
+            if (scene.name=="village_sample")
+                foreach (var root in scene.GetRootGameObjects())
+                    if (root.TryGetComponent<Canvas>(out var canvas) && canvas.transform.Find("MonsterContener")
+                        && !root.GetComponent<TamerScreenLayout>())
+                        root.AddComponent<TamerScreenLayout>();
             foreach (var root in scene.GetRootGameObjects())
                 if (root.GetComponent<TamerMenus>()) return;
             var go=new GameObject("Tamer menus",typeof(RectTransform),typeof(Canvas),
@@ -146,6 +153,12 @@ namespace Era.Hud
         }
         void Update()
         {
+            if (card && shade && (windowSafe!=Screen.safeArea || windowSize!=shade.rect.size))
+            {
+                windowSafe=Screen.safeArea;
+                windowSize=shade.rect.size;
+                TamerScreenLayout.FitWindow(card,new Vector2(0,-22),145);
+            }
             if (page==Page.Profile && profileActor)
                 art.Animate(profileActor,art.portrait,350,8);
             if (home && gear)
@@ -263,6 +276,7 @@ namespace Era.Hud
             float h=confirm?474:780;
             float w=confirm?882:1180;
             card=Picture(shade,next.ToString(),art.royal,0,-22,w,h).rectTransform;
+            TamerScreenLayout.FitWindow(card, new Vector2(0,-22), 145);
             var title=next==Page.Profile?art.action:next==Page.Settings?art.settings:confirm?art.leave:art.journalTitle;
             var banner=Picture(card,"Title",title,0,h/2-9,confirm?614:656,139);
             if (next==Page.Profile)
@@ -527,6 +541,7 @@ namespace Era.Hud
             image.gameObject.AddComponent<TamerPress>();
             var label=TextAt(image.transform,text,0,0,w-26,h-10,27,
                 sprite==art.accept?new Color32(59,32,12,255):White,TextAlignmentOptions.Center);
+            label.textWrappingMode=TextWrappingModes.NoWrap;
             label.fontStyle=FontStyles.Bold;
             button.onClick.AddListener(()=>
             {

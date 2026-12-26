@@ -2129,6 +2129,8 @@ CombatStatus.Crit(this, Monster.criticalChance),
 
         animator.Play(stateHash, 0, 0f);
         animator.Update(0f);
+        GolemCrystalFX.Windup(skill, transform, lastDirection);
+        SlimeWaterFX.Windup(skill, transform);
 
         AnimatorStateInfo state =
             animator.GetCurrentAnimatorStateInfo(0);

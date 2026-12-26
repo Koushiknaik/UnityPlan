@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba3e765d00adc694fa5d49cb61fc1ad6, type: 3}
+  m_Name: Storm Slime
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  rarity: 1
+  defense: 17
+  monsterID: Slime_Storm_Monster
+  monsterName: Storm Slime
+  description: Stun nearby enemies for 0.85 seconds.
+  icon: {fileID: 6502016417741356184, guid: ad99d32841dd5b7992b5f65983c8a029, type: 3}
+  monsterPrefab: {fileID: 1790167657809010052, guid: 6eeb4e6feff65566b97b3982a03eebce, type: 3}
+  monsterLevel: 1
+  maxHealth: 125
+  damage: 10
+  walkSpeed: 1.2
+  runSpeed: 1.5
+  moveSpeed: 2
+  detectionRange: 5
+  attackRange: 1
+  attackCooldown: 1
+  attackImpactProgress: 0.5
+  attackPreparationProgress: 0.2
+  lungeStopDistance: 0.65
+  attackStyle: 1
+  lungeDistance: 1
+  patrolRadius: 3
+  patrolWaitTime: 2
+  monsterCardPrefab: {fileID: 0}
+  monsterCardItem: {fileID: 0}
+  cardLifetime: 30
+  materialDropTable:
+  - materialItem: {fileID: 11400000, guid: bdc9d1b1215550e4f83bcc1f51bbdbc6, type: 2}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 3
+  - materialItem: {fileID: 11400000, guid: d0ec16ba57d43b740ba8cb63de667e25, type: 2}
+    dropChance: 40
+    minQuantity: 1
+    maxQuantity: 2
+  - materialItem: {fileID: 11400000, guid: c084a9bf2885b434e9fcbe00034c6512, type: 2}
+    dropChance: 15
+    minQuantity: 1
+    maxQuantity: 1
+  displaySprite: {fileID: 6502016417741356184, guid: ad99d32841dd5b7992b5f65983c8a029, type: 3}
+  element: 4
+  monsterType: Beast
+  growthRank: C
+  speed: 10
+  criticalChance: 9.6
+  criticalDamage: 150
+  maxLevel: 80
+  requiredExperience: 100
+  skillDescription: Thunderclap
+  learnableSkills:
+  - skillData: {fileID: 11400000, guid: b2e374c3082c56abba6433e76acbfbe8, type: 2}
+    requiredMonsterLevel: 1
+  - skillData: {fileID: 11400000, guid: 8a1f560ff7bbc6e42b39ca422df2a9f7, type: 2}
+    requiredMonsterLevel: 1
+  - skillData: {fileID: 11400000, guid: 2b254bfd2bc77ce43bdafc90d0923fc7, type: 2}
+    requiredMonsterLevel: 2
+  - skillData: {fileID: 11400000, guid: 766963fe15367f642ae69dd050f059d1, type: 2}
+    requiredMonsterLevel: 3
+  - skillData: {fileID: 11400000, guid: 4dc57b2c9c40b8d4a82639ef6e0dd78d, type: 2}
+    requiredMonsterLevel: 5
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0000, type: 2}
+    requiredMonsterLevel: 7
+  - skillData: {fileID: 11400000, guid: 7511209259ae8384ea24bf75138255fb, type: 2}
+    requiredMonsterLevel: 10
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0001, type: 2}
+    requiredMonsterLevel: 12
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0002, type: 2}
+    requiredMonsterLevel: 16
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0003, type: 2}
+    requiredMonsterLevel: 20
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0004, type: 2}
+    requiredMonsterLevel: 25
+  companionPrefab: {fileID: 7003585354298590222, guid: 63479ad717605c149d8d4d77721496c6, type: 3}
+  evolutionPaths: []
+  wildStatGrowthPercent: 10

@@ -23,6 +23,10 @@ public class MonsterCardSlotUI : MonoBehaviour
         Action<ItemData> onSelected)
     {
         Card = card;
+        cardIcon.preserveAspect = true;
+        cardIcon.rectTransform.localScale = Vector3.one;
+        Era.Hud.TamerScreenLayout.Box(cardIcon.rectTransform,0,6,74,72);
+        Era.Hud.TamerScreenLayout.Caption(quantityText,17,12);
 
         bool hasCard = card != null && quantity > 0;
 

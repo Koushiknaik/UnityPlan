@@ -93,7 +93,7 @@ MonoBehaviour:
   autoMaxTargetHealthPercent: 91.3
   autoMinimumTargets: 1
   autoRepeatMultiplier: 1
-  description: Coats the caster in hardened stone, reducing incoming damage for 8 sec
+  description: Brace behind stone plates to reduce damage taken by 25% for 8 seconds.
   useModularRuntime: 1
   targetingProfile: {fileID: -6730728049687108431}
   deliveryProfile: {fileID: -6152873270036890202}
@@ -115,9 +115,9 @@ MonoBehaviour:
   basePowerPercent: 100
   powerIncreasePerLevel: 10
   maxSkillLevel: 5
-  animationName: 
-  impactProgress: 0.5
-  castDuration: 0.8
+  animationName: GolemStoneArmor
+  impactProgress: 0.4285714
+  castDuration: 1.1666667
   lungeDistance: 2
   lungeStopDistance: 0.65
   skillVFX: {fileID: 0}
@@ -143,9 +143,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
   m_Name: RockArmor - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Attack
-  castDuration: 0.1
-  impactProgress: 0.5
+  animationName: GolemStoneArmor
+  castDuration: 1.1666667
+  impactProgress: 0.4285714
   castVFX: {fileID: 0}
   castVFXDuration: 0.1
   hitVFX: {fileID: 0}

@@ -711,12 +711,9 @@ public class MonsterCollectionUI : MonoBehaviour
             editingParty ? "Done" : "Change Party"
         );
 
-        SetText(
-            partyInstructionText,
-            editingParty
-            ? "Select a monster, then select a party slot."
-            : ""
-        );
+        // Some layouts share the heading between the count and edit instructions.
+        if (editingParty || partyInstructionText != partyCountText)
+            SetText(partyInstructionText, editingParty ? "Choose a monster, then a slot" : "");
     }
 
     // NAVIGATION

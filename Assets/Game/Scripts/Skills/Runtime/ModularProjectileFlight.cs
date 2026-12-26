@@ -39,6 +39,8 @@ public sealed class ModularProjectileFlight : MonoBehaviour
 
         initialized = true;
         SlimeWaterFX.Flight(skill, transform);
+        GolemCrystalFX.Launch(skill, transform, direction);
+        FoxFireFX.Projectile(skill, transform);
         UpdateRotation();
     }
 
@@ -301,6 +303,7 @@ public sealed class ModularProjectileFlight : MonoBehaviour
             actor, selectedTarget, pos);
         VillageMarketData.Impact(skill, pos);
         SlimeWaterFX.Splash(skill, pos);
+        GolemCrystalFX.Shatter(skill, pos);
         ModularProjectileRuntime.SpawnVFX(skill.presentationProfile.hitVFX,
             pos, skill.presentationProfile.hitVFXDuration);
 
@@ -317,7 +320,8 @@ public sealed class ModularProjectileFlight : MonoBehaviour
     {
         if (!profile.rotateTowardsDirection)
             return;
-        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90f;
+        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+        if (!profile.spriteFacesRight) angle -= 90f;
         transform.rotation = Quaternion.Euler(0f, 0f, angle);
     }
 

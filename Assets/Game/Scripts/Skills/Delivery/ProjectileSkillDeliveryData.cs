@@ -26,6 +26,8 @@ public sealed class ProjectileSkillDeliveryData : SkillDeliveryData
     public LayerMask obstacleLayers;
 
     public bool rotateTowardsDirection;
+    [Tooltip("Use for artwork drawn along local +X. Unchecked sprites point up.")]
+    public bool spriteFacesRight;
     [Header("Projectile")]
     public GameObject projectilePrefab;
     [Min(0.01f)] public float speed = 8f;

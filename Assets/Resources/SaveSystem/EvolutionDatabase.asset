@@ -14,3 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EvolutionDatabase
   allEvolutions:
   - {fileID: 11400000, guid: 5dbfb494424d6c247954a0b96fb95eab, type: 2}
+  - {fileID: 11400000, guid: e617b2e84bb45bd2bd5b1788ff8f05b6, type: 2}
+  - {fileID: 11400000, guid: 072aaf0a0bb45e0c91736e7e829e09d0, type: 2}

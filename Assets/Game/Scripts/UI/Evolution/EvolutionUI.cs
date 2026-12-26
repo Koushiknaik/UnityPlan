@@ -506,6 +506,7 @@ public class EvolutionUI : MonoBehaviour
     private void SetImage(Image image, Sprite sprite)
     {
         image.sprite = sprite;
+        image.preserveAspect = true;
         image.enabled = sprite != null;
     }
 

@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
-  m_Name: Body Slam - Presentation
+  m_Name: Ember Fang - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: 
-  castDuration: 0.8
+  animationName: FoxEmberFang
+  castDuration: 0.7
   impactProgress: 0.5
   castVFX: {fileID: 0}
   castVFXDuration: 3
@@ -33,7 +33,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a4828297b2eddee40b5bdc161aa6de4d, type: 3}
-  m_Name: Body Slam - Movement Delivery
+  m_Name: Ember Fang - Movement Delivery
   m_EditorClassIdentifier: Assembly-CSharp::MovementSkillDeliveryData
   pattern: 0
   distance: 2
@@ -54,10 +54,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
-  m_Name: Body Slam - Presentation
+  m_Name: Ember Fang - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Cast
-  castDuration: 0.8
+  animationName: FoxEmberFang
+  castDuration: 0.7
   impactProgress: 0.5
   castVFX: {fileID: 0}
   castVFXDuration: 0.5
@@ -88,7 +88,7 @@ MonoBehaviour:
   autoMaxTargetHealthPercent: 100
   autoMinimumTargets: 1
   autoRepeatMultiplier: 0.55
-  description: Leap in with a fiery bite, then spring back.
+  description: Leap in, bite and spring back. Burns for 2 damage per second for 3 seconds.
   useModularRuntime: 1
   targetingProfile: {fileID: 3883149189766393540}
   deliveryProfile: {fileID: -6265979488631995650}
@@ -98,6 +98,11 @@ MonoBehaviour:
     recipient: 0
     radius: 2
     includeCaster: 1
+  - effect: {fileID: 852123147163139599}
+    trigger: 1
+    recipient: 0
+    radius: 0
+    includeCaster: 0
   presentationProfile: {fileID: -4117266799162863336}
   skillType: 0
   element: 1
@@ -110,9 +115,9 @@ MonoBehaviour:
   basePowerPercent: 115
   powerIncreasePerLevel: 10
   maxSkillLevel: 5
-  animationName: Cast
+  animationName: FoxEmberFang
   impactProgress: 0.5
-  castDuration: 0.8
+  castDuration: 0.7
   lungeDistance: 2
   lungeStopDistance: 0.65
   skillVFX: {fileID: 0}
@@ -136,7 +141,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 26a3c64e249d9ea468de062604354c55, type: 3}
-  m_Name: Body Slam - Damage Effect
+  m_Name: Ember Fang - Damage Effect
   m_EditorClassIdentifier: Assembly-CSharp::DamageSkillEffectData
   scale: 0
   baseAmount: 115
@@ -155,7 +160,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
-  m_Name: Body Slam - Targeting
+  m_Name: Ember Fang - Targeting
   m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
   aimMode: 1
   targetTeam: 0
@@ -164,3 +169,25 @@ MonoBehaviour:
   requiresLineOfSight: 1
   includeCaster: 0
   allowCastWithoutTarget: 1
+--- !u!114 &852123147163139599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2d7484a576b82344b9711367a7334c9, type: 3}
+  m_Name: Ember Fang - Status
+  m_EditorClassIdentifier: Assembly-CSharp::StatusSkillEffectData
+  statusID: cinderkit_ember_fang_status
+  kind: 10
+  magnitude: 2
+  magnitudePerLevel: 0
+  duration: 3
+  tickInterval: 1
+  stackRule: 0
+  maxStacks: 1
+  statusIcon: {fileID: 2229527176686279111, guid: f09c44b02bfad1c43b6aeab2df6d5d75, type: 2}
+  persistentVFX: {fileID: 0}

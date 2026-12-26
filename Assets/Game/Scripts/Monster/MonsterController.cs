@@ -1151,6 +1151,8 @@ Time.fixedDeltaTime
                     0,
                     0f
                 );
+                GolemCrystalFX.Windup(skill, transform, lastDirection);
+                SlimeWaterFX.Windup(skill, transform);
             }
         }
         if (!skill.useModularRuntime &&

@@ -27,6 +27,9 @@ public class EvolutionMonsterSlotUI : MonoBehaviour
         MonsterData data = monster.monsterData;
 
         monsterIcon.sprite = data.icon;
+        monsterIcon.preserveAspect = true;
+        Era.Hud.TamerScreenLayout.Caption(monsterNameText,20,13);
+        Era.Hud.TamerScreenLayout.Caption(starsText,18,10);
         monsterIcon.enabled = data.icon != null;
 
         monsterNameText.text = monster.nickname;

@@ -16,9 +16,9 @@ MonoBehaviour:
   defense: 25
   monsterID: Slime_Aqua_Monster
   monsterName: Aqua Slime
-  description: 
+  description: Slow nearby enemies by 40% for 3 seconds.
   icon: {fileID: 357006442158401228, guid: ac5a9de26894b8a4f878dfd0f6c2141c, type: 3}
-  monsterPrefab: {fileID: 7003585354298590222, guid: df2a56cad4f019848be3caf9dbef0dc3, type: 3}
+  monsterPrefab: {fileID: 1790167657809010052, guid: 89db37b8e3ebacc4b950a820e0bb0aef, type: 3}
   monsterLevel: 1
   maxHealth: 150
   damage: 7
@@ -52,7 +52,7 @@ MonoBehaviour:
     minQuantity: 1
     maxQuantity: 1
   displaySprite: {fileID: -4205987409791849935, guid: 94aae6d02bbb3ae4587ccd5d2fb6ff1d, type: 3}
-  element: 0
+  element: 2
   monsterType: Beast
   growthRank: C
   speed: 10
@@ -60,18 +60,30 @@ MonoBehaviour:
   criticalDamage: 150
   maxLevel: 80
   requiredExperience: 100
-  skillDescription: 
+  skillDescription: Riptide
   learnableSkills:
-  - skillData: {fileID: 11400000, guid: 2914e929e50d65d479ad0fb425baf7e7, type: 2}
+  - skillData: {fileID: 11400000, guid: 6b306ed18a0451acbe0abb82c4292b46, type: 2}
     requiredMonsterLevel: 1
-  - skillData: {fileID: 11400000, guid: 78f40a0a1bbb9dd4399c8c148eeb24b3, type: 2}
+  - skillData: {fileID: 11400000, guid: 8a1f560ff7bbc6e42b39ca422df2a9f7, type: 2}
     requiredMonsterLevel: 1
-  - skillData: {fileID: 11400000, guid: be028edf1c8925d4692bf4c0b9b58992, type: 2}
-    requiredMonsterLevel: 1
-  - skillData: {fileID: 11400000, guid: 039453f38ea5f0748aaac349f8233220, type: 2}
-    requiredMonsterLevel: 1
-  - skillData: {fileID: 11400000, guid: 3b1c29a445181654a82c632f5ca89889, type: 2}
+  - skillData: {fileID: 11400000, guid: 2b254bfd2bc77ce43bdafc90d0923fc7, type: 2}
     requiredMonsterLevel: 2
+  - skillData: {fileID: 11400000, guid: 766963fe15367f642ae69dd050f059d1, type: 2}
+    requiredMonsterLevel: 3
+  - skillData: {fileID: 11400000, guid: 4dc57b2c9c40b8d4a82639ef6e0dd78d, type: 2}
+    requiredMonsterLevel: 5
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0000, type: 2}
+    requiredMonsterLevel: 7
+  - skillData: {fileID: 11400000, guid: 7511209259ae8384ea24bf75138255fb, type: 2}
+    requiredMonsterLevel: 10
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0001, type: 2}
+    requiredMonsterLevel: 12
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0002, type: 2}
+    requiredMonsterLevel: 16
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0003, type: 2}
+    requiredMonsterLevel: 20
+  - skillData: {fileID: 11400000, guid: d73626ac081843d288e82a941b5a0004, type: 2}
+    requiredMonsterLevel: 25
   companionPrefab: {fileID: 7003585354298590222, guid: df2a56cad4f019848be3caf9dbef0dc3, type: 3}
   evolutionPaths: []
   wildStatGrowthPercent: 10

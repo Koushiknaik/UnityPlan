@@ -4,7 +4,7 @@ using UnityEngine;
 // One unlit, vertex-coloured mesh per spell. No physics or per-droplet objects.
 public sealed class SlimeWaterFX : MonoBehaviour
 {
-    enum Shape { Volley, Lance, Echo, Crescent, Burst, Pool, Spring, Ward }
+    enum Shape { Volley, Lance, Echo, Crescent, Burst, Pool, Spring, Ward, Charge, Storm, Briar, Tide }
     Shape shape;
     Transform target;
     Mesh mesh;
@@ -22,18 +22,35 @@ public sealed class SlimeWaterFX : MonoBehaviour
     static readonly Color Deep = new Color(.05f,.23f,.92f);
     const float Tau = 2 * Mathf.PI;
 
+    static readonly Color Gold = new Color(1,.77f,.16f);
+    static readonly Color Mint = new Color(.2f,1,.59f);
+
+    public static void Windup(MonsterSkillData skill, Transform caster)
+    {
+        if (!skill || string.IsNullOrEmpty(skill.skillID)) return;
+        string id = skill.skillID;
+        if (!id.StartsWith("slime_",System.StringComparison.Ordinal) && id != "bubble_shot" && id != "healing_droplet") return;
+        Color ink = id == "slime_storm_pulse" ? Gold :
+            id == "slime_jade_pulse" || id == "healing_droplet" ? Mint :
+            id == "slime_echo_bubble" ? Violet : Aqua;
+        float hit = Mathf.Max(.1f,skill.RuntimeCastDuration*skill.RuntimeImpactProgress);
+        Create(Shape.Charge,caster.position,caster,hit,id=="slime_bodyslam" ? .54f : .84f,ink);
+        if (id=="slime_bodyslam") Create(Shape.Ward,caster.position,caster,skill.RuntimeCastDuration,.5f,Ice);
+    }
+
     public static void Flight(MonsterSkillData skill, Transform missile)
     {
         Shape kind;
         switch (skill.skillID)
         {
+            case "bubble_shot": case "healing_droplet":
             case "slime_bubble_volley": kind = Shape.Volley; break;
             case "slime_torrent_lance": kind = Shape.Lance; break;
             case "slime_echo_bubble": kind = Shape.Echo; break;
             case "slime_tide_crescent": kind = Shape.Crescent; break;
             default: return;
         }
-        var fx = Create(kind, missile.position, missile, 0, 1, kind == Shape.Echo ? Violet : Aqua);
+        var fx = Create(kind, missile.position, missile, 0, 1, skill.skillID == "healing_droplet" ? Mint : kind == Shape.Echo ? Violet : Aqua);
         if (!fx) return;
         // Reuse the existing projectile's flight logic, replacing only its visual.
         foreach (var renderer in missile.GetComponentsInChildren<Renderer>(true))
@@ -44,6 +61,8 @@ public sealed class SlimeWaterFX : MonoBehaviour
     {
         switch (skill.skillID)
         {
+            case "healing_droplet": Create(Shape.Ward,point,null,.5f,.8f,Mint); break;
+            case "bubble_shot": Create(Shape.Burst,point,null,.42f,.62f,Aqua); break;
             case "slime_bubble_volley": Create(Shape.Burst,point,null,.32f,.46f,Aqua); break;
             case "slime_torrent_lance": Create(Shape.Burst,point,null,.37f,.75f,Ice); break;
             case "slime_echo_bubble": Create(Shape.Burst,point,null,.45f,.7f,Violet); break;
@@ -53,7 +72,13 @@ public sealed class SlimeWaterFX : MonoBehaviour
 
     public static void Zone(MonsterSkillData skill, Transform zone, AreaSkillDeliveryData area)
     {
-        if (skill.skillID == "slime_maelstrom")
+        if (skill.skillID == "slime_storm_pulse")
+            Create(Shape.Storm,zone.position,null,.56f,area.radius,Gold);
+        else if (skill.skillID == "slime_jade_pulse")
+            Create(Shape.Briar,zone.position,null,1.05f,area.radius,Mint);
+        else if (skill.skillID == "slime_aqua_pulse")
+            Create(Shape.Tide,zone.position,null,.85f,area.radius,Aqua);
+        else if (skill.skillID == "slime_maelstrom")
             Create(Shape.Pool, zone.position, zone, area.duration, area.radius, Aqua);
         else if (skill.skillID == "slime_water_burst")
             Create(Shape.Burst, zone.position, null, .55f, area.radius, Aqua);
@@ -188,6 +213,43 @@ public sealed class SlimeWaterFX : MonoBehaviour
         }
     }
 
+    void Pulse(float u)
+    {
+        float fade = 1-u*u;
+        float reach = radius*(1-Mathf.Pow(1-u,7));
+        Arc(Vector2.zero,radius,radius,0,Tau,.12f,Fade(tint,fade),64,false);
+        Arc(Vector2.zero,reach,reach,0,Tau,.52f,Fade(tint,.48f*fade),64,false);
+        for (int i=0;i<9;i++)
+        {
+            float a = Tau*i/9;
+            Vector2 axis = Polar(a);
+            if (shape == Shape.Tide)
+            {
+                Arc(Vector2.zero,reach,.12f,a+u*5,2.4f,.45f,Fade(Deep,fade),28);
+                Arc(Vector2.zero,reach,.12f,a+u*5+.07f,2.4f,.14f,Fade(Ice,fade),28);
+                Spark(Polar(a+u*5)*reach,.1f*fade,Ice);
+                continue;
+            }
+            bool storm = shape==Shape.Storm;
+            Vector2 side = Vector2.Perpendicular(axis);
+            for (int j=0;j<=12;j++)
+            {
+                float f=j/12f;
+                float wave=storm ? Mathf.Sin(i*19+j*47+Mathf.Floor(u*12)*13) : Mathf.Sin(f*9-u*3+i);
+                Vector2 p=axis*reach*f + side*(wave*.18f*f);
+                float w=(storm ? .055f : .105f)*(1-f*.8f)*fade;
+                Pair(p-side*w,p+side*w,Fade(storm ? Violet : new Color(.02f,.39f,.28f),fade),Fade(tint,fade),j>0);
+                if (!storm && j%3==2)
+                {
+                    Vector2 tip=p+(axis*.16f+side*(j%2==0?.24f:-.24f))*fade;
+                    Pair(tip,tip,tint,Ice,true);
+                    Pair(p-side*w,p+side*w,tint,Ice,false);
+                }
+                if (j==12) Spark(p,fade*.11f,storm ? Ice : new Color(1,.52f,.65f));
+            }
+        }
+    }
+
     void LateUpdate()
     {
         float t = Time.time-born;
@@ -196,7 +258,18 @@ public sealed class SlimeWaterFX : MonoBehaviour
         if (target) transform.SetPositionAndRotation(target.position,target.rotation);
         float u = duration>0 ? t/duration : 0;
         points.Clear(); colors.Clear(); triangles.Clear();
-        if (shape == Shape.Pool) Whirlpool(t,u);
+        if (shape == Shape.Charge)
+        {
+            for (int i=0;i<5;i++)
+            {
+                float angle=i*Tau/5+u*3;
+                float r=Mathf.Lerp(radius,.15f,u);
+                Arc(Vector2.zero,r+.18f,r,angle-.96f,.96f,.07f,tint,12);
+                Spark(Polar(angle)*r,.065f,Ice);
+            }
+        }
+        else if (shape==Shape.Storm || shape==Shape.Briar || shape==Shape.Tide) Pulse(u);
+        else if (shape == Shape.Pool) Whirlpool(t,u);
         else if (shape == Shape.Spring)
         {
             float fade = Mathf.Clamp01((1-u)*8);
@@ -216,6 +289,8 @@ public sealed class SlimeWaterFX : MonoBehaviour
             {
                 float angle = Tau*i/9 + u*.6f;
                 Spark(Polar(angle)*r*(.8f+.2f*Mathf.Cos(i*5)),.095f*(1-u),i%2==0 ? tint : Ice);
+                var drop = Polar(angle)*r + Vector2.up*(u*(1-u)*(.8f+i%3*.55f));
+                Arc(drop,.065f,.065f,angle,Tau,.04f,Fade(Ice,1-u),10,false);
                 if (shape == Shape.Ward && i%3==0)
                     Arc(Vector2.zero,r,r,angle+u*4,1.7f,.25f,Fade(Ice,1-u),16);
             }

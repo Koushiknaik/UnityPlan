@@ -34,6 +34,8 @@ public class EvolutionPathSlotUI : MonoBehaviour
         }
 
         evolutionIcon.sprite = icon;
+        evolutionIcon.preserveAspect = true;
+        Era.Hud.TamerScreenLayout.Caption(pathNameText,24,15);
         evolutionIcon.enabled = icon != null;
 
         pathNameText.text = evolution.evolutionName;

@@ -308,8 +308,8 @@ public static class CinderkitBuilder
            m.monsterCardItem.groundPickupPrefab!=m.monsterCardPrefab)
             throw new InvalidOperationException("Missing Cinderkit prefab or card reference.");
         UpgradeFacing(m);
-        if(m.learnableSkills==null||m.learnableSkills.Length!=4)
-            throw new InvalidOperationException("Expected four Cinderkit skills.");
+        if(m.learnableSkills==null||m.learnableSkills.Length<4)
+            throw new InvalidOperationException("Missing Cinderkit starter skills.");
         foreach(var actor in new[]{m.monsterPrefab,m.companionPrefab}){
             var animator=actor.GetComponent<Animator>();
             var facing=actor.GetComponent<CinderkitFacing>();

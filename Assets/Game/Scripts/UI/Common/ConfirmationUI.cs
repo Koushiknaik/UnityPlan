@@ -88,8 +88,7 @@ public class ConfirmationUI : MonoBehaviour
                 SelectMaximum
             );
 
-        if (quantityPanel != null)
-            quantityPanel.SetActive(false);
+        SetQuantityVisible(false);
 
         panel.SetActive(false);
     }
@@ -109,8 +108,7 @@ public class ConfirmationUI : MonoBehaviour
         quantityMode = false;
         onQuantityConfirm = null;
 
-        if (quantityPanel != null)
-            quantityPanel.SetActive(false);
+        SetQuantityVisible(false);
 
         titleText.text = title;
         messageText.text = message;
@@ -177,11 +175,35 @@ public class ConfirmationUI : MonoBehaviour
 
         quantitySlider.SetValueWithoutNotify(1);
 
-        quantityPanel.SetActive(true);
+        SetQuantityVisible(true);
 
         RefreshQuantityUI();
 
         panel.SetActive(true);
+    }
+
+    private void SetQuantityVisible(bool visible)
+    {
+        // The village canvas uses the dialog itself as the quantity panel.
+        if (quantityPanel && quantityPanel != panel) quantityPanel.SetActive(visible);
+        if (quantitySlider) quantitySlider.gameObject.SetActive(visible);
+        if (quantityText)
+        {
+            quantityText.gameObject.SetActive(visible);
+            Era.Hud.TamerScreenLayout.Box(quantityText.rectTransform, 0, -72, 182, 50);
+            Era.Hud.TamerScreenLayout.Caption(quantityText, 26);
+        }
+        if (minusButton) minusButton.gameObject.SetActive(visible);
+        if (plusButton) plusButton.gameObject.SetActive(visible);
+        if (minButton) minButton.gameObject.SetActive(visible);
+        if (maxButton) maxButton.gameObject.SetActive(visible);
+        if (messageText)
+        {
+            Era.Hud.TamerScreenLayout.Box(messageText.rectTransform, 0, visible ? 93 : 28,
+                614, visible ? 138 : 232);
+            Era.Hud.TamerScreenLayout.Caption(messageText, 32, 18, true);
+        }
+        Era.Hud.TamerScreenLayout.Caption(titleText, 32, 19);
     }
 
     private void OnQuantityChanged(float value)
@@ -314,8 +336,7 @@ public class ConfirmationUI : MonoBehaviour
         maximumQuantity = 1;
         quantityItemName = null;
 
-        if (quantityPanel != null)
-            quantityPanel.SetActive(false);
+        SetQuantityVisible(false);
 
         panel.SetActive(false);
     }

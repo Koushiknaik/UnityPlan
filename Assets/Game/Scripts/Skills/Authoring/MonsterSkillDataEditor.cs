@@ -491,7 +491,7 @@ public sealed class MonsterSkillDataEditor : Editor
             EditorGUILayout.LabelField("Direct hit on the selected target. Set range, effects and visuals in their tabs.", EditorStyles.wordWrappedMiniLabel);
         else if (profile is ProjectileSkillDeliveryData)
         {
-            Fields(so, "projectilePrefab", "speed", "travelDistance", "hitRadius", "spawnOffset", "rotateTowardsDirection");
+            Fields(so, "projectilePrefab", "speed", "travelDistance", "hitRadius", "spawnOffset", "rotateTowardsDirection", "spriteFacesRight");
             if (FloatOr(so, "hitRadius", 0f) == 0f)
                 EditorGUILayout.LabelField("Zero uses the modular runtime fallback radius of 0.15 world units.", EditorStyles.wordWrappedMiniLabel);
             Field(so, "trajectory");

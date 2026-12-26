@@ -84,7 +84,7 @@ MonoBehaviour:
   basePowerPercent: 100
   powerIncreasePerLevel: 10
   maxSkillLevel: 5
-  animationName: 
+  animationName: SlimeAquaBarrier
   impactProgress: 0.5
   castDuration: 0.8
   lungeDistance: 2
@@ -112,7 +112,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
   m_Name: Aqua Barrior - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Attack
+  animationName: SlimeAquaBarrier
   castDuration: 0.5
   impactProgress: 0.5
   castVFX: {fileID: 6518788078159953292, guid: 991794fcbf6664d488cd4aee490eee96, type: 3}

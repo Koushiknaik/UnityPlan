@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
-  m_Name: GroundThrow - Presentation
+  m_Name: Flare Bolt - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Cast
-  castDuration: 0.8
+  animationName: FoxFlareBolt
+  castDuration: 0.6
   impactProgress: 0.5
   castVFX: {fileID: 0}
   castVFXDuration: 2
@@ -33,7 +33,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 26a3c64e249d9ea468de062604354c55, type: 3}
-  m_Name: GroundThrow - Damage Effect
+  m_Name: Flare Bolt - Damage Effect
   m_EditorClassIdentifier: Assembly-CSharp::DamageSkillEffectData
   scale: 0
   baseAmount: 125
@@ -52,12 +52,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 58a5ff2a5d0de7244a8bb9eb910717d6, type: 3}
-  m_Name: GroundThrow - Projectile Delivery
+  m_Name: Flare Bolt - Projectile Delivery
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileSkillDeliveryData
   obstacleLayers:
     serializedVersion: 2
     m_Bits: 128
   rotateTowardsDirection: 1
+  spriteFacesRight: 1
   projectilePrefab: {fileID: 4340170433220666594, guid: 8058aea1fcdff1544b086b7c8c449e2a, type: 3}
   speed: 8
   travelDistance: 6
@@ -97,7 +98,7 @@ MonoBehaviour:
   autoMaxTargetHealthPercent: 100
   autoMinimumTargets: 1
   autoRepeatMultiplier: 0.55
-  description: Launch a fast fireball at one enemy.
+  description: Launch a fireball that lowers defense by 12% for 2 seconds.
   useModularRuntime: 1
   targetingProfile: {fileID: 6105945386398922381}
   deliveryProfile: {fileID: -1534979511796250152}
@@ -107,6 +108,11 @@ MonoBehaviour:
     recipient: 0
     radius: 2
     includeCaster: 1
+  - effect: {fileID: 852123147163139599}
+    trigger: 1
+    recipient: 0
+    radius: 0
+    includeCaster: 0
   presentationProfile: {fileID: -8956597560833275680}
   skillType: 0
   element: 1
@@ -119,9 +125,9 @@ MonoBehaviour:
   basePowerPercent: 125
   powerIncreasePerLevel: 15
   maxSkillLevel: 5
-  animationName: Cast
+  animationName: FoxFlareBolt
   impactProgress: 0.5
-  castDuration: 0.8
+  castDuration: 0.6
   lungeDistance: 2
   lungeStopDistance: 0.65
   skillVFX: {fileID: 0}
@@ -145,17 +151,17 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a2d7484a576b82344b9711367a7334c9, type: 3}
-  m_Name: GroundThrow - Status Effect
+  m_Name: Flare Bolt - Status
   m_EditorClassIdentifier: Assembly-CSharp::StatusSkillEffectData
-  statusID: 
-  kind: 0
-  magnitude: 20
-  magnitudePerLevel: 5
-  duration: 5
+  statusID: cinderkit_flare_bolt_status
+  kind: 1
+  magnitude: -12
+  magnitudePerLevel: 0
+  duration: 2
   tickInterval: 1
   stackRule: 0
   maxStacks: 1
-  statusIcon: {fileID: 0}
+  statusIcon: {fileID: 4698365577495548934, guid: f09c44b02bfad1c43b6aeab2df6d5d75, type: 2}
   persistentVFX: {fileID: 0}
 --- !u!114 &6105945386398922381
 MonoBehaviour:
@@ -167,7 +173,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 68d5de1a9a19a8a429de92768875104b, type: 3}
-  m_Name: GroundThrow - Targeting
+  m_Name: Flare Bolt - Targeting
   m_EditorClassIdentifier: Assembly-CSharp::SkillTargetingData
   aimMode: 1
   targetTeam: 0

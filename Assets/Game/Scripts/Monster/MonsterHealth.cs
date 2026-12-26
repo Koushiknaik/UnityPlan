@@ -218,7 +218,8 @@ public class MonsterHealth : MonoBehaviour
     {
         if (animator != null &&
             !string.IsNullOrEmpty(deathAnimationName) &&
-            animator.HasState(0, Animator.StringToHash(deathAnimationName)))
+            (animator.HasState(0, Animator.StringToHash(deathAnimationName)) ||
+             animator.HasState(0, Animator.StringToHash("Base Layer." + deathAnimationName))))
         {
             animator.Play(deathAnimationName, 0, 0f);
 

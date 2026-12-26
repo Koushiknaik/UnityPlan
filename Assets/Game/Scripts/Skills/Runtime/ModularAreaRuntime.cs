@@ -160,6 +160,8 @@ public sealed class ModularAreaRuntime : MonoBehaviour
         zone.forward = aim.sqrMagnitude > 0.0001f ? aim.normalized :
             (facing.sqrMagnitude > 0.0001f ? facing.normalized : Vector2.down);
         zone.starts = Time.time + Mathf.Max(0, a.delay);
+        GolemCrystalFX.Mark(s, zone.transform, zone.forward, a);
+        FoxFireFX.Zone(s, zone.transform, zone.forward, a, caster.transform);
         var fx = s.presentationProfile;
         Combat.SpawnVFX(fx.castVFX, caster.transform.position, fx.castVFXDuration);
         if (fx.castSound != null) AudioSource.PlayClipAtPoint(fx.castSound, caster.transform.position);
@@ -222,6 +224,7 @@ public sealed class ModularAreaRuntime : MonoBehaviour
 
     void Pulse(float radius, bool entering)
     {
+        GolemCrystalFX.Strike(skill, transform.position, forward, area);
         Vector2 center = transform.position;
         seen.Clear();
         candidates.Clear();

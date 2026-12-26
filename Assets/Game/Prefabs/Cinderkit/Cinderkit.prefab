@@ -481,7 +481,7 @@ MonoBehaviour:
   monsterController: {fileID: 8039667025504976944}
   animator: {fileID: 1238232666299484534}
   deathAnimationName: Death
-  deathAnimationDuration: 0.8
+  deathAnimationDuration: 1
   hitEffect: {fileID: 2069550638900124281}
 --- !u!114 &7685315521526808603
 MonoBehaviour:

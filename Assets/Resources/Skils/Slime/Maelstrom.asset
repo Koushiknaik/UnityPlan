@@ -93,7 +93,7 @@ MonoBehaviour:
   basePowerPercent: 32
   powerIncreasePerLevel: 3
   maxSkillLevel: 5
-  animationName: 
+  animationName: SlimeMaelstrom
   impactProgress: 0.5
   castDuration: 0.9
   lungeDistance: 2
@@ -140,7 +140,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
   m_Name: Maelstrom - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Attack
+  animationName: SlimeMaelstrom
   castDuration: 0.9
   impactProgress: 0.5
   castVFX: {fileID: 0}

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467c8e3202053f44895d0d81f181390b, type: 3}
   m_Name: GroundThrow - Presentation
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  animationName: Attack
-  castDuration: 2
+  animationName: GolemGroundThrow
+  castDuration: 1.2
   impactProgress: 0.5
   castVFX: {fileID: 0}
   castVFXDuration: 2
@@ -97,7 +97,7 @@ MonoBehaviour:
   autoMaxTargetHealthPercent: 100
   autoMinimumTargets: 1
   autoRepeatMultiplier: 0.55
-  description: Throw the part of its body to the Eney
+  description: Hurl a boulder that slows movement by 25% for 1.5 seconds.
   useModularRuntime: 1
   targetingProfile: {fileID: 6105945386398922381}
   deliveryProfile: {fileID: -1534979511796250152}
@@ -107,6 +107,11 @@ MonoBehaviour:
     recipient: 0
     radius: 2
     includeCaster: 1
+  - effect: {fileID: 852123147163139599}
+    trigger: 1
+    recipient: 0
+    radius: 0
+    includeCaster: 0
   presentationProfile: {fileID: -8956597560833275680}
   skillType: 0
   element: 3
@@ -119,9 +124,9 @@ MonoBehaviour:
   basePowerPercent: 110
   powerIncreasePerLevel: 15
   maxSkillLevel: 5
-  animationName: Attack
+  animationName: GolemGroundThrow
   impactProgress: 0.5
-  castDuration: 2
+  castDuration: 1.2
   lungeDistance: 2
   lungeStopDistance: 0.65
   skillVFX: {fileID: 0}
@@ -145,17 +150,17 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a2d7484a576b82344b9711367a7334c9, type: 3}
-  m_Name: GroundThrow - Status Effect
+  m_Name: Ground Throw - Status
   m_EditorClassIdentifier: Assembly-CSharp::StatusSkillEffectData
-  statusID: 
-  kind: 0
-  magnitude: 20
-  magnitudePerLevel: 5
-  duration: 5
+  statusID: golem_ground_throw_slow
+  kind: 2
+  magnitude: -25
+  magnitudePerLevel: 0
+  duration: 1.5
   tickInterval: 1
   stackRule: 0
   maxStacks: 1
-  statusIcon: {fileID: 0}
+  statusIcon: {fileID: 21300000, guid: 8a2334ee4c034d242bf31d227c486958, type: 3}
   persistentVFX: {fileID: 0}
 --- !u!114 &6105945386398922381
 MonoBehaviour:

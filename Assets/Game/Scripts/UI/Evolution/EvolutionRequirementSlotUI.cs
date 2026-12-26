@@ -29,6 +29,9 @@ public class EvolutionRequirementSlotUI : MonoBehaviour
         bool isMet)
     {
         requirementIcon.sprite = icon;
+        requirementIcon.preserveAspect = true;
+        Era.Hud.TamerScreenLayout.Caption(requirementNameText,22,14);
+        Era.Hud.TamerScreenLayout.Caption(requirementValueText,21,13);
         requirementIcon.enabled = icon != null;
 
         requirementNameText.text = requirementName;
