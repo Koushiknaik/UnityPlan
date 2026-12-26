@@ -159,8 +159,10 @@ public class CompanionController : MonoBehaviour
 
     private MonsterData Data => Monster.monsterData;
 
+    private CinderkitFacing cinderkitFacing;
     private void Awake()
     {
+        cinderkitFacing = GetComponent<CinderkitFacing>();
         rb = GetComponent<Rigidbody2D>();
 
         attackMotion = GetComponent<MonsterAttackMotion>();
@@ -1717,6 +1719,14 @@ CombatStatus.Crit(this, Monster.criticalChance),
     {
         if (direction.sqrMagnitude < 0.001f)
             return;
+
+        // Preserve the original angle for eight-way sprites and skill aim.
+        if (cinderkitFacing != null)
+        {
+            lastDirection = direction.normalized;
+            cinderkitFacing.SetFacing(lastDirection);
+            return;
+        }
 
         if (Mathf.Abs(direction.x) >
             Mathf.Abs(direction.y))

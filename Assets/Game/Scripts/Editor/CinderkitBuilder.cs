@@ -248,11 +248,66 @@ public static class CinderkitBuilder
         list.GetArrayElementAtIndex(next).objectReferenceValue=value;
         so.ApplyModifiedProperties();
     }
+    // All coordinates are measured from the top of each source sheet.
+    // The north tail extends below the paws, so its pivot uses the hind feet.
+    static Sprite[] View(string direction,int[] baseline,int[] centers){
+        string name="Cinderkit"+direction;
+        string path=Root+name+".asset";
+        if(File.Exists(path))return ReadFrames(path);
+        var tex=new Texture2D(2,2,TextureFormat.RGBA32,false);
+        if(!tex.LoadImage(File.ReadAllBytes("Assets/Game/Scripts/Editor/"+name+".png"))||
+           tex.width!=1254||tex.height!=1254)throw new InvalidDataException(name);
+        tex.name=name;tex.wrapMode=TextureWrapMode.Clamp;
+        tex.filterMode=FilterMode.Bilinear;
+        AssetDatabase.CreateAsset(tex,path);
+        int[] edges=direction=="North"?new[]{0,310,616,927,1254}:new[]{0,313,627,940,1254};
+        for(int i=0;i<16;i++){
+            int col=i%4,row=i/4;
+            int left=col*1254/4,right=(col+1)*1254/4;
+            int bottom=edges[row+1],top=edges[row];
+            var pivot=new Vector2((centers[col]-left)/(float)(right-left),
+                (bottom-baseline[i]+32f)/(bottom-top));
+            AddFrame(tex,new Rect(left,1254-bottom,right-left,bottom-top),pivot,220,i);
+        }
+        AssetDatabase.SaveAssets();
+        return ReadFrames(path);
+    }
+
+    static void UpgradeFacing(MonsterData m){
+        var views=new[]{
+            ReadFrames(Root+"CinderkitFrames.asset"),
+            View("NE",new[]{295,295,295,295,602,603,602,598,895,892,882,876,1229,1218,1204,1227},
+                new[]{170,481,793,1103}),
+            View("North",new[]{261,261,261,261,599,598,598,596,870,915,875,875,1206,1210,1220,1203},
+                new[]{167,475,785,1094}),
+            View("SE",new[]{293,293,293,293,605,611,611,611,897,906,918,892,1217,1218,1228,1229},
+                new[]{157,471,784,1097}),
+            View("South",new[]{294,294,294,294,614,611,612,613,922,922,924,921,1226,1220,1224,1231},
+                new[]{157,471,784,1097})
+        };
+        if(views.Any(v=>v.Length!=16))throw new InvalidDataException("Incomplete Cinderkit atlas.");
+        var all=views.SelectMany(v=>v).ToArray();
+        foreach(var prefab in new[]{m.monsterPrefab,m.companionPrefab}){
+            var current=prefab.GetComponent<CinderkitFacing>();
+            if(!current)throw new InvalidOperationException("Missing CinderkitFacing on "+prefab.name);
+            if(current.angles!=null&&current.angles.SequenceEqual(all))continue;
+            string path=AssetDatabase.GetAssetPath(prefab);
+            var go=PrefabUtility.LoadPrefabContents(path);
+            try{
+                go.GetComponent<CinderkitFacing>().angles=all;
+                go.GetComponent<SpriteRenderer>().sprite=views[4][0];
+                PrefabUtility.SaveAsPrefabAsset(go,path,out bool saved);
+                if(!saved)throw new IOException(path);
+            }finally{PrefabUtility.UnloadPrefabContents(go);}
+        }
+    }
+
     static void Register(MonsterData m){
         if(!m.monsterPrefab||!m.companionPrefab||!m.monsterCardItem||
            !m.monsterCardPrefab||m.monsterCardItem.monsterData!=m||
            m.monsterCardItem.groundPickupPrefab!=m.monsterCardPrefab)
             throw new InvalidOperationException("Missing Cinderkit prefab or card reference.");
+        UpgradeFacing(m);
         if(m.learnableSkills==null||m.learnableSkills.Length!=4)
             throw new InvalidOperationException("Expected four Cinderkit skills.");
         foreach(var actor in new[]{m.monsterPrefab,m.companionPrefab}){
@@ -275,7 +330,7 @@ public static class CinderkitBuilder
         Add(DB("Item"),"allItems",m.monsterCardItem);
         foreach(var u in m.learnableSkills)Add(DB("Skill"),"allSkills",u.skillData);
         AssetDatabase.SaveAssets();
-        Debug.Log("Cinderkit registered. Select a MonsterSpawner and use Tools > Cinderkit > Add to selected spawner.",m);
+        Debug.Log("Eight-direction Cinderkit registered. Select a MonsterSpawner and use Tools > Cinderkit > Add to selected spawner.",m);
     }
     [MenuItem("Tools/Cinderkit/Install or verify")]
     public static void Install(){
