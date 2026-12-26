@@ -60,6 +60,7 @@ public class PlayerInteraction : MonoBehaviour
 
     private bool CanInteract()
     {
+        if (Time.timeScale <= 0f) return false;
         if (DialogueUI.Instance != null &&
     DialogueUI.Instance.IsOpen)
         {

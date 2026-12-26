@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba42bcf3da324186b7bb08e4aa1d0020, type: 3}
+  m_Name: VillageMarketData
+  m_EditorClassIdentifier: Assembly-CSharp::VillageMarketData
+  stall: {fileID: 21300000, guid: ba42bcf3da324186b7bb08e4aa1d0000, type: 3}
+  location: {x: 73, y: 17}
+  goods:
+  - item: {fileID: 11400000, guid: dbc7b7df133809b4599c23f89df38520, type: 2}
+    price: 15
+  - item: {fileID: 11400000, guid: bdc9d1b1215550e4f83bcc1f51bbdbc6, type: 2}
+    price: 8
+  - item: {fileID: 11400000, guid: d0ec16ba57d43b740ba8cb63de667e25, type: 2}
+    price: 30
+  - item: {fileID: 11400000, guid: c084a9bf2885b434e9fcbe00034c6512, type: 2}
+    price: 65
+  minerals:
+  - item: {fileID: 11400000, guid: ba42bcf3da324186b7bb08e4aa1d0011, type: 2}
+    price: 7
+  - item: {fileID: 11400000, guid: ba42bcf3da324186b7bb08e4aa1d0012, type: 2}
+    price: 15
+  - item: {fileID: 11400000, guid: ba42bcf3da324186b7bb08e4aa1d0013, type: 2}
+    price: 30
+  veins:
+  - key: vale_0
+    point: {x: 65, y: 15}
+    mineral: 0
+    seconds: 60
+  - key: vale_1
+    point: {x: 75, y: 9}
+    mineral: 0
+    seconds: 60
+  - key: vale_2
+    point: {x: 62, y: 17}
+    mineral: 1
+    seconds: 120
+  - key: vale_3
+    point: {x: 83, y: 18}
+    mineral: 0
+    seconds: 60
+  - key: vale_4
+    point: {x: 72, y: 26}
+    mineral: 1
+    seconds: 120
+  - key: vale_5
+    point: {x: 63, y: 10}
+    mineral: 2
+    seconds: 240
+  - key: vale_6
+    point: {x: 79, y: 26}
+    mineral: 2
+    seconds: 240
+  - key: vale_7
+    point: {x: 66, y: 28}
+    mineral: 0
+    seconds: 60
+  - key: vale_8
+    point: {x: 84, y: 13}
+    mineral: 1
+    seconds: 120
+  stone: {fileID: 1758473627833946668, guid: 9b21333b068a5084ba09535839bee3c8, type: 3}
+  dust: {fileID: 5610010966355794069, guid: 803ecf87f61d9fb4f84ba6319ba95c9c, type: 3}
+  blue: {fileID: 952961124639765284, guid: 1095a5c9f65bfbe4383f63d5d1886c65, type: 3}
+  green: {fileID: 2300369305902588757, guid: 4e273c58acd2b614084a98035db3ba7c, type: 3}
+  red: {fileID: 5435998012328932994, guid: d8703a33a4eb0b84a875202fde23e8f7, type: 3}
+  gold: {fileID: 496913248247719083, guid: c483142edbf33dc4d9014c13724a0175, type: 3}
+  blast: {fileID: 8194992990867289339, guid: 99bc28c0d45f51c4fbac01080b73edc7, type: 3}
+  flame: {fileID: 2504214343621411470, guid: 3ed0d324122d7b24eaec75c55c74aafc, type: 3}
+  splash: {fileID: 8205706795460263314, guid: 326e86d5729c54e479798cacab220bb2, type: 3}

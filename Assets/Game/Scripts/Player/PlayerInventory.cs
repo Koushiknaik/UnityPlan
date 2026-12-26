@@ -25,6 +25,7 @@ public class PlayerInventory : MonoBehaviour
 
     public IReadOnlyList<InventorySlot> Items => items;
     public int UnlockedSlots => unlockedSlots;
+    public MarketSaveData Market { get; private set; } = new MarketSaveData();
     public int MaxSlots => maxSlots;
 
     public event Action OnInventoryChanged;
@@ -315,6 +316,8 @@ public class PlayerInventory : MonoBehaviour
     {
         if (data == null)
             return;
+        Market = data.market ?? new MarketSaveData();
+        Market.veins ??= new List<VeinTimer>();
         // Handle old saves without inventory data.
         if (data.unlockedSlots == 0 &&
             (data.slots == null || data.slots.Count == 0) &&
@@ -581,6 +584,7 @@ public class PlayerInventory : MonoBehaviour
             new InventorySaveData();
 
         data.unlockedSlots = unlockedSlots;
+        data.market = Market;
 
         // Save occupied inventory slots.
         for (int i = 0; i < items.Count; i++)

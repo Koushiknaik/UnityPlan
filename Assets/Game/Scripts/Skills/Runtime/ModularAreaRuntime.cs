@@ -187,6 +187,7 @@ public sealed class ModularAreaRuntime : MonoBehaviour
         {
             started = true;
             if (fx.hitSound != null) AudioSource.PlayClipAtPoint(fx.hitSound, transform.position);
+            VillageMarketData.Impact(skill, transform.position);
             if (instant) Combat.SpawnVFX(fx.hitVFX, transform.position, fx.hitVFXDuration);
             else if (fx.hitVFX != null)
                 visual = Instantiate(fx.hitVFX, transform.position, Quaternion.identity, transform);

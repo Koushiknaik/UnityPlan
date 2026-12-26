@@ -42,6 +42,7 @@ public class GroundItemSaveData
 [Serializable]
 public class InventorySaveData
 {
+    public MarketSaveData market;
     public int unlockedSlots;
 
     public List<InventorySlotSaveData> slots =
@@ -194,4 +195,18 @@ public class NPCGuideSaveData
     public string routeID;
     public int waypointIndex;
     public bool isWaitingForPlayer;
+}
+
+[Serializable]
+public class MarketSaveData
+{
+    public int gold = 100;
+    public List<VeinTimer> veins = new List<VeinTimer>();
+}
+
+[Serializable]
+public class VeinTimer
+{
+    public string key;
+    public long readyUtc;
 }

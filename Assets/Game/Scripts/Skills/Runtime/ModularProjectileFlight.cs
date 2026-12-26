@@ -298,6 +298,7 @@ public sealed class ModularProjectileFlight : MonoBehaviour
     {
         ModularProjectileRuntime.Dispatch(skill, source, SkillEffectTrigger.Impact,
             actor, selectedTarget, pos);
+        VillageMarketData.Impact(skill, pos);
         ModularProjectileRuntime.SpawnVFX(skill.presentationProfile.hitVFX,
             pos, skill.presentationProfile.hitVFXDuration);
 

@@ -98,6 +98,7 @@ public sealed class ModularMeleeRuntime
             Combat.Apply(s, source, b.effect, actor);
         }
         var fx = s.presentationProfile;
+        VillageMarketData.Impact(s, at);
         Combat.SpawnVFX(fx.hitVFX, at, fx.hitVFXDuration);
         if (fx.hitSound != null) AudioSource.PlayClipAtPoint(fx.hitSound, at);
     }
