@@ -558,6 +558,7 @@ public class EvolutionManager : MonoBehaviour
             new();
 
         HashSet<string> restoredSpawnerIDs = new();
+        var changedLayouts = new HashSet<string>();
 
         // Register scene spawners.
         foreach (MonsterSpawner spawner in sceneSpawners)
@@ -610,10 +611,17 @@ public class EvolutionManager : MonoBehaviour
                         savedSpawner.spawnerID,
                         out MonsterSpawner spawner))
                     {
-                        throw new System.Exception(
-                            "Spawner not found: " +
-                            savedSpawner.spawnerID
-                        );
+                        changedLayouts.Add(savedSpawner.spawnerID);
+                        Debug.LogWarning("[Spawn] Skipped missing saved area " + savedSpawner.spawnerID);
+                        continue;
+                    }
+
+                    // Start fills the current scene population, regardless of load order.
+                    if (!spawner.MatchesLayout(savedSpawner))
+                    {
+                        changedLayouts.Add(savedSpawner.spawnerID);
+                        Debug.Log($"[Spawn] {spawner.SpawnerID} changed. Using scene at {spawner.transform.position}.", spawner);
+                        continue;
                     }
 
                     spawner.RestoreEvolutionSpawner(
@@ -634,12 +642,12 @@ public class EvolutionManager : MonoBehaviour
                 {
                     RestoreEnemyList(
                         session.enemies,
-                        enemyRestorer
+                        enemyRestorer, changedLayouts
                     );
 
                     RestoreEnemyList(
                         session.nearbyEnemies,
-                        enemyRestorer
+                        enemyRestorer, changedLayouts
                     );
                 }
             }
@@ -661,7 +669,8 @@ public class EvolutionManager : MonoBehaviour
     }
     private void RestoreEnemyList(
     List<EvolutionEnemySaveData> enemies,
-    EvolutionEnemyRestorer enemyRestorer)
+    EvolutionEnemyRestorer enemyRestorer,
+    HashSet<string> changedLayouts)
     {
         if (enemies == null)
             return;
@@ -678,6 +687,8 @@ public class EvolutionManager : MonoBehaviour
             if (!string.IsNullOrWhiteSpace(
                 enemy.spawnerID))
             {
+                // An edited camp no longer owns the previous encounter's IDs.
+                if (changedLayouts.Contains(enemy.spawnerID)) continue;
                 if (enemyRestorer.GetRestoredEnemy(
                     enemy.enemyUniqueID) == null)
                 {

@@ -330,10 +330,9 @@ public static class CinderkitBuilder
         Add(DB("Item"),"allItems",m.monsterCardItem);
         foreach(var u in m.learnableSkills)Add(DB("Skill"),"allSkills",u.skillData);
         AssetDatabase.SaveAssets();
-        Debug.Log("Eight-direction Cinderkit registered. Select a MonsterSpawner and use Tools > Cinderkit > Add to selected spawner.",m);
+        Debug.Log("Cinderkit assets are registered.",m);
     }
-    [MenuItem("Tools/Cinderkit/Install or verify")]
-    public static void Install(){
+    internal static void BuildSourceAssets(){
         if(EditorApplication.isPlayingOrWillChangePlaymode)return;
         var data=AssetDatabase.LoadAssetAtPath<MonsterData>(FileName);
         if(data&&data.monsterID!="cinderkit_01")
@@ -404,15 +403,4 @@ public static class CinderkitBuilder
         Register(data);
     }
 
-    [MenuItem("Tools/Cinderkit/Add to selected spawner")]
-    public static void Place(){
-        if(EditorApplication.isPlayingOrWillChangePlaymode)return;
-        var go=Selection.activeGameObject;
-        if(!go||!go.scene.IsValid()||!go.TryGetComponent<MonsterSpawner>(out var spawner)){
-            Debug.LogWarning("Select a scene object with MonsterSpawner first.");return;
-        }
-        Install();
-        Add(spawner,"monsterTypes",Read<MonsterData>(FileName));
-        Debug.Log("Cinderkit is in this spawn pool. Save the scene to keep the change.",spawner);
-    }
 }

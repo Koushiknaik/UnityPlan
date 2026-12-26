@@ -60,23 +60,26 @@ public class MonsterSpawner : MonoBehaviour
 
     private void Start()
     {
-        if (player == null)
-        {
-            GameObject playerObject =
-                GameObject.FindGameObjectWithTag("Player");
-
-            if (playerObject != null)
-                player = playerObject.transform;
-        }
-
-        // Do not create fresh monsters if this
-        // spawner has already been restored.
+        ResolvePlayer();
         if (restoredFromSave)
             return;
 
+        QueuePopulation();
+    }
+
+    private void ResolvePlayer()
+    {
+        if (player != null) return;
+        var target = GameObject.FindGameObjectWithTag("Player");
+        if (target != null) player = target.transform;
+    }
+
+    private void QueuePopulation()
+    {
+        bool nearby = !streamWithTerrain || PlayerNearby();
         for (int i = 0; i < maxMonsters; i++)
         {
-            if (streamWithTerrain && !PlayerNearby())
+            if (!nearby)
             {
                 respawnQueue.Add(Time.time);
                 continue;
@@ -89,6 +92,32 @@ public class MonsterSpawner : MonoBehaviour
             );
         }
     }
+
+    // The scene defines where and what to spawn. Only reuse a population
+    // snapshot if it belongs to the same encounter layout.
+    public bool MatchesLayout(EvolutionSpawnerSaveData saved)
+    {
+        if (saved.position != transform.position || saved.areaSize != areaSize ||
+            saved.maxMonsters != maxMonsters || saved.minMonsterLevel != minMonsterLevel ||
+            saved.maxMonsterLevel != maxMonsterLevel || saved.monsterIDs == null ||
+            monsterTypes == null) return false;
+
+        int index = 0;
+        foreach (var species in monsterTypes)
+        {
+            if (!species || !species.monsterPrefab) continue;
+            if (index >= saved.monsterIDs.Count || saved.monsterIDs[index++] != species.monsterID)
+                return false;
+        }
+        if (index == 0 || index != saved.monsterIDs.Count) return false;
+        if (saved.livingEnemies != null)
+            foreach (var enemy in saved.livingEnemies)
+                if (enemy != null && enemy.currentHealth > 0f &&
+                    (!saved.monsterIDs.Contains(enemy.monsterID) ||
+                     !IsWithinAuraRange(enemy.spawnPosition, 0.01f))) return false;
+        return true;
+    }
+
     public void RestoreEvolutionSpawner(
     EvolutionSpawnerSaveData savedData,
     EvolutionEnemyRestorer enemyRestorer)
@@ -225,10 +254,15 @@ public class MonsterSpawner : MonoBehaviour
         if (streamWithTerrain) player = traveller;
     }
 
+    private float nextPlayerSearch;
     private bool PlayerNearby()
     {
-        return player != null &&
-            (player.position - transform.position).sqrMagnitude < 42f * 42f;
+        if (!player && Time.unscaledTime >= nextPlayerSearch)
+        {
+            nextPlayerSearch = Time.unscaledTime + 1f;
+            ResolvePlayer();
+        }
+        return player && IsWithinAuraRange(player.position, 42f);
     }
     private void Update()
     {
@@ -274,12 +308,21 @@ public class MonsterSpawner : MonoBehaviour
         }
     }
 
+    private bool warned;
+    private bool Failed(string reason)
+    {
+        if (!warned)
+            Debug.LogWarning($"[Spawn] {spawnerID} at {transform.position}: {reason}. Retrying.", this);
+        warned = true;
+        return false;
+    }
+
     private bool SpawnMonster()
     {
         if (monsterTypes == null ||
             monsterTypes.Length == 0)
         {
-            return false;
+            return Failed("No monster types assigned");
         }
 
         MonsterData selectedMonster =
@@ -289,11 +332,11 @@ public class MonsterSpawner : MonoBehaviour
         if (selectedMonster == null ||
             selectedMonster.monsterPrefab == null)
         {
-            return false;
+            return Failed("Missing MonsterData or wild prefab");
         }
 
         if (!TryGetSpawnPosition(out Vector3 spawnPosition))
-            return false;
+            return Failed($"No clear point for {selectedMonster.monsterName} in {areaSize} after {maxSpawnAttempts} attempts. Check player distance, spacing and blocked layers {blockedLayers.value}");
 
         GameObject monster = Instantiate(
             selectedMonster.monsterPrefab,
@@ -322,6 +365,10 @@ public class MonsterSpawner : MonoBehaviour
 
             controller.SetEvolutionSpawnerID(spawnerID);
         }
+#if UNITY_EDITOR
+        if (spawnedMonsters.Count == 0)
+            Debug.Log($"[Spawn] {spawnerID} spawned {selectedMonster.monsterName} at {spawnPosition} (area centre {transform.position}).", this);
+#endif
         spawnedMonsters.Add(monster);
 
         return true;
