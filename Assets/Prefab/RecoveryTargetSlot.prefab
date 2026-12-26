@@ -368,8 +368,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5185649437945853404, guid: 04a5232204f4d3847bbe219aa74468db, type: 3}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 1f29c394f7b2b0bbcb94c7429efdfe3f, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -998,7 +998,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -8976181863665202258, guid: 15c003578549957498894ddd80214eae, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5215ac4bf4f0fcd51a74ec1819b6a68f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1281,14 +1281,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19335172, g: 0.51228946, b: 0.5188679, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3863132613205775578, guid: a465ef461d63f984e8a3117f64ba4cca, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 4bc5236ad8483c66f63432f282ede80a, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1297,7 +1297,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 9.54
+  m_PixelsPerUnitMultiplier: 1
 --- !u!114 &6697695215920549286
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1407,7 +1407,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -8976181863665202258, guid: 15c003578549957498894ddd80214eae, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5215ac4bf4f0fcd51a74ec1819b6a68f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1

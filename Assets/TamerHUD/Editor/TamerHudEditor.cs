@@ -18,7 +18,12 @@ namespace Era.Hud
         static readonly Color32 Ice = new Color32(153,240,246,255);
 
         [MenuItem("Tools/Era of Tamers/Apply Gameplay HUD")]
-        public static void Apply()
+        public static void Apply() => Install(false);
+
+        [MenuItem("Tools/Era of Tamers/Apply Full Game UI")]
+        public static void ApplyFull() => Install(true);
+
+        static void Install(bool full)
         {
             if (EditorApplication.isPlayingOrWillChangePlaymode || PrefabStageUtility.GetCurrentPrefabStage() != null)
             {
@@ -42,12 +47,18 @@ namespace Era.Hud
             try
             {
                 if (!main.Find(RootName)) Build(canvas, main);
-                Upgrade(canvas, Need(main,RootName));
+                var hud = Need(main,RootName);
+                var journal = hud.Find("02  Quest journal/Questimage/GameObject");
+                var existing = journal ? journal.GetComponent<Image>() : null;
+                if (!full || !existing || !existing.enabled || !existing.sprite ||
+                    AssetDatabase.GetAssetPath(existing.sprite) != Art + "Journal.png")
+                    Upgrade(canvas,hud);
+                if (full) TamerScreenTheme.Apply(canvas);
                 Undo.FlushUndoRecordObjects();
                 Undo.CollapseUndoOperations(group);
                 EditorSceneManager.MarkSceneDirty(scene);
                 Selection.activeGameObject = main.Find(RootName).gameObject;
-                Debug.Log("Gameplay HUD v2 applied. Preview in Game view, then save or Undo.");
+                if (!full) Debug.Log("Gameplay HUD v2 applied. Preview in Game view, then save or Undo.");
             }
             catch (Exception e)
             {
