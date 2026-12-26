@@ -38,6 +38,7 @@ public sealed class ModularProjectileFlight : MonoBehaviour
             direction = Vector2.down;
 
         initialized = true;
+        SlimeWaterFX.Flight(skill, transform);
         UpdateRotation();
     }
 
@@ -299,6 +300,7 @@ public sealed class ModularProjectileFlight : MonoBehaviour
         ModularProjectileRuntime.Dispatch(skill, source, SkillEffectTrigger.Impact,
             actor, selectedTarget, pos);
         VillageMarketData.Impact(skill, pos);
+        SlimeWaterFX.Splash(skill, pos);
         ModularProjectileRuntime.SpawnVFX(skill.presentationProfile.hitVFX,
             pos, skill.presentationProfile.hitVFXDuration);
 

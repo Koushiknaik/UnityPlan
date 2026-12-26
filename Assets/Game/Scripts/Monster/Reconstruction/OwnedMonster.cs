@@ -382,6 +382,9 @@ public class OwnedMonster
             skillDatabase
         );
 
+        // Grant level unlocks added since this save without replacing equipped skills.
+        monster.RefreshLearnedSkills();
+
         return monster;
     }
     private float ConvertEvolutionStat(
