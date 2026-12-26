@@ -82,6 +82,7 @@ public class PlayerController : MonoBehaviour
 
     private void Awake()
     {
+        if(!GetComponent<TamerWorldDetails>()) gameObject.AddComponent<TamerWorldDetails>();
         if (rb == null)
             rb = GetComponent<Rigidbody2D>();
 

@@ -15,7 +15,7 @@ namespace Era.Hud
     // same settings, including when the project is started from the editor.
     public sealed class TamerMenus : MonoBehaviour
     {
-        enum Page { Closed, Settings, Journal, Confirm }
+        enum Page { Closed, Settings, Journal, Profile, Confirm }
         Page page;
         TamerMenuArt art;
         bool home, paused, leaving, history;
@@ -24,6 +24,8 @@ namespace Era.Hud
         Rect lastSafe;
         GameObject selection;
         Button gear, book;
+        Image profileActor;
+        PlayerStats player;
         AudioSource clicks, menuMusic;
         QuestManager quests;
         ValleyMenu valley;
@@ -97,6 +99,20 @@ namespace Era.Hud
                         if (!row) row=main.Find("MenuHolder");
                         if (!row) continue;
                         BindInput(cv.gameObject);
+                        var portrait=main.Find("Gameplay HUD/01  Player and XP/BG/Image");
+                        if (!portrait) portrait=main.Find("BG/Image");
+                        if (portrait)
+                        {
+                            var tap=Picture(portrait,"View character",null,0,0,0,0);
+                            tap.color=Color.clear;
+                            tap.raycastTarget=true;
+                            tap.rectTransform.anchorMin=Vector2.zero;
+                            tap.rectTransform.anchorMax=Vector2.one;
+                            var tag=Picture(tap.transform,"Stats badge",art.choice,0,0,91,35);
+                            tag.rectTransform.anchorMin=tag.rectTransform.anchorMax=new Vector2(.5f,.08f);
+                            TextAt(tag.transform,"STATS",0,0,81,28,18,Gold,TextAlignmentOptions.Center);
+                            tap.gameObject.AddComponent<Button>().onClick.AddListener(OpenProfile);
+                        }
                         gear=FindButton(row,"Menu");
                         book=FindButton(row,"Map"); // Serialized first tile is labelled Quest.
                         if (gear) gear.onClick.AddListener(OpenSettings);
@@ -130,6 +146,8 @@ namespace Era.Hud
         }
         void Update()
         {
+            if (page==Page.Profile && profileActor)
+                art.Animate(profileActor,art.portrait,350,8);
             if (home && gear)
             {
                 if (lastSafe!=Screen.safeArea) FitGear();
@@ -162,6 +180,44 @@ namespace Era.Hud
                 (Time.timeScale>0 && (!DialogueUI.Instance || !DialogueUI.Instance.IsOpen) &&
                 (!ScreenTransition.Instance || !ScreenTransition.Instance.IsTransitioning)));
         }
+        void OpenProfile()
+        {
+            if(!CanOpen()) return;
+            player=UnityEngine.Object.FindFirstObjectByType<PlayerStats>();
+            if(!player) return;
+            Click();
+            Show(Page.Profile);
+        }
+
+        void Profile()
+        {
+            var panel=Picture(card,"Portrait",art.inset,-324,-26,426,574).transform;
+            Picture(panel,"Aura",art.gleam,0,54,360,360).color=new Color(.22f,.79f,1,.23f);
+            profileActor=Picture(panel,"Tamer",art.portrait[0],0,-124,157,350);
+            profileActor.rectTransform.pivot=new Vector2(.5f,0);
+            art.Animate(profileActor,art.portrait,350,8);
+            TextAt(panel,player.PlayerName,0,-167,379,60,38,Gold,TextAlignmentOptions.Center).richText=false;
+            TextAt(panel,"Level "+player.PlayerLevel,0,-229,360,54,31,Ice,TextAlignmentOptions.Center);
+            var info=Picture(card,"Attributes",art.inset,222,-26,634,574).transform;
+            var stamina=player.GetComponent<PlayerStamina>();
+            if(!stamina) stamina=UnityEngine.Object.FindFirstObjectByType<PlayerStamina>();
+            void Row(int index,string label,string value,Color32 color)
+            {
+                float y=225-index*56;
+                TextAt(info,label,-134,y,294,49,28,White);
+                TextAt(info,value,153,y,249,49,29,color,TextAlignmentOptions.Right);
+            }
+            Row(0,"Health",$"{player.CurrentHealth:0} / {player.MaxHealth:0}",new Color32(255,147,139,255));
+            Row(1,"Stamina",stamina?$"{stamina.CurrentStamina:0} / {stamina.MaxStamina:0}":"—",Ice);
+            Row(2,"Experience",$"{player.CurrentExperience} / {player.RequiredExperience}",Gold);
+            Row(3,"Attack multiplier",$"{player.GetAttackDamage(1f):0.00}x",White);
+            Row(4,"Base defense",$"{player.Defense:0.##}",White);
+            Row(5,"Speed",$"{player.Speed:0.##}",White);
+            Row(6,"Attack speed",$"{player.AttackSpeedMultiplier:0.00}x",White);
+            Row(7,"Critical chance",$"{player.CriticalChance:0.#}%",Gold);
+            Row(8,"Critical damage",$"{player.CriticalDamage:0.#}%",Gold);
+        }
+
         void OpenSettings() { if (CanOpen()) Show(Page.Settings); }
         void OpenJournal()
         {
@@ -179,7 +235,8 @@ namespace Era.Hud
         }
         void Show(Page next)
         {
-            if (page==Page.Closed)
+            if (!home && page==Page.Closed) AudioManager.Instance?.PlaySound(SoundType.PanelOpen);
+        if (page==Page.Closed)
             {
                 selection=EventSystem.current ? EventSystem.current.currentSelectedGameObject : null;
                 if (inputShield)
@@ -206,8 +263,10 @@ namespace Era.Hud
             float h=confirm?474:780;
             float w=confirm?882:1180;
             card=Picture(shade,next.ToString(),art.royal,0,-22,w,h).rectTransform;
-            var title=next==Page.Settings?art.settings:confirm?art.leave:art.journalTitle;
+            var title=next==Page.Profile?art.action:next==Page.Settings?art.settings:confirm?art.leave:art.journalTitle;
             var banner=Picture(card,"Title",title,0,h/2-9,confirm?614:656,139);
+            if (next==Page.Profile)
+                TextAt(banner.transform,"CHARACTER",0,0,500,84,43,Gold,TextAlignmentOptions.Center);
             var glint=banner.gameObject.AddComponent<TamerGlint>();
             glint.enabled=false; glint.star=art.gleam; glint.enabled=true;
             if (confirm) Confirm();
@@ -215,6 +274,7 @@ namespace Era.Hud
             {
                 ButtonAt(card,"Close",art.action,472,316,155,63,Close);
                 if (page==Page.Settings) Settings();
+                else if (page==Page.Profile) Profile();
                 else Journal();
             }
         }
@@ -228,7 +288,8 @@ namespace Era.Hud
         {
             if (leaving) return;
             PlayerPrefs.Save();
-            if (shade) { shade.gameObject.SetActive(false); Destroy(shade.gameObject); }
+            if (!home) AudioManager.Instance?.PlaySound(SoundType.PanelClose);
+        if (shade) { shade.gameObject.SetActive(false); Destroy(shade.gameObject); }
             shade=null; card=null;
             Resume();
             page=Page.Closed;

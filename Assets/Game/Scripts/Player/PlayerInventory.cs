@@ -840,6 +840,7 @@ public class PlayerInventory : MonoBehaviour
 
         OnInventoryChanged?.Invoke();
 
+        AudioManager.Instance?.PlaySound(isCard ? SoundType.CardPickup : SoundType.ItemPickup);
         Debug.Log(
             "Added " + amount + " x " + item.itemName
         );

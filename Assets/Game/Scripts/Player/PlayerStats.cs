@@ -133,6 +133,7 @@ public class PlayerStats : MonoBehaviour
 
         float actualDamage =
         previousHealth - CurrentHealth;
+        if(actualDamage>0f) AudioManager.Instance?.PlaySound(SoundType.PlayerHit);
 
         if (hitEffect != null)
             hitEffect.PlayHitEffect(
@@ -149,6 +150,7 @@ public class PlayerStats : MonoBehaviour
             if (invulnerability != null)
                 invulnerability.ClearImmunity();
 
+            AudioManager.Instance?.PlaySound(SoundType.PlayerDeath);
             OnPlayerDeath?.Invoke();
             return;
         }
@@ -183,6 +185,7 @@ public class PlayerStats : MonoBehaviour
             invulnerability.ActivateRespawnImmunity();
 
         OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+        AudioManager.Instance?.PlaySound(SoundType.PlayerRespawn);
         OnPlayerRespawn?.Invoke();
     }
 

@@ -158,6 +158,10 @@ public class MonsterSkillExecutor : MonoBehaviour
         if (skill == null)
             return;
 
+        var cue = skill.skillEffect == MonsterSkillEffect.Heal ? SoundType.Healing :
+            (wildController && wildController.Data && wildController.Data.monsterName == "Golem")
+                ? SoundType.AreaAttack : SoundType.SkillActivation;
+        AudioManager.Instance?.PlaySoundAtPosition(cue, transform.position);
         // Store companion cooldown in OwnedMonster.
         if (IsCompanion)
         {

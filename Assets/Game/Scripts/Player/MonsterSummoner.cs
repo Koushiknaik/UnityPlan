@@ -235,6 +235,7 @@ public class MonsterSummoner : MonoBehaviour
         }
 
         summoned[index] = companion;
+        AudioManager.Instance?.PlaySound(SoundType.MonsterSummon);
 
         CompanionHealth health =
             instance.GetComponent<CompanionHealth>();
@@ -745,6 +746,7 @@ public class MonsterSummoner : MonoBehaviour
                 return;
             }
 
+            AudioManager.Instance?.PlaySound(SoundType.MonsterRecall);
             summoned[index].gameObject.SetActive(false);
 
             Destroy(summoned[index].gameObject);

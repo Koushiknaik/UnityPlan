@@ -130,6 +130,7 @@ public class MonsterHealth : MonoBehaviour
         );
 
         float actualDamage = previousHealth - CurrentHealth;
+        if(actualDamage>0f) AudioManager.Instance?.PlaySoundAtPosition(SoundType.MonsterHit,transform.position);
 
         if (hitEffect != null)
             hitEffect.PlayHitEffect(

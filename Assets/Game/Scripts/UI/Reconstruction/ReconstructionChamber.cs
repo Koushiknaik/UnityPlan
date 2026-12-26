@@ -102,6 +102,7 @@ public class ReconstructionChamber : MonoBehaviour
             return false;
         }
 
+        AudioManager.Instance?.PlaySound(SoundType.ReconstructionStart);
         OnChamberChanged?.Invoke();
 
         Debug.Log(
@@ -158,6 +159,7 @@ public class ReconstructionChamber : MonoBehaviour
 
         ClearJob();
 
+        AudioManager.Instance?.PlaySound(SoundType.ReconstructionComplete);
         OnChamberChanged?.Invoke();
 
         // Report quest progress

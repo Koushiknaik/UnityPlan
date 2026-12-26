@@ -391,6 +391,7 @@ public class QuestManager : MonoBehaviour
             return;
         }
 
+        AudioManager.Instance?.PlaySound(SoundType.Objective);
         Debug.Log(
             "[NEXT OBJECTIVE] " +
             CurrentObjective.objectiveName
@@ -411,6 +412,7 @@ public class QuestManager : MonoBehaviour
 
         OnQuestUpdated?.Invoke();
 
+        AudioManager.Instance?.PlaySound(SoundType.QuestFinished);
         OnQuestCompleted?.Invoke(activeQuest);
     }
 

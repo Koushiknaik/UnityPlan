@@ -50,7 +50,8 @@ public enum SoundType
     UIButton,
     UIError,
     PanelOpen,
-    PanelClose
+    PanelClose,
+    WoodStep, WaterStep, Objective, QuestFinished, Door, Dialogue
 }
 
 [Serializable]
@@ -135,6 +136,7 @@ public class AudioManager : MonoBehaviour
 
         LoadVolumeSettings();
         InitializeSoundLibrary();
+        AddWorldSounds();
         InitializeMusicSource();
         InitializeSoundPool();
     }
@@ -174,6 +176,51 @@ public class AudioManager : MonoBehaviour
                 sound
             );
         }
+    }
+
+    // Preserve Inspector assignments and fill only missing sounds.
+    private readonly Dictionary<SoundType,float> lastCue = new();
+    private void AddWorldSounds()
+    {
+        var bank=Resources.Load<Era.Hud.TamerMenuArt>("TamerMenuArt");
+        if(!bank) return;
+        void Add(SoundType key,float volume,params AudioClip[] clips)
+        {
+            if(soundLibrary.TryGetValue(key,out var old) && old.clips!=null &&
+               Array.Exists(old.clips,c=>c!=null)) return;
+            soundLibrary[key]=new SoundEntry { soundType=key, clips=clips, volume=volume,
+                minPitch=.91f, maxPitch=1.09f };
+        }
+        Add(SoundType.Footstep,.17f,bank.stepA,bank.stepB);
+        Add(SoundType.WoodStep,.18f,bank.timberA,bank.timberB);
+        Add(SoundType.WaterStep,.19f,bank.drop,bank.splash);
+        Add(SoundType.Door,.28f,bank.timberB);
+        Add(SoundType.Dialogue,.13f,bank.clack);
+        Add(SoundType.Objective,.24f,bank.drop);
+        Add(SoundType.QuestFinished,.48f,bank.magic);
+        Add(SoundType.PlayerAttack,.3f,bank.clack);
+        Add(SoundType.PlayerHit,.35f,bank.stepB);
+        Add(SoundType.PlayerDeath,.43f,bank.impact);
+        Add(SoundType.PlayerRespawn,.34f,bank.magic);
+        Add(SoundType.MonsterHit,.24f,bank.timberA,bank.timberB);
+        Add(SoundType.MonsterDeath,.32f,bank.impact);
+        Add(SoundType.MonsterSummon,.28f,bank.magic);
+        Add(SoundType.MonsterRecall,.28f,bank.drop);
+        Add(SoundType.AreaAttack,.27f,bank.impact);
+        Add(SoundType.SkillActivation,.21f,bank.splash);
+        Add(SoundType.Healing,.23f,bank.magic);
+        Add(SoundType.CardPickup,.3f,bank.drop);
+        Add(SoundType.ItemPickup,.24f,bank.clack);
+        Add(SoundType.ReconstructionStart,.3f,bank.splash);
+        Add(SoundType.ReconstructionComplete,.39f,bank.magic);
+        Add(SoundType.LevelUp,.45f,bank.magic);
+        Add(SoundType.EvolutionStart,.3f,bank.impact);
+        Add(SoundType.EvolutionAura,.14f,bank.drop);
+        Add(SoundType.EvolutionSuccess,.42f,bank.magic);
+        Add(SoundType.EvolutionFailure,.35f,bank.impact);
+        Add(SoundType.UIButton,.22f,bank.clack);
+        Add(SoundType.PanelOpen,.17f,bank.drop);
+        Add(SoundType.PanelClose,.14f,bank.clack);
     }
 
     private void InitializeMusicSource()
@@ -309,6 +356,12 @@ public class AudioManager : MonoBehaviour
             return null;
         }
 
+        if(!loop && (soundType==SoundType.MonsterHit || soundType==SoundType.SkillActivation ||
+            soundType==SoundType.AreaAttack || soundType==SoundType.ItemPickup || soundType==SoundType.Healing))
+        {
+            if(lastCue.TryGetValue(soundType,out float last) && Time.unscaledTime-last<.12f) return null;
+            lastCue[soundType]=Time.unscaledTime;
+        }
         AudioClip clip = GetRandomClip(sound);
 
         if (clip == null)

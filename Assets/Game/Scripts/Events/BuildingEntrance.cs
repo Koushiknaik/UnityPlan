@@ -42,6 +42,7 @@ public class BuildingEntrance : MonoBehaviour
             return;
 
         nextTeleportTime = Time.time + teleportCooldown;
+        AudioManager.Instance?.PlaySound(SoundType.Door);
 
         ScreenTransition.Instance.Transition(player, destination);
     }

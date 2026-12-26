@@ -93,6 +93,7 @@ public class DialogueUI : MonoBehaviour
         previousTimeScale = Time.timeScale;
 
         IsOpen = true;
+        AudioManager.Instance?.PlaySound(SoundType.Dialogue);
 
         Time.timeScale = 0f;
 
