@@ -55,7 +55,7 @@ public class MonsterSkillExecutor : MonoBehaviour
         get
         {
             float value = IsCompanion
-                ? companionController.Monster.attack
+                ? companionController.Monster.attack * PlayerInventory.BondFactor(companionController.Monster.favorability)
                 : Data.damage;
 
             return value * CombatStatus.Factor(

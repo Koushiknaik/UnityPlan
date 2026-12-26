@@ -882,6 +882,109 @@ public class PlayerInventory : MonoBehaviour
     ) + " seconds"
 );
     }
+    // Bond lives on each owned beast. Keep the saved base stats unchanged.
+    public static float BondFactor(int points) => 1f + Mathf.Clamp(points - 20, 0, 80) * .0025f;
+
+    public sealed class Recipe
+    {
+        public readonly ItemData output, first, second;
+        public readonly int count, extra, bond;
+
+        public Recipe(ItemDatabase db, string product, string a, int amount, string b = null, int more = 0, int gain = 0)
+        {
+            output = db.GetItem(product);
+            first = db.GetItem(a);
+            second = db.GetItem(b);
+            count = amount;
+            extra = more;
+            bond = gain;
+        }
+        public bool Valid => output && output.itemType == ItemType.Consumable &&
+            first && first.itemType == ItemType.Material && count > 0 &&
+            (extra == 0 || (extra > 0 && second && first != second && second.itemType == ItemType.Material));
+    }
+
+    Recipe[] recipes;
+    public IReadOnlyList<Recipe> Recipes
+    {
+        get
+        {
+            if (recipes == null)
+            {
+                var db = Resources.Load<ItemDatabase>("SaveSystem/ItemDatabase");
+                const string gel = "Slime_Gel_Skill", essence = "Slime_Essense_Skill";
+                recipes = new Recipe[] {
+                    new Recipe(db, "Small_Healt_postion_Item", gel, 2),
+                    new Recipe(db, "tonic_verdant", gel, 3, "ore_frost_quartz", 1),
+                    new Recipe(db, "elixir_ruby", essence, 2, "ore_star_amethyst", 1),
+                    new Recipe(db, "food_paw_biscuit", gel, 1, "ore_copper_ore", 1, 5),
+                    new Recipe(db, "food_starlight_jelly", essence, 1, "ore_star_amethyst", 1, 15)
+                };
+            }
+            return recipes;
+        }
+    }
+
+    public string CraftOne(int index)
+    {
+        if (index < 0 || index >= Recipes.Count || !Recipes[index].Valid)
+            return "Recipe unavailable";
+        Recipe recipe = Recipes[index];
+        // Reserve ingredients first so a full pack can reuse a newly emptied slot.
+        int a = recipe.count, b = recipe.extra, free = -1, stack = -1;
+        int[] take = new int[unlockedSlots];
+        for (int i = 0; i < unlockedSlots; i++)
+        {
+            var slot = items[i];
+            if (slot.itemData == recipe.first)
+            {
+                take[i] = Mathf.Min(a, slot.quantity);
+                a -= take[i];
+            }
+            else if (recipe.second && slot.itemData == recipe.second)
+            {
+                take[i] = Mathf.Min(b, slot.quantity);
+                b -= take[i];
+            }
+            if (free < 0 && (slot.IsEmpty || (take[i] > 0 && slot.quantity == take[i]))) free = i;
+            if (stack < 0 && slot.itemData == recipe.output && recipe.output.stackable &&
+                slot.quantity < recipe.output.maxStack) stack = i;
+        }
+        if (a > 0 || b > 0) return "Gather the missing ingredients first";
+        int dest = stack >= 0 ? stack : free;
+        if (dest < 0) return "Pack full. Free a slot first.";
+        for (int i = 0; i < unlockedSlots; i++)
+            if (take[i] > 0) RemoveFromSlot(items[i], take[i]);
+        var target = items[dest];
+        target.itemData = recipe.output;
+        target.quantity = stack >= 0 ? target.quantity + 1 : 1;
+        target.cardExpirationTicks.Clear();
+        OnInventoryChanged?.Invoke();
+        AudioManager.Instance?.PlaySound(SoundType.ItemPickup);
+        return "Crafted  " + recipe.output.itemName + "   +1";
+    }
+
+    public string FeedBeast(int index, OwnedMonster beast, MonsterSummoner summoner)
+    {
+        if (index < 0 || index >= Recipes.Count || !Recipes[index].Valid || Recipes[index].bond <= 0)
+            return "Choose a treat";
+        var companion = summoner ? summoner.GetCompanion(beast) : null;
+        if (!companion || !companion.isActiveAndEnabled || beast == null || beast.isDead || beast.currentHealth <= 0)
+            return "Summon this beast first";
+        if (companion.IsEvolving) return "Wait until evolution finishes";
+        if (beast.favorability >= 100) return "Bond is already at its maximum";
+        var food = Recipes[index];
+        int before = beast.favorability;
+        beast.favorability = Mathf.Min(100, before + food.bond);
+        // RemoveItem signals the save manager, which must see the updated bond.
+        if (!RemoveItem(food.output, 1))
+        {
+            beast.favorability = before;
+            return "Craft " + food.output.itemName + " first";
+        }
+        return "Bond  +" + (beast.favorability - before) + "    " + beast.favorability + " / 100";
+    }
+
     public int GetItemCount(ItemData item)
     {
         if (item == null)

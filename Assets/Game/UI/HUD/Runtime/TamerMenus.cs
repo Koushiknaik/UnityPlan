@@ -15,7 +15,7 @@ namespace Era.Hud
     // same settings, including when the project is started from the editor.
     public sealed class TamerMenus : MonoBehaviour
     {
-        enum Page { Closed, Settings, Journal, Profile, Confirm }
+        enum Page { Closed, Settings, Journal, Profile, Confirm, Workshop }
         Page page;
         TamerMenuArt art;
         bool home, paused, leaving, history;
@@ -32,7 +32,49 @@ namespace Era.Hud
         QuestManager quests;
         ValleyMenu valley;
         CanvasGroup inputShield;
-        bool previousInteractable;
+        bool previousInteractable, previousRaycasts;
+        MonsterCollectionUI packs;
+        Button packBond, packLore;
+
+        void OnEnable()
+        {
+            if (gameObject.scene.name != "village_sample") return;
+            // Packs starts hidden. Bind its two real controls before it is opened.
+            foreach (var root in gameObject.scene.GetRootGameObjects())
+            {
+                packs=root.GetComponentInChildren<MonsterCollectionUI>(true);
+                if (!packs) continue;
+                var holder=packs.transform.Find("Button Holder");
+                if (!holder) continue;
+                packBond=FindButton(holder,"Bond Button");
+                packLore=FindButton(holder,"Lore Button");
+                if (packBond) packBond.onClick.AddListener(OpenPackBond);
+                if (packLore) packLore.onClick.AddListener(OpenPackLore);
+                break;
+            }
+        }
+
+        void OpenPackBond() => OpenPackTab(1);
+        void OpenPackLore() => OpenPackTab(2);
+
+        void OpenPackTab(int tab)
+        {
+            // The pack itself may already have paused the game.
+            if (page!=Page.Closed || leaving || !art || !packs) return;
+            var selected=packs.SelectedMonster;
+            bag=FindFirstObjectByType<PlayerInventory>();
+            collection=FindFirstObjectByType<MonsterCollection>();
+            summons=FindFirstObjectByType<MonsterSummoner>();
+            beastIndex=0;
+            if (collection && selected!=null)
+            {
+                var beasts=collection.OwnedMonsters;
+                for (int i=0;i<beasts.Count;i++)
+                    if (beasts[i]==selected) { beastIndex=i; break; }
+            }
+            Click();
+            WorkshopPage(tab);
+        }
         int offset;
         TMP_Text error;
         static readonly Color32 Gold = new Color32(255,218,140,255);
@@ -202,6 +244,167 @@ namespace Era.Hud
             Show(Page.Profile);
         }
 
+        int recipeIndex, beastIndex, workshopTab;
+        string workshopNote = "";
+        PlayerInventory bag;
+        MonsterSummoner summons;
+        MonsterCollection collection;
+
+        void OpenWorkshop()
+        {
+            bag=FindFirstObjectByType<PlayerInventory>();
+            collection=FindFirstObjectByType<MonsterCollection>();
+            summons=FindFirstObjectByType<MonsterSummoner>();
+            beastIndex=0;
+            if (collection && summons)
+                for (int i=0;i<collection.OwnedMonsters.Count;i++)
+                    if (summons.GetCompanion(collection.OwnedMonsters[i])) { beastIndex=i; break; }
+            WorkshopPage(0);
+        }
+
+        void WorkshopPage(int tab,string notice="")
+        {
+            workshopTab=tab;
+            workshopNote=notice;
+            Show(Page.Workshop);
+        }
+
+        void Workshop()
+        {
+            string[] tabs={"Craft","Bond","Lore"};
+            for(int i=0;i<tabs.Length;i++)
+            {
+                int j=i;
+                ButtonAt(card,tabs[i],workshopTab==i?art.choice:art.action,
+                    (i-1)*294,224,275,72,()=>WorkshopPage(j));
+            }
+            if(!bag) { TextAt(card,"Inventory unavailable",0,0,750,80,32,Gold,TextAlignmentOptions.Center); return; }
+            if(workshopTab==0) CraftPage();
+            else BeastPage();
+            TextAt(card,workshopNote,0,-311,1020,49,26,Ice,TextAlignmentOptions.Center);
+        }
+
+        void CraftPage()
+        {
+            var list=bag.Recipes;
+            for(int i=0;i<list.Count;i++)
+            {
+                int j=i;
+                var r=list[i];
+                var btn=ButtonAt(card,"",i==recipeIndex?art.choice:art.action,-311,130-i*88,442,84,
+                    ()=>{recipeIndex=j; WorkshopPage(0);});
+                if(!r.Valid) { btn.interactable=false; continue; }
+                Picture(btn.transform,"Product",r.output.icon,-153,0,61,61);
+                TextAt(btn.transform,r.output.itemName,23,0,272,55,26,White);
+                TextAt(btn.transform,bag.GetItemCount(r.output).ToString(),164,0,55,52,23,Gold,TextAlignmentOptions.Center);
+            }
+            var selected=list[recipeIndex];
+            if(!selected.Valid) { workshopNote="Recipe unavailable"; return; }
+            var box=Picture(card,"Recipe",art.inset,228,-52,611,449).transform;
+            Picture(box,"Product",selected.output.icon,-214,144,106,106);
+            TextAt(box,selected.output.itemName,57,170,390,50,32,Gold);
+            TextAt(box,selected.output.description,57,114,390,76,24,White);
+            void Ingredient(ItemData item,int amount,int y)
+            {
+                if(!item) return;
+                int have=bag.GetItemCount(item);
+                Picture(box,"Ingredient",item.icon,-218,y,54,54);
+                TextAt(box,item.itemName,-15,y,312,53,26,White);
+                TextAt(box,have+" / "+amount,191,y,126,53,26,
+                    have>=amount?Ice:new Color32(255,154,129,255),TextAlignmentOptions.Right);
+            }
+            Ingredient(selected.first,selected.count,27);
+            Ingredient(selected.second,selected.extra,-43);
+            ButtonAt(box,"Craft one",art.accept,0,-148,377,81,()=>
+                WorkshopPage(0,bag.CraftOne(recipeIndex)));
+            if(workshopNote=="") workshopNote="Buy Slime materials at the Lantern Market. Mine minerals around the village.";
+        }
+
+        void BeastPage()
+        {
+            var beasts=collection?collection.OwnedMonsters:null;
+            if(beasts==null || beasts.Count==0)
+            {
+                TextAt(card,"Reconstruct your first beast to open its bond and lore.",0,-25,930,140,34,Gold,TextAlignmentOptions.Center);
+                return;
+            }
+            beastIndex=Mathf.Clamp(beastIndex,0,beasts.Count-1);
+            var beast=beasts[beastIndex];
+            if(beast==null || !beast.monsterData) return;
+            var data=beast.monsterData;
+            var ally=summons?summons.GetCompanion(beast):null;
+            bool active=ally && ally.isActiveAndEnabled && !beast.isDead && beast.currentHealth>0;
+            var left=Picture(card,"Beast",art.inset,-330,-51,407,451).transform;
+            TextAt(left,string.IsNullOrEmpty(beast.nickname)?data.monsterName:beast.nickname,
+                0,172,352,53,32,Gold,TextAlignmentOptions.Center).richText=false;
+            Picture(left,"Glow",art.gleam,0,35,232,232).color=new Color(.23f,.81f,1,.23f);
+            Picture(left,"Portrait",data.displaySprite?data.displaySprite:data.icon,0,32,270,216);
+            TextAt(left,"Lv. "+beast.level+"   /   "+(active?"Summoned":"In pack"),
+                0,-95,350,49,25,active?Ice:Dim,TextAlignmentOptions.Center);
+            void Move(int direction)
+            {
+                beastIndex=(beastIndex+direction+beasts.Count)%beasts.Count;
+                WorkshopPage(workshopTab);
+            }
+            ButtonAt(left,"Prev",art.action,-115,-162,117,58,()=>Move(-1)).interactable=beasts.Count>1;
+            TextAt(left,(beastIndex+1)+" / "+beasts.Count,0,-162,99,49,23,Gold,TextAlignmentOptions.Center);
+            ButtonAt(left,"Next",art.action,115,-162,117,58,()=>Move(1)).interactable=beasts.Count>1;
+
+            var panel=Picture(card,"Field notes",art.inset,215,-51,645,451).transform;
+            if(workshopTab==2)
+            {
+                TextAt(panel,data.monsterName,0,157,540,58,36,Gold);
+                TextAt(panel,data.element+"    /    "+data.rarity,0,102,540,43,26,Ice);
+                TextAt(panel,BeastLore(data),0,-48,540,232,28,White);
+                if(workshopNote=="") workshopNote="Field notes   /   "+data.monsterName;
+                return;
+            }
+            int points=Mathf.Clamp(beast.favorability,0,100);
+            float factor=PlayerInventory.BondFactor(points);
+            string mood=points>=100?"Soulmates":points>=80?"Devoted":points>=50?"Happy":points>=20?"Friendly":"Neutral";
+            TextAt(panel,mood, -101,177,336,51,32,Gold);
+            TextAt(panel,points+" / 100",179,177,185,51,28,Ice,TextAlignmentOptions.Right);
+            Picture(panel,"Bond track",null,0,133,538,15).color=new Color(.04f,.08f,.11f,.92f);
+            float width=538*points/100f;
+            Picture(panel,"Bond progress",null,-269+width*.5f,133,width,15).color=Ice;
+            TextAt(panel,$"ATK {beast.attack*factor:0.#}     DEF {beast.defense*factor:0.#}     (+{(factor-1)*100:0.##}%)",
+                0,84,546,51,27,White,TextAlignmentOptions.Center);
+            for(int i=3;i<bag.Recipes.Count;i++)
+            {
+                int index=i;
+                var recipe=bag.Recipes[i];
+                if(!recipe.Valid) continue;
+                float y=2-(i-3)*106;
+                int have=bag.GetItemCount(recipe.output);
+                Picture(panel,"Treat",recipe.output.icon,-226,y,82,82);
+                TextAt(panel,recipe.output.itemName,-48,y+18,246,43,26,Gold);
+                TextAt(panel,"Owned "+have+"    +"+Mathf.Min(recipe.bond,100-points)+" bond",-48,y-22,246,41,23,Ice);
+                ButtonAt(panel,"Feed",art.accept,183,y,171,70,()=>
+                {
+                    if(!collection || collection.GetMonsterByID(beast.uniqueID)!=beast) return;
+                    string result=bag.FeedBeast(index,beast,summons);
+                    collection.RefreshCollection();
+                    WorkshopPage(1,result);
+                }).interactable=active && !ally.IsEvolving && points<100 && have>0;
+            }
+            if(workshopNote=="") workshopNote=!active?"Summon this beast to feed it.":ally.IsEvolving?"Wait until evolution finishes.":
+                points>=100?"Maximum bond reached.":"Craft treats to grow closer. Each point above 20 adds 0.25% to ATK and DEF.";
+        }
+
+        static string BeastLore(MonsterData data)
+        {
+            switch(data.monsterID)
+            {
+                case "slime": return "After the meteor rains, villagers noticed drops of water rolling uphill. The first tamers learned to tell a curious Slime from a puddle by offering it a crumb of bread.";
+                case "Slime_Aqua_Monster": return "An Aqua Slime remembers every current it has crossed. When danger draws near, it sends those currents back through the grass to slow a pursuer.";
+                case "Slime_Jade_Monster": return "Seeds sprout in the trail a Jade Slime leaves behind. Village gardeners welcome the little visitor, even when its roots catch their boots.";
+                case "Slime_Storm_Monster": return "On clear nights a Storm Slime lights up like a distant summer storm. Its tamer can feel the air crackle a heartbeat before it strikes.";
+                case "golem_01": return "Miners once followed a faint blue light through a collapsed tunnel. It belonged to a Golem holding up the roof. The sprout on its head still turns toward daylight.";
+                case "cinderkit_01": return "Cinderkit curls up beside warm vents and shelters its nose beneath its tail. A sudden flare at the tip is the only warning before it leaps.";
+                default: return string.IsNullOrEmpty(data.description)?"No field notes yet.":data.description;
+            }
+        }
+
         void Profile()
         {
             var panel=Picture(card,"Portrait",art.inset,-324,-26,426,574).transform;
@@ -255,7 +458,9 @@ namespace Era.Hud
                 if (inputShield)
                 {
                     previousInteractable=inputShield.interactable;
+                    previousRaycasts=inputShield.blocksRaycasts;
                     inputShield.interactable=false;
+                    inputShield.blocksRaycasts=false;
                 }
                 if (!home)
                 {
@@ -277,17 +482,20 @@ namespace Era.Hud
             float w=confirm?882:1180;
             card=Picture(shade,next.ToString(),art.royal,0,-22,w,h).rectTransform;
             TamerScreenLayout.FitWindow(card, new Vector2(0,-22), 145);
-            var title=next==Page.Profile?art.action:next==Page.Settings?art.settings:confirm?art.leave:art.journalTitle;
+            var title=(next==Page.Profile || next==Page.Workshop)?art.action:next==Page.Settings?art.settings:confirm?art.leave:art.journalTitle;
             var banner=Picture(card,"Title",title,0,h/2-9,confirm?614:656,139);
-            if (next==Page.Profile)
-                TextAt(banner.transform,"CHARACTER",0,0,500,84,43,Gold,TextAlignmentOptions.Center);
+            if (next==Page.Profile || next==Page.Workshop)
+                TextAt(banner.transform,next==Page.Profile?"CHARACTER":"BEAST WORKSHOP",0,0,500,84,43,Gold,TextAlignmentOptions.Center);
             var glint=banner.gameObject.AddComponent<TamerGlint>();
             glint.enabled=false; glint.star=art.gleam; glint.enabled=true;
             if (confirm) Confirm();
             else
             {
                 ButtonAt(card,"Close",art.action,472,316,155,63,Close);
-                if (page==Page.Settings) Settings();
+                if (page==Page.Profile || page==Page.Journal)
+                    ButtonAt(card,"Craft & Bond",art.choice,-428,313,246,65,OpenWorkshop);
+                if (page==Page.Workshop) Workshop();
+                else if (page==Page.Settings) Settings();
                 else if (page==Page.Profile) Profile();
                 else Journal();
             }
@@ -295,7 +503,11 @@ namespace Era.Hud
 
         void Resume()
         {
-            if (inputShield && page!=Page.Closed) inputShield.interactable=previousInteractable;
+            if (inputShield && page!=Page.Closed)
+            {
+                inputShield.interactable=previousInteractable;
+                inputShield.blocksRaycasts=previousRaycasts;
+            }
             if (paused) { Time.timeScale=previousScale; paused=false; }
         }
         void Close()
@@ -315,6 +527,8 @@ namespace Era.Hud
             if (quests) quests.OnQuestUpdated-=QuestChanged;
             if (gear) gear.onClick.RemoveListener(OpenSettings);
             if (book) book.onClick.RemoveListener(OpenJournal);
+            if (packBond) packBond.onClick.RemoveListener(OpenPackBond);
+            if (packLore) packLore.onClick.RemoveListener(OpenPackLore);
             Resume();
         }
 

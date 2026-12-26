@@ -87,7 +87,7 @@ public static class OfflineEvolutionCombat
             evolution.incomingCriticalMultiplier * 100f,
             enemy.element,
             targetData.element,
-            target.defense,
+            target.defense * PlayerInventory.BondFactor(target.favorability),
             random
         );
     }
@@ -99,7 +99,7 @@ public static class OfflineEvolutionCombat
         System.Random random)
     {
         return CalculateDamage(
-            defender.attack,
+            defender.attack * PlayerInventory.BondFactor(defender.favorability),
             defender.criticalChance,
             defender.criticalDamage,
             defenderData.element,

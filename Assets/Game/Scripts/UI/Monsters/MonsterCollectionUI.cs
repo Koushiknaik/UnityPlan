@@ -389,12 +389,12 @@ public class MonsterCollectionUI : MonoBehaviour
 
         SetText(
             attackText,
-            selectedMonster.attack.ToString("0")
+            (selectedMonster.attack * PlayerInventory.BondFactor(selectedMonster.favorability)).ToString("0")
         );
 
         SetText(
             defenseText,
-            selectedMonster.defense.ToString("0")
+            (selectedMonster.defense * PlayerInventory.BondFactor(selectedMonster.favorability)).ToString("0")
         );
 
         SetText(
@@ -417,7 +417,7 @@ public class MonsterCollectionUI : MonoBehaviour
 
         SetText(
             favorabilityText,
-            selectedMonster.favorability.ToString("+0;-0;0")
+            selectedMonster.favorability + "/100"
         );
 
         SetText(descriptionText, data.description);

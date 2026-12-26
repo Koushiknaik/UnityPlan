@@ -4,7 +4,7 @@ using UnityEngine;
 // One unlit, vertex-coloured mesh per spell. No physics or per-droplet objects.
 public sealed class SlimeWaterFX : MonoBehaviour
 {
-    enum Shape { Volley, Lance, Echo, Crescent, Burst, Pool, Spring, Ward, Charge, Storm, Briar, Tide }
+    enum Shape { Volley, Lance, Echo, Crescent, Burst, Pool, Spring, Ward, Charge, Storm, Briar, Tide, Pearl, Dew, Slam, Wake, Mantle, Breaker, Pop }
     Shape shape;
     Transform target;
     Mesh mesh;
@@ -43,7 +43,8 @@ public sealed class SlimeWaterFX : MonoBehaviour
         Shape kind;
         switch (skill.skillID)
         {
-            case "bubble_shot": case "healing_droplet":
+            case "bubble_shot": kind = Shape.Pearl; break;
+            case "healing_droplet": kind = Shape.Dew; break;
             case "slime_bubble_volley": kind = Shape.Volley; break;
             case "slime_torrent_lance": kind = Shape.Lance; break;
             case "slime_echo_bubble": kind = Shape.Echo; break;
@@ -62,7 +63,7 @@ public sealed class SlimeWaterFX : MonoBehaviour
         switch (skill.skillID)
         {
             case "healing_droplet": Create(Shape.Ward,point,null,.5f,.8f,Mint); break;
-            case "bubble_shot": Create(Shape.Burst,point,null,.42f,.62f,Aqua); break;
+            case "bubble_shot": Create(Shape.Pop,point,null,.42f,.74f,Aqua); break;
             case "slime_bubble_volley": Create(Shape.Burst,point,null,.32f,.46f,Aqua); break;
             case "slime_torrent_lance": Create(Shape.Burst,point,null,.37f,.75f,Ice); break;
             case "slime_echo_bubble": Create(Shape.Burst,point,null,.45f,.7f,Violet); break;
@@ -81,15 +82,16 @@ public sealed class SlimeWaterFX : MonoBehaviour
         else if (skill.skillID == "slime_maelstrom")
             Create(Shape.Pool, zone.position, zone, area.duration, area.radius, Aqua);
         else if (skill.skillID == "slime_water_burst")
-            Create(Shape.Burst, zone.position, null, .55f, area.radius, Aqua);
+            Create(Shape.Breaker, zone.position, null, .65f, area.radius, Aqua);
         else if (skill.skillID == "slime_aqua_barrier")
             Create(Shape.Ward, zone.position, null, .6f, .68f, Aqua);
     }
 
-    public static void Spring(MonsterSkillData skill, Transform zone, SpawnAreaSkillEffectData area)
+    public static SlimeWaterFX Spring(MonsterSkillData skill, Transform zone, SpawnAreaSkillEffectData area)
     {
         if (skill.skillID == "healing_droplet")
-            Create(Shape.Spring, zone.position, zone, area.duration, area.radius, new Color(.2f,1,.59f));
+            return Create(Shape.Spring, zone.position, zone, area.duration, area.radius, Mint);
+        return null;
     }
 
     static SlimeWaterFX Create(Shape kind, Vector3 pos, Transform follow, float life, float size, Color ink)
@@ -250,6 +252,163 @@ public sealed class SlimeWaterFX : MonoBehaviour
         }
     }
 
+    // Track the actual movement, including a short lunge stopped by a wall.
+    Vector2 previous;
+    float surge;
+    float pulseAt = -100;
+    public void HealPulse() => pulseAt = Time.time;
+
+    public static void Wake(MonsterSkillData s, Transform body, float seconds)
+    {
+        if (s.skillID != "slime_bodyslam") return;
+        var wake = Create(Shape.Wake,body.position,body,seconds,.5f,Aqua);
+        if (wake) wake.previous = body.position;
+    }
+
+    public static void Slam(MonsterSkillData s, Vector2 at, Vector2 motion)
+    {
+        if (s.skillID != "slime_bodyslam") return;
+        var hit = Create(Shape.Slam,at+Vector2.up*.23f,null,.48f,1.05f,Aqua);
+        if (hit && motion.sqrMagnitude>.001f)
+            hit.transform.rotation = Quaternion.Euler(0,0,Mathf.Atan2(motion.y,motion.x)*Mathf.Rad2Deg);
+    }
+
+    public static SlimeWaterFX Mantle(Transform actor)
+    {
+        return Create(Shape.Mantle,actor.position,actor,0,.74f,Aqua);
+    }
+
+    void Bubble(Vector2 p, float r, Color ink, float alpha)
+    {
+        Arc(p,r,r,0,Tau,r,Fade(ink,.45f*alpha),24,false);
+        Arc(p,r,r,0,Tau,r*.19f,Fade(Ice,.92f*alpha),24,false);
+        Arc(p,r*.83f,r*.83f,1.43f,1.19f,r*.29f,Fade(Color.white,alpha),10);
+        Arc(p,r*.81f,r*.81f,4.15f,1.6f,r*.22f,Fade(ink,alpha),10);
+    }
+
+    void Pearl(float t)
+    {
+        bool heal = shape==Shape.Dew;
+        float r = (heal ? .255f : .30f) + .018f*Mathf.Sin(t*17);
+        for (int k=0;k<2;k++)
+        {
+            for (int i=0;i<=14;i++)
+            {
+                float v=i/14f;
+                float x=(k==0?1:-1)*(.092f+.061f*Mathf.Sin(v*8-t*16));
+                Vector2 p=new Vector2(x,-.17f-v*.97f);
+                Vector2 w=Vector2.right*(1-v)*.072f;
+                Pair(p-w,p+w,Fade(tint,.79f*(1-v)),Fade(Ice,0),i>0);
+            }
+        }
+        for(int j=0;j<4;j++)
+        {
+            float q=Mathf.Repeat(t*2.25f+j*.25f,1);
+            Vector2 p=new Vector2(.21f*Mathf.Sin(j*4+t*5),-.22f-q);
+            Arc(p,.062f,.062f,0,Tau,.034f,Fade(tint,1-q),10,false);
+        }
+        Bubble(Vector2.zero,r,tint,1);
+        Spark(Polar(2.28f+.23f*Mathf.Sin(t*9))*r,.055f,Ice);
+        if(heal) Cross(Vector2.zero,.129f,1);
+        else Bubble(new Vector2(.09f,-.07f),.071f,Aqua,.85f);
+    }
+
+    void Cross(Vector2 p, float size, float alpha)
+    {
+        Color c=Fade(Ice,alpha);
+        for(int j=0;j<2;j++)
+        {
+            Vector2 v=(j==0?Vector2.up:Vector2.right)*size;
+            Vector2 w=new Vector2(-v.y,v.x)*.3f;
+            Pair(p-v-w,p-v+w,c,c,false);
+            Pair(p+v-w,p+v+w,c,c,true);
+        }
+    }
+
+    void Sanctuary(float t, float u)
+    {
+        float a=Mathf.Clamp01((1-u)*8);
+        float beat=Mathf.Clamp01((Time.time-pulseAt)/.8f);
+        Arc(Vector2.zero,radius,radius,0,Tau,radius,Fade(Mint,.17f*a),48,false);
+        Arc(Vector2.zero,radius,radius,0,Tau,.10f,Fade(Mint,.95f*a),48,false);
+        float r=radius*(1-(1-beat)*(1-beat));
+        Arc(Vector2.zero,r,r,0,Tau,Mathf.Min(r,.24f),Fade(Ice,a*(1-beat)),44,false);
+        for(int j=0;j<6;j++)
+        {
+            float phi=Tau*j/6+t*.63f;
+            Arc(Vector2.zero,radius*.87f,radius*.96f,phi,.88f,.095f,Fade(Ice,a*.8f),14);
+            float q=Mathf.Repeat(t*.82f+j*.37f,1);
+            Vector2 p=Polar(phi)*radius*(.38f+.28f*(j%2))+Vector2.up*(q-.5f)*.68f;
+            Cross(p,.095f,a*Mathf.Sin(q*Mathf.PI));
+        }
+    }
+
+    void Shell(float t)
+    {
+        float r=radius*(.96f+.035f*Mathf.Sin(4*t));
+        Vector2 center=Vector2.up*.22f;
+        Bubble(center,r,Aqua,.57f);
+        for(int j=0;j<3;j++)
+        {
+            float phi=t*2.6f+j*Tau/3;
+            Arc(center,r*.97f,r*1.09f,phi,1.32f,.09f,Ice,19);
+            Spark(center+Polar(phi+.65f)*r,.04f+.02f*Mathf.Sin(t*8+j),Ice);
+        }
+    }
+
+    void Jet(float u)
+    {
+        Vector2 pos=transform.position;
+        Vector2 delta=pos-previous;
+        previous=pos;
+        if(delta.sqrMagnitude>.00001f)
+        {
+            surge=Mathf.Atan2(delta.y,delta.x);
+            transform.rotation=Quaternion.Euler(0,0,surge*Mathf.Rad2Deg);
+        }
+        float a=Mathf.Sin(u*Mathf.PI);
+        for(int side=-1;side<=1;side+=2)
+        {
+            for(int i=0;i<=16;i++)
+            {
+                float v=i/16f;
+                var p=new Vector2(.1f-1.27f*v,side*(.17f+.4f*v*v));
+                Pair(p,p+Vector2.up*side*(1-v)*.16f,Fade(Aqua,0),Fade(Ice,a*(1-v)),i>0);
+            }
+        }
+    }
+
+    void Spray(float u)
+    {
+        bool slam=shape==Shape.Slam;
+        bool wave=shape==Shape.Breaker;
+        float a=1-u;
+        float r=radius*(1-a*a*a);
+        Arc(Vector2.zero,r,r,0,Tau,Mathf.Min(r,.32f),Fade(Aqua,a),48,false);
+        int n=wave?16:9;
+        for (int i=0;i<n;i++)
+        {
+            float phi=slam?Mathf.Lerp(-1.34f,1.34f,i/(float)(n-1)):Tau*i/n;
+            float f=.72f+.24f*Mathf.Sin(i*7.22f);
+            Vector2 axis=Polar(phi);
+            Vector2 p=axis*r*f+Vector2.up*(u*a*(.9f+f));
+            float size=(.044f+.042f*f)*a;
+            Arc(p,size,size,0,Tau,size,Fade(Ice,a),9,false);
+            if(i%3==0) Spark(p,size*.78f,Ice);
+            if(wave || slam)
+            {
+                float width=wave ? .36f : .27f;
+                Arc(Vector2.zero,r*.81f,r,phi+u*.52f,width,Mathf.Min(r*.6f,.32f),Fade(Ice,a),12);
+            }
+        }
+        if(wave)
+        {
+            float back=radius*Mathf.Clamp01((u-.12f)*1.4f);
+            Arc(Vector2.zero,back,back,0,Tau,Mathf.Min(back,.14f),Fade(Ice,.8f*a),54,false);
+        }
+        if(slam) Spark(Vector2.zero,.23f*a*a,Ice);
+    }
+
     void LateUpdate()
     {
         float t = Time.time-born;
@@ -270,17 +429,11 @@ public sealed class SlimeWaterFX : MonoBehaviour
         }
         else if (shape==Shape.Storm || shape==Shape.Briar || shape==Shape.Tide) Pulse(u);
         else if (shape == Shape.Pool) Whirlpool(t,u);
-        else if (shape == Shape.Spring)
-        {
-            float fade = Mathf.Clamp01((1-u)*8);
-            Arc(Vector2.zero,radius,radius,0,Tau,.11f,Fade(tint,.85f*fade),52,false);
-            for (int i=0;i<10;i++)
-            {
-                float phase = Mathf.Repeat(t+i*.37f,1);
-                Vector2 pos = Polar(i*Tau/10+t*.4f)*radius*.78f + Vector2.up*(phase-.5f)*.6f;
-                Spark(pos,Mathf.Sin(phase*Mathf.PI)*.085f*fade,i%2==0 ? Ice : tint);
-            }
-        }
+        else if (shape == Shape.Spring) Sanctuary(t,u);
+        else if (shape == Shape.Pearl || shape == Shape.Dew) Pearl(t);
+        else if (shape == Shape.Mantle) Shell(t);
+        else if (shape == Shape.Wake) Jet(u);
+        else if (shape == Shape.Breaker || shape == Shape.Slam || shape == Shape.Pop) Spray(u);
         else if (shape == Shape.Burst || shape == Shape.Ward)
         {
             float r = radius*(1-(1-u)*(1-u));

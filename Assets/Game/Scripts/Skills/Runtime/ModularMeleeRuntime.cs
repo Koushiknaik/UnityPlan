@@ -98,6 +98,11 @@ public sealed class ModularMeleeRuntime
             Combat.Apply(s, source, b.effect, actor);
         }
         var fx = s.presentationProfile;
+        if (s.skillID == "slime_bodyslam")
+        {
+            SlimeWaterFX.Slam(s, at, source ? at - (Vector2)source.transform.position : Vector2.up);
+            at += Vector2.up * .18f;
+        }
         VillageMarketData.Impact(s, at);
         Combat.SpawnVFX(fx.hitVFX, at, fx.hitVFXDuration);
         if (fx.hitSound != null) AudioSource.PlayClipAtPoint(fx.hitSound, at);
@@ -200,6 +205,7 @@ public sealed class ModularMeleeRuntime
                 leapVisual != body.transform && leapVisual.IsChildOf(body.transform))
             { art = leapVisual; rest = art.localPosition; }
             CastFX(s, start);
+            SlimeWaterFX.Wake(s, body.transform, duration);
         }
 
         if (!impacted)

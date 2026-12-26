@@ -73,7 +73,7 @@ public class CompanionHealth : MonoBehaviour
         float finalDamage =
    CombatDamageSystem.ApplyDefense(
        damage,
-       Monster.defense *
+       Monster.defense * PlayerInventory.BondFactor(Monster.favorability) *
        CombatStatus.Factor(
            this,
            SkillStatusKind.Defense

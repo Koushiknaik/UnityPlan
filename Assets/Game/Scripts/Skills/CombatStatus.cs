@@ -13,6 +13,7 @@ public sealed class CombatStatus : MonoBehaviour
         public float value, end, next, shield;
         public int stacks;
         public GameObject fx;
+        public SlimeWaterFX shell;
         public bool friendly;
     }
     readonly List<Entry> entries = new List<Entry>();
@@ -140,13 +141,17 @@ public sealed class CombatStatus : MonoBehaviour
         var e = new Entry { data=d, source=from, value=amount, end=now+d.duration,
             next=now+Mathf.Max(0.05f,d.tickInterval), shield=amount, stacks=1, friendly=friendly };
         entries.Add(e);
+        if (d.kind == K.Shield && d.statusID == "aqua_barrier_shield")
+            e.shell = SlimeWaterFX.Mantle(transform);
         if (d.persistentVFX != null)
             e.fx = Instantiate(d.persistentVFX,transform.position,Quaternion.identity,transform);
     }
 
     void Remove(Entry e)
     {
-        if (entries.Remove(e) && e.fx != null) Destroy(e.fx);
+        if (!entries.Remove(e)) return;
+        if (e.fx) Destroy(e.fx);
+        if (e.shell) Destroy(e.shell.gameObject);
     }
 
     void Clear()

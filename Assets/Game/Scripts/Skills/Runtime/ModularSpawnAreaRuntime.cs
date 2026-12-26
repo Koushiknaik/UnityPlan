@@ -16,6 +16,7 @@ public sealed class ModularSpawnAreaRuntime : MonoBehaviour
     MonsterSkillExecutor source;
     SpawnAreaSkillEffectData profile;
     float expiresAt, nextPulse;
+    SlimeWaterFX spring;
     bool finished;
     bool initialized;
 
@@ -70,6 +71,7 @@ public sealed class ModularSpawnAreaRuntime : MonoBehaviour
         runtime.nextPulse=area.pulseImmediately ? now : now+area.tickInterval;
         runtime.initialized=true;
         activeAreas.Add(runtime);
+        runtime.spring = SlimeWaterFX.Spring(definition,root.transform,area);
 
         if (area.zoneVFX!=null)
         {
@@ -157,6 +159,7 @@ public sealed class ModularSpawnAreaRuntime : MonoBehaviour
 
     void Pulse()
     {
+        if (spring) spring.HealPulse();
         if (finished || !SourceAlive() || profile.pulseEffects==null)
         { Finish(false); return; }
 

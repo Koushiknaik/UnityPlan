@@ -1631,7 +1631,7 @@ public class CompanionController : MonoBehaviour
 
         float damage =
             CombatDamageSystem.CalculateDamage(
-               Monster.attack *
+               Monster.attack * PlayerInventory.BondFactor(Monster.favorability) *
 CombatStatus.Factor(this, SkillStatusKind.Attack),
 
 CombatStatus.Crit(this, Monster.criticalChance),
