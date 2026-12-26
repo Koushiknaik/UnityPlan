@@ -84,12 +84,12 @@ Shader "Tidevale/Contour Water" {
     }
     if(_LivingTerrain>.5){
       float4 region=tex2D(_Climate,.2+i.uv*.6);
-      float2 point=i.world;
+      float2 terrainXY=i.world;
       float clockTime=_Time.y;
-      float wave=sin(point.x*1.7+point.y*3.1-clockTime*1.25+sin(point.x*.93+clockTime));
+      float wave=sin(terrainXY.x*1.7+terrainXY.y*3.1-clockTime*1.25+sin(terrainXY.x*.93+clockTime));
       col.rgb*=1+region.a*wave*.075;
       if(region.b>.01){
-        float2 q=point*3+float2(wave*.58,clockTime*.46);
+        float2 q=terrainXY*3+float2(wave*.58,clockTime*.46);
         float caustic=abs(sin(q.x+sin(q.y))+cos(q.y+sin(q.x+clockTime*.37)));
         float edgeLight=1-smoothstep(.025,.16,caustic);
         col.rgb*=1+region.b*wave*.09;
@@ -97,8 +97,8 @@ Shader "Tidevale/Contour Water" {
       }
       if(region.r+region.g>.01){
         float heatTime=clockTime*_Lava;
-        float flow=sin(point.x*5+sin(point.y*3+heatTime)+heatTime*1.2);
-        float pulse=.5+.5*sin(point.y*6+flow*2-heatTime*1.6);
+        float flow=sin(terrainXY.x*5+sin(terrainXY.y*3+heatTime)+heatTime*1.2);
+        float pulse=.5+.5*sin(terrainXY.y*6+flow*2-heatTime*1.6);
         float fire=region.r*smoothstep(.17,.65,rgb.r-rgb.b);
         float violet=region.g*smoothstep(.18,.57,rgb.b-rgb.g);
         col.rgb+=(float3(1,.46,.025)*fire+float3(.72,.14,1)*violet)*(.055+.34*pulse);
