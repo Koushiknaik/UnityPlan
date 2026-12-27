@@ -139,6 +139,7 @@ public class MonsterCollectionUI : MonoBehaviour
 
         monsterParty.OnPartyChanged += RefreshParty;
 
+        ConnectPackPages();
         ShowTab(0);
 
         RefreshCollection();
@@ -146,6 +147,8 @@ public class MonsterCollectionUI : MonoBehaviour
 
     private void OnDisable()
     {
+        if (packBag) packBag.OnInventoryChanged -= RefreshPackPages;
+        if (packSummons) packSummons.OnSummonChanged -= RefreshPackPages;
         if (monsterCollection != null)
         {
             monsterCollection.OnCollectionChanged -=
@@ -337,6 +340,7 @@ public class MonsterCollectionUI : MonoBehaviour
         }
 
         UpdateMonsterInformation();
+        RefreshPackPages();
 
         if (monsterSkillUI != null)
         {
@@ -716,10 +720,75 @@ public class MonsterCollectionUI : MonoBehaviour
             SetText(partyInstructionText, editingParty ? "Choose a monster, then a slot" : "");
     }
 
+    [Header("Pack bond and lore")]
+    [SerializeField] private TMP_Text bondName, bondScore, bondPower, bondHint;
+    [SerializeField] private TMP_Text biscuitStock, jellyStock, loreName, loreType;
+    [SerializeField] private Image bondFill, lorePortrait;
+    [SerializeField] private Button biscuitFeed, jellyFeed;
+    private PlayerInventory packBag;
+    private MonsterSummoner packSummons;
+
+    private void ConnectPackPages()
+    {
+        packBag = FindFirstObjectByType<PlayerInventory>();
+        packSummons = FindFirstObjectByType<MonsterSummoner>();
+        if (packBag) packBag.OnInventoryChanged += RefreshPackPages;
+        if (packSummons) packSummons.OnSummonChanged += RefreshPackPages;
+    }
+
+    private void RefreshPackPages()
+    {
+        if (!bondPanel || !lorePanel) return;
+        var beast = selectedMonster;
+        bool has = beast != null && beast.monsterData;
+        int score = has ? Mathf.Clamp(beast.favorability, 0, 100) : 0;
+        string title = has ? GetMonsterName(beast) : "Select a beast";
+        SetText(bondName, has ? title + "   /   " + GetFeeling(score) : title);
+        SetText(bondScore, has ? score + " / 100" : "--");
+        if (bondFill) bondFill.fillAmount = score / 100f;
+        float boost = (PlayerInventory.BondFactor(score) - 1f) * 100f;
+        SetText(bondPower, has ? $"Attack +{boost:0.##}%     Defense +{boost:0.##}%" : "");
+        var ally = has && packSummons ? packSummons.GetCompanion(beast) : null;
+        bool summoned = ally && ally.isActiveAndEnabled && !beast.isDead && beast.currentHealth > 0;
+        bool ready = summoned && !ally.IsEvolving && score < 100;
+        int food = 0;
+        void Stock(int index, TMP_Text label, Button feed)
+        {
+            var recipe = packBag && packBag.Recipes.Count > index ? packBag.Recipes[index] : null;
+            int owned = recipe != null && recipe.Valid ? packBag.GetItemCount(recipe.output) : 0;
+            food += owned;
+            SetText(label, recipe == null ? "" : $"Owned {owned}   /   +{Mathf.Min(100-score,recipe.bond)} bond");
+            if (feed) feed.interactable = ready && owned > 0;
+        }
+        Stock(3,biscuitStock,biscuitFeed);
+        Stock(4,jellyStock,jellyFeed);
+        SetText(bondHint, !has ? "Reconstruct a beast to start a bond." :
+            score >= 100 ? "Maximum bond reached" :
+            !summoned ? "Summon this beast to feed it." :
+            ally.IsEvolving ? "Wait for evolution to finish." :
+            food == 0 ? "Make treats in Character > Craft & Bond." :
+            "Every point above 20 adds 0.25% to attack and defense.");
+        SetText(loreName, has ? beast.monsterData.monsterName : title);
+        SetText(loreType, has ? beast.monsterData.element + "   /   " + beast.monsterData.rarity : "");
+        SetImage(lorePortrait, has ? beast.monsterData.icon : null);
+        SetText(loreText, has ? Era.Hud.TamerMenus.BeastLore(beast.monsterData) :
+            "Your field notes will appear after reconstruction.");
+    }
+
+    public void FeedSelectedBeast(int index)
+    {
+        if (!packBag || !packSummons || selectedMonster == null || (index != 3 && index != 4)) return;
+        string result = packBag.FeedBeast(index, selectedMonster, packSummons);
+        UpdateMonsterInformation();
+        RefreshPackPages();
+        SetText(bondHint, result);
+    }
+
     // NAVIGATION
 
     public void ShowTab(int tabIndex)
     {
+        RefreshPackPages();
         if (infoPanel != null)
             infoPanel.SetActive(tabIndex == 0);
 

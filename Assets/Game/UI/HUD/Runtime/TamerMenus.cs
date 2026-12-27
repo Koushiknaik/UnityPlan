@@ -33,48 +33,6 @@ namespace Era.Hud
         ValleyMenu valley;
         CanvasGroup inputShield;
         bool previousInteractable, previousRaycasts;
-        MonsterCollectionUI packs;
-        Button packBond, packLore;
-
-        void OnEnable()
-        {
-            if (gameObject.scene.name != "village_sample") return;
-            // Packs starts hidden. Bind its two real controls before it is opened.
-            foreach (var root in gameObject.scene.GetRootGameObjects())
-            {
-                packs=root.GetComponentInChildren<MonsterCollectionUI>(true);
-                if (!packs) continue;
-                var holder=packs.transform.Find("Button Holder");
-                if (!holder) continue;
-                packBond=FindButton(holder,"Bond Button");
-                packLore=FindButton(holder,"Lore Button");
-                if (packBond) packBond.onClick.AddListener(OpenPackBond);
-                if (packLore) packLore.onClick.AddListener(OpenPackLore);
-                break;
-            }
-        }
-
-        void OpenPackBond() => OpenPackTab(1);
-        void OpenPackLore() => OpenPackTab(2);
-
-        void OpenPackTab(int tab)
-        {
-            // The pack itself may already have paused the game.
-            if (page!=Page.Closed || leaving || !art || !packs) return;
-            var selected=packs.SelectedMonster;
-            bag=FindFirstObjectByType<PlayerInventory>();
-            collection=FindFirstObjectByType<MonsterCollection>();
-            summons=FindFirstObjectByType<MonsterSummoner>();
-            beastIndex=0;
-            if (collection && selected!=null)
-            {
-                var beasts=collection.OwnedMonsters;
-                for (int i=0;i<beasts.Count;i++)
-                    if (beasts[i]==selected) { beastIndex=i; break; }
-            }
-            Click();
-            WorkshopPage(tab);
-        }
         int offset;
         TMP_Text error;
         static readonly Color32 Gold = new Color32(255,218,140,255);
@@ -391,7 +349,7 @@ namespace Era.Hud
                 points>=100?"Maximum bond reached.":"Craft treats to grow closer. Each point above 20 adds 0.25% to ATK and DEF.";
         }
 
-        static string BeastLore(MonsterData data)
+        public static string BeastLore(MonsterData data)
         {
             switch(data.monsterID)
             {
@@ -527,8 +485,6 @@ namespace Era.Hud
             if (quests) quests.OnQuestUpdated-=QuestChanged;
             if (gear) gear.onClick.RemoveListener(OpenSettings);
             if (book) book.onClick.RemoveListener(OpenJournal);
-            if (packBond) packBond.onClick.RemoveListener(OpenPackBond);
-            if (packLore) packLore.onClick.RemoveListener(OpenPackLore);
             Resume();
         }
 

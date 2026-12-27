@@ -64,17 +64,17 @@ MonoBehaviour:
   - skillData: {fileID: 11400000, guid: 202ec3174a35945459a57076cd08c699, type: 2}
     requiredMonsterLevel: 1
   - skillData: {fileID: 11400000, guid: 188889b8ff1f44aabd903050b2f3004d, type: 2}
-    requiredMonsterLevel: 7
+    requiredMonsterLevel: 1
   - skillData: {fileID: 11400000, guid: 6962432d9ec0420386059d7e2e97de1d, type: 2}
-    requiredMonsterLevel: 10
+    requiredMonsterLevel: 1
   - skillData: {fileID: 11400000, guid: 697c549e09934436ab1a857e0580bf2e, type: 2}
-    requiredMonsterLevel: 14
+    requiredMonsterLevel: 1
   - skillData: {fileID: 11400000, guid: 1e8012a0ca6040c7bc6ed03f10874f74, type: 2}
-    requiredMonsterLevel: 18
+    requiredMonsterLevel: 1
   - skillData: {fileID: 11400000, guid: a11cea9447964a518e9b598acdd4e828, type: 2}
-    requiredMonsterLevel: 24
+    requiredMonsterLevel: 1
   - skillData: {fileID: 11400000, guid: 1ac72c5297904119955cb035c20c861a, type: 2}
-    requiredMonsterLevel: 30
+    requiredMonsterLevel: 1
   companionPrefab: {fileID: 7003585354298590222, guid: 1a27629c3253d344397b546e56231fca, type: 3}
   evolutionPaths: []
   wildStatGrowthPercent: 10
