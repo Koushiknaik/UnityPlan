@@ -17,7 +17,7 @@ MonoBehaviour:
   monsterID: Slime_Jade_Monster
   monsterName: Jade Slime
   description: Root nearby enemies for 2 seconds.
-  icon: {fileID: 6502016417741356184, guid: 14ee4563708a588c93e2e4f919a3f050, type: 3}
+  icon: {fileID: 357006442158401228, guid: 0c10f2bb0dc55556b7c4a697c7f9d72d, type: 3}
   monsterPrefab: {fileID: 1790167657809010052, guid: cc6826dd383f50af98bfbaad0a9ce4f1, type: 3}
   monsterLevel: 1
   maxHealth: 170
@@ -51,7 +51,7 @@ MonoBehaviour:
     dropChance: 15
     minQuantity: 1
     maxQuantity: 1
-  displaySprite: {fileID: 6502016417741356184, guid: 14ee4563708a588c93e2e4f919a3f050, type: 3}
+  displaySprite: {fileID: 357006442158401228, guid: 0c10f2bb0dc55556b7c4a697c7f9d72d, type: 3}
   element: 3
   monsterType: Beast
   growthRank: C

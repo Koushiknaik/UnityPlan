@@ -64,7 +64,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MonsterSkillData
   skillID: slime_jade_pulse
   skillName: Briar Bloom
-  skillIcon: {fileID: 6502016417741356184, guid: 14ee4563708a588c93e2e4f919a3f050, type: 3}
+  skillIcon: {fileID: 357006442158401228, guid: 0c10f2bb0dc55556b7c4a697c7f9d72d, type: 3}
   allowAutomaticCast: 1
   autoSkillPriority: 4
   autoOnlyDuringCombat: 1
@@ -176,5 +176,5 @@ MonoBehaviour:
   tickInterval: 1
   stackRule: 0
   maxStacks: 1
-  statusIcon: {fileID: 6502016417741356184, guid: 14ee4563708a588c93e2e4f919a3f050, type: 3}
+  statusIcon: {fileID: 357006442158401228, guid: 0c10f2bb0dc55556b7c4a697c7f9d72d, type: 3}
   persistentVFX: {fileID: 0}

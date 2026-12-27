@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: New Evolution
   m_EditorClassIdentifier: Assembly-CSharp::MonsterEvolutionData
   evolutionID: Slime-to-Aqua
-  evolutionName: Aqua slime
-  description: 
-  evolutionIcon: {fileID: -854732501163808171, guid: 6fa5c35d6f55a504cba6e3b55222247e, type: 3}
+  evolutionName: Aqua Slime
+  description: Riptide - Slow nearby enemies by 40% for 3 seconds.
+  evolutionIcon: {fileID: 357006442158401228, guid: ac5a9de26894b8a4f878dfd0f6c2141c, type: 3}
   originalMonster: {fileID: 11400000, guid: c1ab121b58afb3c40b259129d75918a5, type: 2}
   evolvedMonster: {fileID: 11400000, guid: 128d15c6d3c257942ad465481d4c1100, type: 2}
   requiredLevel: 1

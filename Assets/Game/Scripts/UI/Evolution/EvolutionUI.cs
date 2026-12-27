@@ -224,25 +224,11 @@ public class EvolutionUI : MonoBehaviour
                 );
 
                 pathSlots.Add(slot);
-
-                if (selectedEvolution == null)
-                    selectedEvolution = evolution;
             }
         }
 
-        // Prefer an evolution available at this shrine.
-        foreach (EvolutionPathSlotUI slot in pathSlots)
-        {
-            if (currentLocation != null &&
-                slot.Evolution.requiredLocationID ==
-                currentLocation.LocationID)
-            {
-                selectedEvolution = slot.Evolution;
-                break;
-            }
-        }
-
-        SelectEvolution(selectedEvolution);
+        // Only a single path is unambiguous. Never choose a branch for the player.
+        SelectEvolution(pathSlots.Count == 1 ? pathSlots[0].Evolution : null);
     }
 
     private void SelectEvolution(
@@ -468,6 +454,15 @@ public class EvolutionUI : MonoBehaviour
 
         startEvolutionButton.interactable = false;
 
+        if (selectedMonster != null && pathSlots.Count > 1)
+        {
+            evolutionNameText.text = "Choose an evolution";
+            descriptionText.text = "Select a form to preview its skill and requirements.";
+            statusText.text = "Choose a path for " + selectedMonster.monsterData.monsterName + ".";
+            statusText.color = availableColor;
+            return;
+        }
+
         statusText.text = selectedMonster == null
             ? "Summon a monster to begin evolution."
             : "No evolution paths available.";
@@ -477,6 +472,9 @@ public class EvolutionUI : MonoBehaviour
 
     public void OnStartEvolutionPressed()
     {
+        if (selectedEvolution == null)
+            return;
+
         if (evolutionManager == null)
         {
             statusText.text = "Evolution Manager missing!";

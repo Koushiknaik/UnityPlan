@@ -36,7 +36,7 @@ MonoBehaviour:
   patrolRadius: 3
   patrolWaitTime: 2
   monsterCardPrefab: {fileID: 3007387528738078327, guid: 02c804b729d8f4544bfd3912b538a456, type: 3}
-  monsterCardItem: {fileID: 11400000, guid: 96e3788d2189e3f449665f10207951c9, type: 2}
+  monsterCardItem: {fileID: 11400000, guid: 035a2374250d37647b50d62397176254, type: 2}
   cardLifetime: 30
   materialDropTable:
   - materialItem: {fileID: 11400000, guid: bdc9d1b1215550e4f83bcc1f51bbdbc6, type: 2}

@@ -15,7 +15,7 @@ MonoBehaviour:
   evolutionID: Slime-to-Jade
   evolutionName: Jade Slime
   description: Briar Bloom - Root nearby enemies for 2 seconds.
-  evolutionIcon: {fileID: 6502016417741356184, guid: 14ee4563708a588c93e2e4f919a3f050, type: 3}
+  evolutionIcon: {fileID: 357006442158401228, guid: 0c10f2bb0dc55556b7c4a697c7f9d72d, type: 3}
   originalMonster: {fileID: 11400000, guid: c1ab121b58afb3c40b259129d75918a5, type: 2}
   evolvedMonster: {fileID: 11400000, guid: 41c06c6626675b92940238c53025de16, type: 2}
   requiredLevel: 1
