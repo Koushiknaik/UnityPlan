@@ -105,6 +105,29 @@ public class MonsterData : ScriptableObject
 
     public MonsterEvolutionData[] evolutionPaths =
     new MonsterEvolutionData[0];
+
+    public bool CanReturnCard(ItemData card)
+    {
+        if (card == null || card.itemType != ItemType.MonsterCard || card.monsterData == null)
+            return false;
+
+        MonsterData source = card.monsterData;
+        if (source == this)
+            return true;
+
+        // A branch can return its base form's card only through a declared evolution.
+        if (source.monsterCardItem != card || source.evolutionPaths == null)
+            return false;
+
+        foreach (MonsterEvolutionData path in source.evolutionPaths)
+        {
+            if (path != null && path.originalMonster == source && path.evolvedMonster == this)
+                return true;
+        }
+
+        return false;
+    }
+
     [Header("Wild Monster Level Scaling")]
     [Min(0f)]
     public float wildStatGrowthPercent = 10f;

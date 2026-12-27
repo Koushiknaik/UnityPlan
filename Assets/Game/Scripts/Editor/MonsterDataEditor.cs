@@ -858,7 +858,7 @@ public sealed class MonsterDataEditor : Editor
         if(Ref(P("monsterCardItem")) is ItemData card)
         {
             if(card.itemType!=ItemType.MonsterCard) Error("Card item must have Monster Card item type.");
-            if(card.monsterData!=Monster) Error("Card item Monster Data must reference this monster for reconstruction.");
+            if(!Monster.CanReturnCard(card)) Error("Use this monster's card or the card of a base form that evolves into it.");
             if(string.IsNullOrWhiteSpace(card.itemID)) Error("Card item ID is empty.");
         }
     }

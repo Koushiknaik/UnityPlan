@@ -63,8 +63,7 @@ public class MonsterSummoner : MonoBehaviour
 
         ItemData card = data.monsterCardItem;
 
-        if (card.itemType != ItemType.MonsterCard ||
-            card.monsterData != data)
+        if (!data.CanReturnCard(card))
             return false;
 
         ItemPickup pickup =
